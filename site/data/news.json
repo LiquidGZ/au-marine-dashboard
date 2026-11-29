@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-11-28T03:12:09Z",
- "added_this_run": 60,
- "total_items": 1402,
+ "fetched_at": "2026-11-29T01:56:37Z",
+ "added_this_run": 19,
+ "total_items": 1421,
  "earliest": "2026-09-30",
  "errors": [
   "offshore-energy: HTTPError: HTTP Error 429: Too Many Requests",
@@ -9,48 +9,48 @@
  ],
  "per_source": {
   "gn-lng": {
-   "in_feed": 40,
-   "new": 13
+   "in_feed": 22,
+   "new": 1
   },
   "gn-gas-policy": {
-   "in_feed": 62,
-   "new": 11
+   "in_feed": 57,
+   "new": 2
   },
   "gn-decom": {
-   "in_feed": 9,
+   "in_feed": 8,
    "new": 0
   },
   "gn-wind": {
    "in_feed": 62,
-   "new": 13
+   "new": 5
   },
   "gn-wave": {
    "in_feed": 5,
-   "new": 2
+   "new": 0
   },
   "gn-ccs": {
-   "in_feed": 31,
-   "new": 4
+   "in_feed": 23,
+   "new": 0
   },
   "gn-aqua": {
-   "in_feed": 26,
+   "in_feed": 18,
    "new": 1
   },
   "gn-fish": {
-   "in_feed": 56,
-   "new": 5
+   "in_feed": 55,
+   "new": 0
   },
   "gn-desal": {
-   "in_feed": 12,
+   "in_feed": 15,
    "new": 1
   },
   "gn-cable": {
-   "in_feed": 8,
-   "new": 0
+   "in_feed": 10,
+   "new": 2
   },
   "gn-ports": {
-   "in_feed": 9,
-   "new": 1
+   "in_feed": 8,
+   "new": 0
   },
   "gn-minerals": {
    "in_feed": 0,
@@ -58,19 +58,19 @@
   },
   "gn-zh-energy": {
    "in_feed": 40,
-   "new": 4
+   "new": 2
   },
   "gn-zh-wind": {
    "in_feed": 3,
    "new": 0
   },
   "gn-zh-fish": {
-   "in_feed": 21,
-   "new": 4
+   "in_feed": 18,
+   "new": 5
   },
   "gn-zh-other": {
    "in_feed": 11,
-   "new": 1
+   "new": 0
   },
   "reneweconomy": {
    "in_feed": 10,
@@ -78,12 +78,150 @@
   }
  },
  "by_month": {
-  "2026-11": 804,
+  "2026-11": 823,
   "2026-10": 597,
   "2026-09": 1
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "Pakistan's internet services return to normal after submarine cable repair",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWDV0TEQyRm8tQklqNV9uRmduak5oblAxdmsxaWFlZUFWOWhhSldDVFZLOE1Ld003djVGQ2hjbXpIT0stMEk3Sy1rb0YwSV9kMWxpNzhTUVBCTEM2NE5jVlg0cDEzLXkwdmJpa0VHTHpsRHN4M1RBWTBKcVpMbU9lSndOUU1hN0pvOGlKX2tvN3FONHBvdG0yWHNKWkVZaFB0RmYwYWIxQ3ZxWHJGZEI2adIBU0FVX3lxTE1zWG9UM2l2UzN6NzdiVGhMNkN1bEFpOWJhQVlxMEkya1paTFh5RWE4alRqRDljaENpV0ZnLVFnU3BVWGlpSUVjY1hXd1Z4LUhqQVVv?oc=5",
+   "summary": "Pakistan's internet services return to normal after submarine cable repair    Aaj English TV",
+   "publisher": "Aaj English TV",
+   "published": "2026-11-28T14:12:52Z",
+   "source_id": "gn-cable",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "other"
+   ],
+   "subcategories": [
+    "Subsea cables & interconnectors"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
+  },
+  {
+   "title": "PTA says submarine cable fault fixed, internet services return to normal",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WNmRJX2pVTWRGQVVMenc0UEp3dFB4QXhvYjVEX3B2UjhIMTExNXB2SU0teFdCeHk4djhQT1NIZDY3aDF0d3p2ag?oc=5",
+   "summary": "PTA says submarine cable fault fixed, internet services return to normal    Dawn",
+   "publisher": "Dawn",
+   "published": "2026-11-28T09:37:06Z",
+   "source_id": "gn-cable",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "other"
+   ],
+   "subcategories": [
+    "Subsea cables & interconnectors"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
+  },
+  {
+   "title": "58岁男子一早进海鲜店应聘厨师，徒手捞起一只6斤帝王蟹转身就跑，被抓时已吃完，“就是想吃但没钱买”；武汉警方：他还偷过澳洲龙虾",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcE5DbDFpYl9KWXVPNFhCUHhVMU8zZFZfSW52Sy1fSUZoNW9wNWlzYkZjRWFqUmJXNWtRbVgxNXYxazZKTG9sRVJjNFpIbnlQTGVKRWNmaFUtb2F3TTNoSk13ZHFZTjVMellwVUFTT2hsUUljaHk2Y3ByUDhPWTREeGNJTWFlU3U3aHFWdw?oc=5",
+   "summary": "58岁男子一早进海鲜店应聘厨师，徒手捞起一只6斤帝王蟹转身就跑，被抓时已吃完，“就是想吃但没钱买”；武汉警方：他还偷过澳洲龙虾    Sohu",
+   "publisher": "Sohu",
+   "published": "2026-11-28T08:32:32Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
+  },
+  {
+   "title": "Bowen Hails Gas Reservation Breakthrough and Steady Fuel Reserves Ahead of Tough Victorian Election Night",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQU0p0LU9Bby16MnBvd1NRWXRXNC1lcVZLUklydWlEb1Fvb21PWXVGdjNqNzBBRWJPRENOS3M1M3c2Rlo4Q1c3OHo2N24zNnVmS1JKQXRRX29QbzZLVVJVNlFSNUhhVkRBQU9NTWRSU21xSVZtdjhxQTVoWUdzS2p0MW9mQXRLZ3pPTUlDVUpISGRrQVFGZ0JuSDFBZjVXT0tkTVgyQkk1RGtvTERlUEpSTjd6WmlsN05aUDJBTWMyRHoxYkhGV0RtWW9WNXJIZXpuTUtsQ2h3b2tLdDRNLUln?oc=5",
+   "summary": "Bowen Hails Gas Reservation Breakthrough and Steady Fuel Reserves Ahead of Tough Victorian Election Night    Sydney Times",
+   "publisher": "Sydney Times",
+   "published": "2026-11-28T07:41:44Z",
+   "source_id": "gn-gas-policy",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "NSW",
+    "VIC"
+   ],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Domestic gas"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
+  },
+  {
+   "title": "CANBERRA WRAP: Late-Night Deals, Big Tech Liability, and a Gas Reservation Breakthrough Close Out Parliament’s 2026 Year",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZzZhZHpfMjk3UHl0QkNDWUppdXVfWDYteVhZMHl0VEtaUjhkQ3pqcUZrODNRdnVZbFFMWEVNR3N3d3lFalh0TUw0V2hXRkNkMWQ1X1F6bHRfaHo5bFRwdGZzOExJWWVrMzhJZnI0R1RQM29CWU4tV1laUGptRXVEbWItUjlDSF9tVHNneTZmU3VraXNsVlhXRDdnWGd3T2VjZ1VEZXJab2pLRWxiZEZ6V3ZzNVFVNXM5d0t0QkQzdmUySEpRWGlURHd6bVNpNHQwWGZCblRmaEZwR1BsQmFnUE91Z3ZCdVRPS0hGczlMVi1GRll5elFRTzUzb0o?oc=5",
+   "summary": "CANBERRA WRAP: Late-Night Deals, Big Tech Liability, and a Gas Reservation Breakthrough Close Out Parliament’s 2026 Year    Sydney Times",
+   "publisher": "Sydney Times",
+   "published": "2026-11-28T07:22:11Z",
+   "source_id": "gn-gas-policy",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "NSW"
+   ],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Domestic gas"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
+  },
+  {
+   "title": "Mumbai will get its first desalination plant but fishermen fear their catches will dry up",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcDkwWFFUSzlnY2ZiZTRCVlhKeFpVNlBUdzk2NkNWb1c4YXJISDRZd0diSHNSeTl3NlV0ZWd2SXQ3aUJwQ1NTSUxvVVFKNzJ5azFpSWFOSmpBV2FScUpyOVg1em1oemVzZVlwYWQ2NG9Rbm13R1VXcUdGeEpQS2ZxY09aV1hZSGt0RjdFZlMyRGd5Wm1ZaXZlUk1Oc3Q2V2xoYkJVLV9JVXRvM3lFN2pBV1dNb2w3OS1hRzdCZjlmQm1fWmFFX0lzUjNJanJXWmkzajRCVGk3enpKdEVHaExEbVhQY29XWlphZEF3?oc=5",
+   "summary": "Mumbai will get its first desalination plant but fishermen fear their catches will dry up    The Straits Times",
+   "publisher": "The Straits Times",
+   "published": "2026-11-28T07:00:00Z",
+   "source_id": "gn-desal",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "other"
+   ],
+   "subcategories": [
+    "Desalination"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
+  },
+  {
+   "title": "澳大利亚加强LNG国内供应的法律或对日本造成影响| NHK WORLD-JAPAN News",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84YUdSY0t2RUFLdUJlUFNWOHhyWGVtQlVLRks5Qy1PUFNEZ1h2S0FvYld0RGhHWjJHb3R1TVJRRmJIbEluYnJ6elJtQWQwazhQY2c5RUFUQjRUWGgtTGNXOXQ3MW1LMjQ?oc=5",
+   "summary": "澳大利亚加强LNG国内供应的法律或对日本造成影响| NHK WORLD-JAPAN News    NHKニュース",
+   "publisher": "NHKニュース",
+   "published": "2026-11-28T05:36:08Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
+  },
   {
    "title": "New WA fisheries boat contract",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42REJOdVEwRE56NEZlQ3BfUmxIWmFTQTdISXJqeFR6Zk1KSi1BN0Vmc1c4cE1uWGlreTg5b3lKUzFsX2lqTS1kQm95cUluaG8?oc=5",
@@ -142,6 +280,27 @@
    ],
    "projects": [],
    "first_seen": "2026-11-28T03:12:09Z"
+  },
+  {
+   "title": "Offshore Wind Port In Camarines Norte — P2.3-B Pambuhan Facility Breaks Ground In Mercedes",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRVNnSi1jYzJ1dWMtekVlb2lDYXVpbUxBazd3aDJvTi13WGF2UTBLMzBSai04OHpfR29iY3Y0YWdBME05R2s0SlJTQzBGWWJnTjd3SEtkN3pyM0pqWnpoRWw2UXc3b1Z6R09fWEZ2WGlUNk1mWmdfRFJYOUdfQlFCUV9GSjlUOWhKSUxVaFl6a3I1V1hpV2dNbXhGdEFZWHkxZzlWVW4xVC1wUEJ2OUJpaDdSVVlJSnN4d1l6RA?oc=5",
+   "summary": "Offshore Wind Port In Camarines Norte — P2.3-B Pambuhan Facility Breaks Ground In Mercedes    PhilNews",
+   "publisher": "PhilNews",
+   "published": "2026-11-28T01:14:28Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable",
+    "other"
+   ],
+   "subcategories": [
+    "Offshore wind",
+    "Ports & LNG terminals"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
   },
   {
    "title": "马来西亚计划到2050年在碳封存枢纽领域投资高达1,700亿令吉",
@@ -222,6 +381,25 @@
    "first_seen": "2026-11-28T03:12:09Z"
   },
   {
+   "title": "Datlantis pitches underwater data centers powered by offshore wind",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb2NxZ0pmNEc1eTNuZGcwTS1TVWptY19QNHdYN0U4NF9PWVkzSkt2WndrajJ5cFFpLVl3bXBWVW5jWERBaVVVTExiMDBMREk5S0xMMWxFdDVoZGNtT3RaZXloU0NOcnpwWFhybWJJQ1hwV25EMzBwUG1UZjJQUmFDMlRBSGhVbHJ2cHRpUS03T3hDd3ZnNDZmeWJkZGxxdXBBWFNXczhDM2luUVlUMnI4?oc=5",
+   "summary": "Datlantis pitches underwater data centers powered by offshore wind    Data Center Dynamics",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-11-27T16:44:33Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
+  },
+  {
    "title": "Australia gas reserves change the rules of LNG",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nbmhVY0lhUVdRYUF6azRQbjNPWHhKSl92VHdqRU8wWUJBNVF2RjRMaUdMeHhsYXpDMUxFSjNnVTl4QzYwak9ZZDdLNmVZd0RVQVR1V0JraXFScmxiZmIyUVU0VmExVmVPanFMemM0cDhxR3J6a29BOQ?oc=5",
    "summary": "Australia gas reserves change the rules of LNG    Inspenet",
@@ -239,6 +417,25 @@
    ],
    "projects": [],
    "first_seen": "2026-11-28T03:12:09Z"
+  },
+  {
+   "title": "Testing the deep end: Pioneering offshore wind foundation technology set for trial run",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVUIxQ2pGdEV6ZWJRc2l1RUNmV0RBR1ZhcGxsclRQV29mc3JTbEpjRmgtVmZvY3dOZmt1b2NDcnlIajFwOHN6T1JwVkVLblRDQWFNZDVqNXJ6M0RrNURuVG1mNXlNZ1ZfVlZfSGM1bHNMQXFOZmdNUWJKUnN3d3IyZEZ6SFRIajVqdkdfQzNtRHpfbXhNQ05FOGV0QU9NX0luai1UUDBkSUJGZkxBZ1FuVG1pV2IzaVBaSzFLVk5nelY2ay1Mekw5bUhVQW9Gc3N5N1pjNVE4MUtzbHRWZWZB?oc=5",
+   "summary": "Testing the deep end: Pioneering offshore wind foundation technology set for trial run    Upstream Online",
+   "publisher": "Upstream Online",
+   "published": "2026-11-27T13:39:31Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
   },
   {
    "title": "Australia-Singapore deal paving the way for cross-border carbon capture and storage in APAC",
@@ -519,6 +716,23 @@
    "first_seen": "2026-11-28T03:12:09Z"
   },
   {
+   "title": "Gunditjmara knowledge honoured for protecting one of the world’s oldest aquaculture systems",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVTJ4N2Z0V19KSUZ4eEJpMWhHeFN0UkMtUnRQWW53TVlTaWU0WkVFRWpkX25HQWxubVJVb2U3Y01id2p5dnhnTFBVUFlwYjJZYmdCbTBUUmU4VUdEbXg3SjBYTDdNbGxGb2xEQ1V0dVBmb2gzenlCVVNGakhXNGFmTVRvdXhscm9vZUtjNXpIVmI2S2o1TmhaZENaSUFkNUlfbktLY0h0MFRlMjRCQ3M5ZXM1MWFVTHowcnVxWjdSQU93ZzY0VF9IRF9VbFFmNHBobk1CREVRd2JaYnFRRVFWV2prZll4WkZkcmZBVzBzejJSY3lWSl9PQVhn?oc=5",
+   "summary": "Gunditjmara knowledge honoured for protecting one of the world’s oldest aquaculture systems    National Indigenous Times",
+   "publisher": "National Indigenous Times",
+   "published": "2026-11-27T09:30:00Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
+  },
+  {
    "title": "AIS secures cable protection contract for Shinan-Ui offshore wind farm",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNUF1OEctV1pNc2JTOW1YNmlCalJwTlpTREg2cER5V3pTRHU0Q0xoUVFxZXV3SVEwMkdNX3ZZcjQ0YmItSkdTT296cTUyQWhPdVJONlZoWTYwamI0WHlzN2VNYVJ5M3BPS0hDcldWalBObTF3RUF2alNXWHhsSzAwem9HUEJSNm5WMmFrVE9XejNVY3NfUVJhS2g1MElPOEl4S01GRTZIbS0wQ0t4cXZJdnUyODM5cjJkOHV6VnQtR1JNeWxvek1RLW1lOF8?oc=5",
    "summary": "AIS secures cable protection contract for Shinan-Ui offshore wind farm    Windtech International",
@@ -616,6 +830,25 @@
    "first_seen": "2026-11-28T03:12:09Z"
   },
   {
+   "title": "“想吃又买不起”，男子假借应聘厨师之名，偷走6斤重帝王蟹并吃完，武汉警方：拘留15天，他还偷过6万多元的帝王蟹与澳洲龙虾",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xa3ZHQ2Y5OUhGU050YnB5UWlqQzQzcTd0eXd4SVNFWkEycTlTUEwyQ3J5dEVhUHRXQk9DQXdMWE5rdkphNUFSTzdxS0k?oc=5",
+   "summary": "“想吃又买不起”，男子假借应聘厨师之名，偷走6斤重帝王蟹并吃完，武汉警方：拘留15天，他还偷过6万多元的帝王蟹与澳洲龙虾    凤凰网",
+   "publisher": "凤凰网",
+   "published": "2026-11-27T08:26:29Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
+  },
+  {
    "title": "Carnegie Clean Energy (ASX:CCE) Deploys CETO Wave Energy Component off Spain",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOGpYY2J0eE1NRnBDZjJPc1lFV29LSVczWjB5YlV1ZzVtcHA5cTllZ0o4YUxqUkt5NXAyb0Y1RG5LR2c0Mk1DbVBPemctQ1AzdjZ1UV92RjhnTnByVXYwVXYxN25mR2lQUlBTZG5LMHloY2V4M2VHTGJzNGwwVGk0bTVNU0JpWUo1YzY4SkU4Q2JFb0tOQ3AwczhhUTRiQjBscEJhY2tFS0h0RkV2?oc=5",
    "summary": "Carnegie Clean Energy (ASX:CCE) Deploys CETO Wave Energy Component off Spain    Kalkine",
@@ -635,6 +868,25 @@
    ],
    "projects": [],
    "first_seen": "2026-11-28T03:12:09Z"
+  },
+  {
+   "title": "Emergency response at LNG plant prompted by leak",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVndJRTItc1V6bVhzVGJVNG5lVzRmRjRua2N5Q01JV05neUhLYWMxeFBOU1hYVDlOTEhRWklWcGFVV29VWl9FaGdBblE3MDNHbVpMdXRNNURiSDZNOXBRSGhvcDdtQjdQQTl5d3QyY0d6NkY2b0IxM1ZEQXQ0NVp3dDVxX3FqeGFOZ2pkY2FVdHo1aW5BQnRkVkt6UE5La0p5Y0FXR0tGdzZKUDNwandlYVVJcThSZzZXUkJuMnhRYjR6MnNoeGl4MGZnZlBlUDFrNGk1dEdHczNtVDFwbEVVb3IyT3ZIbXdPczVPenpn?oc=5",
+   "summary": "Emergency response at LNG plant prompted by leak    The West Australian",
+   "publisher": "The West Australian",
+   "published": "2026-11-27T07:54:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
   },
   {
    "title": "Woodside Energy (ASX:WDS): Why Does the First Winter Storage Draw Matter for Henry Hub Gas and LNG?",
@@ -694,6 +946,25 @@
    ],
    "projects": [],
    "first_seen": "2026-11-28T03:12:09Z"
+  },
+  {
+   "title": "KEPCO E&C and Minh Thach agree to develop 500 MW offshore wind farm in Vietnam",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa2l4bXZBR1RVUHU0ek42bWJ3NEZIUm9JSDc1RVpCNVRCb2FnVnhaSUJPVXdTb1BRNTFWcEhxMXpCR25HbVZrSFplYk9xaFp5Z0pOQVdsR3pwenA2NUZkelJfZEdYYVQ1MkRLT1hWendmV2owaGo4LURJTXJSalpvZF9YdThfWF9xV0lSUHhHNk42LWdnY1lESUI1QlVSR1JYeFA5a3FUb04zUUtrQlhGV2t2Z3J6cl9KNVpKY0tTWDh4azR3TUplVVQtRnZjNmFEN0R3M1Vhaw?oc=5",
+   "summary": "KEPCO E&C and Minh Thach agree to develop 500 MW offshore wind farm in Vietnam    Windtech International",
+   "publisher": "Windtech International",
+   "published": "2026-11-27T07:10:36Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
   },
   {
    "title": "Australian Parliament Passes Domestic Gas Reservation Scheme",
@@ -791,6 +1062,25 @@
    "first_seen": "2026-11-28T03:12:09Z"
   },
   {
+   "title": "“没吃过想尝尝味”，男子假借应聘厨师之名，偷走6斤重帝王蟹并吃完，武汉警方：拘留15天，他还偷过6万多元的帝王蟹与澳洲龙虾",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxMEpPQVRNMlNYd0E5MnRELXZZU2UyNk84Um9LeVJzbmhONUl3UF9iamttVHRGQmVGT3NQd1lCeDJ1SHV2b1d6NHFWUUg?oc=5",
+   "summary": "“没吃过想尝尝味”，男子假借应聘厨师之名，偷走6斤重帝王蟹并吃完，武汉警方：拘留15天，他还偷过6万多元的帝王蟹与澳洲龙虾    凤凰网",
+   "publisher": "凤凰网",
+   "published": "2026-11-27T03:42:35Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
+  },
+  {
    "title": "Australian Parliament requires LNG exporters to reserve up to 20% of gas — The Japan Times",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0M0VnlTeWxvY05yTWsyYmFQenVjamFHREVFbUFzUHVfbWVydnhTSVJFU0d1QjUwYWVvSEVTNEN2S2dZWlFSUlB3UFNOZHVZLTdsTlNjejBwZ0hLYTF2bzZJcFNWYy1icU5QNG1HQ1pfVnZxVWxUVDZKUFY3T2JrOGVKNzRlU0ptdUJOTURaMV9DU2tBWXEzNldtLXBJWmhUSXhFT1JQRFhqbWNBTXVSdG4zc3daSWdNVHBj?oc=5",
    "summary": "Australian Parliament requires LNG exporters to reserve up to 20% of gas — The Japan Times    UA.NEWS",
@@ -829,6 +1119,25 @@
    "first_seen": "2026-11-28T03:12:09Z"
   },
   {
+   "title": "58岁男子到海鲜店应聘厨师，徒手捞起一只约3公斤帝王蟹转身就跑；警方：他还偷过价值6万多元的帝王蟹与澳洲龙虾",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sQjBIZVRjQVk4OU1yN0taeXdDRDhCcWJLWnlpczZiM0pSdDdTRjNPQUx6UGVzUF9PQlBoVEx4MWJpRXR6YUR4enR6UUc?oc=5",
+   "summary": "58岁男子到海鲜店应聘厨师，徒手捞起一只约3公斤帝王蟹转身就跑；警方：他还偷过价值6万多元的帝王蟹与澳洲龙虾    凤凰网",
+   "publisher": "凤凰网",
+   "published": "2026-11-27T02:40:00Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
+  },
+  {
    "title": "Advocacy win: Domestic Gas Reservation Legislation passes Senate",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUE1FQVdXQncwTUxVdG9Ua3M1QWtsRDVjVzdCYjNlUGZrQXdJWHk2SGNBYVhweXNWTDVHa2pxRk01ZGwxLWRNMFZ4ajEweUUzSmhqRWpvU0NFS1ZzcmNBY24yVXdUczIzTWRGN1B3cGpzbUhXNFNwMU05a1ltUlJucUpxMjltb1pfV1R1TzZuVHNBNWNsUjNyUzNXVXcxME1wNkg0UThIYw?oc=5",
    "summary": "Advocacy win: Domestic Gas Reservation Legislation passes Senate    Townsville Enterprise Limited",
@@ -848,6 +1157,25 @@
    ],
    "projects": [],
    "first_seen": "2026-11-27T03:34:48Z"
+  },
+  {
+   "title": "“想吃螃蟹了没钱买”，男子假借应聘厨师之名，偷走6斤重帝王蟹并吃完；警方：已行拘，5年前就曾盗窃价值6万余元的帝王蟹与澳洲龙虾",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uTmVNM1N5WTRWdC00SHRXU0hWNUMyU3RVOWJkTVhma3RRdV9IWWlBcnJZNnRCb1BBTTBjMVpjbVdwWG0yWHkwc1drUHk?oc=5",
+   "summary": "“想吃螃蟹了没钱买”，男子假借应聘厨师之名，偷走6斤重帝王蟹并吃完；警方：已行拘，5年前就曾盗窃价值6万余元的帝王蟹与澳洲龙虾    凤凰网",
+   "publisher": "凤凰网",
+   "published": "2026-11-27T01:41:15Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
   },
   {
    "title": "The data centre black hole that could swallow Labor’s gas reservation policy",
@@ -905,6 +1233,25 @@
    ],
    "projects": [],
    "first_seen": "2026-11-27T03:34:48Z"
+  },
+  {
+   "title": "New York puts $228 million into port upgrades to support offshore wind and maritime operations",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd3RmZkhWV2lSQjZ3SFhONV9HdzJwX3JqRjZIcXFTN1RqMW01b3ZacHl6UGJWbkR5eW5xTnBlM3A3TFNLVTVoUEpKNG14cG83VDZpSHpKTXBpd2tsdm9IZXVWbk5fOGZacFdRbWJZejk5V3VnbEN0R2NYRGkwd0VGOA?oc=5",
+   "summary": "New York puts $228 million into port upgrades to support offshore wind and maritime operations    Energies Media",
+   "publisher": "Energies Media",
+   "published": "2026-11-27T00:30:56Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
   },
   {
    "title": "Hanwha Ocean stock exits 800-megawatt offshore wind project - ad-hoc-news.de",
@@ -3774,6 +4121,25 @@
    ],
    "projects": [],
    "first_seen": "2026-11-26T03:28:07Z"
+  },
+  {
+   "title": "E-Gas系统：11月16日-11月22日当周中国LNG进口量约81万吨- 中国金融信息网",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1keHh1UGRrd21fU3pqTDRrSHJFYmluR0tJb21NVjh0SVBUM3hnSzctX0xlOENGNU13LS1UYjRhdWNSWXRodGcwUTdWdWJTTFR2SUtEU2E0bUExOEhBUjMyZEpuRTZUS0xNeVkxMXFTSTlKZw?oc=5",
+   "summary": "E-Gas系统：11月16日-11月22日当周中国LNG进口量约81万吨- 中国金融信息网    中国金融信息网",
+   "publisher": "中国金融信息网",
+   "published": "2026-11-23T02:35:00Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-29T01:56:37Z"
   },
   {
    "title": "Beach Energy Holds Talks on Santos Taroom Assets",
