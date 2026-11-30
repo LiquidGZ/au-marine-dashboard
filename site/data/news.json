@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-11-29T01:56:37Z",
- "added_this_run": 19,
- "total_items": 1421,
+ "fetched_at": "2026-11-30T02:35:34Z",
+ "added_this_run": 25,
+ "total_items": 1446,
  "earliest": "2026-09-30",
  "errors": [
   "offshore-energy: HTTPError: HTTP Error 429: Too Many Requests",
@@ -9,67 +9,67 @@
  ],
  "per_source": {
   "gn-lng": {
-   "in_feed": 22,
-   "new": 1
-  },
-  "gn-gas-policy": {
-   "in_feed": 57,
-   "new": 2
-  },
-  "gn-decom": {
-   "in_feed": 8,
-   "new": 0
-  },
-  "gn-wind": {
-   "in_feed": 62,
+   "in_feed": 45,
    "new": 5
   },
+  "gn-gas-policy": {
+   "in_feed": 58,
+   "new": 6
+  },
+  "gn-decom": {
+   "in_feed": 7,
+   "new": 2
+  },
+  "gn-wind": {
+   "in_feed": 28,
+   "new": 3
+  },
   "gn-wave": {
-   "in_feed": 5,
-   "new": 0
+   "in_feed": 6,
+   "new": 1
   },
   "gn-ccs": {
-   "in_feed": 23,
-   "new": 0
+   "in_feed": 31,
+   "new": 2
   },
   "gn-aqua": {
-   "in_feed": 18,
+   "in_feed": 16,
    "new": 1
   },
   "gn-fish": {
-   "in_feed": 55,
-   "new": 0
-  },
-  "gn-desal": {
-   "in_feed": 15,
+   "in_feed": 59,
    "new": 1
   },
+  "gn-desal": {
+   "in_feed": 14,
+   "new": 0
+  },
   "gn-cable": {
-   "in_feed": 10,
-   "new": 2
+   "in_feed": 13,
+   "new": 1
   },
   "gn-ports": {
-   "in_feed": 8,
-   "new": 0
+   "in_feed": 23,
+   "new": 2
   },
   "gn-minerals": {
    "in_feed": 0,
    "new": 0
   },
   "gn-zh-energy": {
-   "in_feed": 40,
-   "new": 2
+   "in_feed": 21,
+   "new": 1
   },
   "gn-zh-wind": {
-   "in_feed": 3,
+   "in_feed": 2,
    "new": 0
   },
   "gn-zh-fish": {
-   "in_feed": 18,
-   "new": 5
+   "in_feed": 16,
+   "new": 0
   },
   "gn-zh-other": {
-   "in_feed": 11,
+   "in_feed": 8,
    "new": 0
   },
   "reneweconomy": {
@@ -78,12 +78,250 @@
   }
  },
  "by_month": {
-  "2026-11": 823,
+  "2026-11": 848,
   "2026-10": 597,
   "2026-09": 1
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "Santos (ASX:STO): What Does the New Gas Reservation Law Mean for the ASX 20 Energy Producer?",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMG1qcmJDWk1seDFoNXFBc0V6ZFo0UHdpYjBybFZ6d1BNdU5yUUZfTnhUV21DcHFKdG9WTXZDUjZqaHNjckJvR3ZBTFhnM2xfaTNSLWRienlTZTZ2dy01SjhlTXI0WlBrREtadk5LMTgwV2hXOWkzdjVqak5BOWxYUzI4ck1NekZFRFh4WXpKVFFjMGlMa2dueU5mRkd1VU4zMzZrV3FrcHBaWGp4bWUyQlViMUtJdW15Mkl2VmZDUGhZVnJ2QWU5YXVR?oc=5",
+   "summary": "Santos (ASX:STO): What Does the New Gas Reservation Law Mean for the ASX 20 Energy Producer?    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-11-30T01:32:00Z",
+   "source_id": "gn-gas-policy",
+   "language": "en",
+   "operators": [
+    "Santos"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Domestic gas"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
+   "title": "APA Group (ASX:APA): Will the Gas Reservation Law Shape the ASX 50 Pipeline Owner's Grid Plans?",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVDRZbC1MYnNFVnZpMTluME14RTYxZnozY05FWVFoWkxZVWdkWk9hOVVUOFJlUnQ1VGpSbWl5OFJMekJta1J5MDhuN01BZGJiUzJ6MFkwdWlFYTdtcTFFUVVRUXIwTnNuZVdBQmRnNFJGQnd5TVFsb2kxczEzQ2gwVUZrLWRIZDVKclZmeVdfQ29JVmpOOXFCcXo3c29rdWo5cEdidmhUcWpaZG5ZT21vRkZBN3dwZ0dNMWo4dWhTM2dlRHJ5cjRlbmtiWFc0QVBZRUZaYzBra1hrQlRtcUlvN1hDYjVubWFuOEhR?oc=5",
+   "summary": "APA Group (ASX:APA): Will the Gas Reservation Law Shape the ASX 50 Pipeline Owner's Grid Plans?    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-11-30T00:40:00Z",
+   "source_id": "gn-gas-policy",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Domestic gas"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
+   "title": "Salmon industry offers $20m in compensation for antibiotic use - ABC News & Headlines – Australian Broadcasting Corporation",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUlJzODBWVENkWU9VVi1xLVdDejFTejRrYUhGOUNhTDNiM1d2TDhPWFIwZUtxeEpOcUxZRWktMXVGVjFnUHlydlR3b3lFOUlPOFBUSGw0dGJjeGM0Mk9pM2lTQkRaTW1JTTM5N09yYlBTQzNXNlBKMF9pNnBUX20wb0tuUmNHR1RVaEtic2tXM1ZUcndzaXUyX1p4U1A2cG5UdElmVg?oc=5",
+   "summary": "Salmon industry offers $20m in compensation for antibiotic use    ABC News & Headlines – Australian Broadcasting Corporation",
+   "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "published": "2026-11-30T00:22:06Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
+   "title": "Experts tackle Australia’s fisheries future: Hobart hosts national conference",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRlZySEJoUXdTRXY2bGNTZ2hHT0Q5WHFLZGdveWtoRkFtTTNJZ01TbXVQQ3dXMHIzZXlfNzJ4RDdCbkNXcllhTXprWGtMdGZFbjhDdU9zb2VXeFlrTWxvcDFiYjl3b0JUdkd2aTc2UFJWX2IyRllfakRTdXh1RmpmdHVmWGFpRVhzVkFNS2ptbTc0SWxKaG9IWmJwWEVsVHRzWU1DSmp1YkJFZUJwRHhkS1FSZDBVMVdGbHhDWnI0YzBxM05TS3JESXdHTWhtT3NmZUE?oc=5",
+   "summary": "Experts tackle Australia’s fisheries future: Hobart hosts national conference    University of Tasmania",
+   "publisher": "University of Tasmania",
+   "published": "2026-11-29T23:45:40Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [
+    "University of Tasmania"
+   ],
+   "states": [
+    "TAS"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
+   "title": "Strike Energy Confirms WA Exemption Under Federal Gas Reservation Legislation, Targets Mid-FY28 Investment Decision at West Erregulla",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLXE2OVl6c0VGMVBYa3lGUDJmR09IaVRMOXlSdmpyQUdqU3FkSjR1OHVtczYtNXQ0RjV6dDIzOTFJT0xleGJZVUU4anhJVFVIYlNqRk5raVEzODdqWVlqeml5bUdNdTI0Z1dFVzJjeGs1YjFxeDJJWXBQNnFoSVNvZlpLbUJDN3hsOGNRNjd0N3FwemhQRkQ1MHc5ZklLanJpVC1ETHR6TVJqLUxaUFB3QjlFdUxvb0JTUWhVcktacUJWc25GMFI1UzhSRVZGV3pDc1RMNTF3dkFKQlBxQXQ2NmVpdlJVVVFSMzI3bEloclUwVHRCNUkxT2lFM1cxS1RNQ1B2RQ?oc=5",
+   "summary": "Strike Energy Confirms WA Exemption Under Federal Gas Reservation Legislation, Targets Mid-FY28 Investment Decision at West Erregulla    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-11-29T23:15:03Z",
+   "source_id": "gn-gas-policy",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Domestic gas"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
+   "title": "Northern Endeavour phase 2 and 3 decommissioning: have your say",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ09XN1luTlNRTEJ4Z0hMUEpmVmVuWUFWaFVFenQtMWZIX3lQYmpROEtpb3NIdk5yenBka1hPeXoySWk3enV4UVo5b1AwOTh2ZlNHTnJHX25VOUNRWVRtMk1PYU5MZmxIQWE0MnNVZjFiTndNY3hiYnR2MzNJN1pmUHNSX0xuZkVkQXpZY2h2cG1yUXY4MG01bXJUbw?oc=5",
+   "summary": "Northern Endeavour phase 2 and 3 decommissioning: have your say    Department of Industry Science and Resources",
+   "publisher": "Department of Industry Science and Resources",
+   "published": "2026-11-29T22:41:48Z",
+   "source_id": "gn-decom",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
+   "title": "Parliament Passes Gas Reservation Scheme",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNE9PNWpiVV9BYjRtZkI2T2o4dFBkNjVNODh4bTktYkkxRjEzaklyTXV4eDJReUpMWVIweUlqcVFiZkdOR1BPSzhQNXpqN2pWVHk4bUx6Tkdjb2FRSzF5eXprTXNfUG15OG1jNG1nWWRDZVNqeDB2YWVHSXFiWnlSSFNYN09DekZMdGc?oc=5",
+   "summary": "Parliament Passes Gas Reservation Scheme    Wisevoter",
+   "publisher": "Wisevoter",
+   "published": "2026-11-29T22:06:28Z",
+   "source_id": "gn-gas-policy",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Domestic gas"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
+   "title": "Geopolitical tensions push subsea cable operators to explore new landing sites along India's coastline",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNTFNLODhmcTRNUUgtV3ZBNlZTQXBTYnhVWFdaQWtyaG5HVEVrZlNnbFZ0amRIOFZVT1ZpS1ZFOHFZbVRQeWgxUnNPejVoZVhGdndNdjYtb2VDcjV2QmxEeHZfSE9MR2RPaEpiaC1DWDNBRHF1SEI2bzA3Y3BOVnlmUzFlQkVTUnhablpwaUtuM1VRVUNYX041aXlaS2xKZnlWaXdhY1F1c0NVb2pUWGd4UlFOaHMxRG11TFNCamNfWUtiQjBJSVNSakNYVEh1V09RWll1TklrdEJlU2RjOG90VkJPalUxUEJRNEcxUWxwc2dyUEdEbV9iRWlDOC16MmJqa09WSmFrVnF6cDloSXk4NnNKcjhLTW9ISWRlRVp4VXk4YnRiQndn0gGsAkFVX3lxTFBqWFdEeHloZnJuMVNpbE5LWVpvdHpNNmw4amlVSDZnR1hQdU8tZFgyY2hjcVNrdVFJeUhNQXNLYnlIQXMtdS1veTRzUmo2cnVSd2Iwakt2aE1uV3FacjNVMW9YME1OUnZ6RkZpLWVhYVQ0b3cyM2Y1bmZvX2tOZy1YUVFJcm5JdlRGVC15Q2ZvMUl6WE9ZMW1yRGppVkliemI4eGtpdnpTaGZJSFJzWGxGRFl1Q1BCcDJxaWp6QXNCcEJWS0hoTHRXbFQ3ZlZram1lM2hxbW5abXJOY1diT1dvV09VcTJCdVlmaW5VaXhrWlgwYldTTDlXQWdEQ3N2cFh3Ym42Nmt1X3M4dU5IeXgwVXk5NGFSUTlUVTB2OEtlUEJVUDhGaDhkQnY3cw?oc=5",
+   "summary": "Geopolitical tensions push subsea cable operators to explore new landing sites along India's coastline    The Economic Times",
+   "publisher": "The Economic Times",
+   "published": "2026-11-29T18:59:09Z",
+   "source_id": "gn-cable",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "other"
+   ],
+   "subcategories": [
+    "Subsea cables & interconnectors"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
+   "title": "Shell's $5 Billion Buyback Runs Alongside Australian LNG Reserve Mandate and a 17% Output Slide - ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbXdJQXZzMWNwb3M5eklBQXZsdEgzN0pQN0VlWWlQNnIyN0R5T0xLd0UzMlRsWUtRU21GNU4teUpMc1JPM0VtOGhCTlRUSEQ1Yl9tLTM0NUE5b2xlOURwM3ZrX2NnQWtwcUE3VjBjMFBlOEM0cFR2TW12dkJFRkUwdGhOWUREZTZYWUY4bEVaS0dqanB0VF84UzVHQ0JsV25ETjhkMU9SSm5SdGFzZXB6UjFleGh3VWVkN00zU3JUODBQTmowdFpudFZRZEgzUFRMSjZ0elk0a21sRDhydDVCc0JXTjB2b0c2TC13SHZDSzRhcUlRalJNRQ?oc=5",
+   "summary": "Shell's $5 Billion Buyback Runs Alongside Australian LNG Reserve Mandate and a 17% Output Slide    ad-hoc-news.de",
+   "publisher": "ad-hoc-news.de",
+   "published": "2026-11-29T14:34:41Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Shell Australia"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
+   "title": "DGRS passes Parliament: A new permanent gas reservation framework for Australia",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPajFEeGE5VlpMUXpiR2FkWHNFWkh6bHF6Y3ZvVEZKNkptVUZ0dDlTdXZ2YkJkcG1kcDdqbTRERGhEYTM1WUc1NVBQREdKM2FnZDBmVWxfaHZUSlFGMVlKdGI4QUJ4cjh6RFAxR2g3SWJ5dVNGVmxEVzJFdzc0bWhtbmwxcnc1bzI1d2hlcl9WMWl5dGJiTE56UjE1dVhkMjF4M3pGYWNUYXZndHc5allUck1ucnZFNGdqRWttdUY4SXpMYVZMNUdYdzJReWw?oc=5",
+   "summary": "DGRS passes Parliament: A new permanent gas reservation framework for Australia    Dentons",
+   "publisher": "Dentons",
+   "published": "2026-11-29T12:46:24Z",
+   "source_id": "gn-gas-policy",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Domestic gas"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
+   "title": "Australian Government Trying To Manipulate LNG Market. Oil Companies Warn Of Impending Doom",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONzVtQkprUkh5ZVJld1VXU3pXRkJtdE9icExMSVVaT3FPQVhfdUhsNVFOci1YbERPSDBJdExYSWN3aGVoZlc5a3IxSkJVSEZHcHZfYU5nY1dYX2dPa1JTYlpOMWl5VjR6MEhnbVZkME1VbmM1RDhtTEhlbGR3SnY0NDdVRXRBTk8wOURvR0Z3V05MWmhkaG5Ob0xuS1J3T0VWTGE2QU01WjVObXZoSWF1ZjVCZ0pFUDhhWkFfSlFYN3B5VGxFR0E?oc=5",
+   "summary": "Australian Government Trying To Manipulate LNG Market. Oil Companies Warn Of Impending Doom    Todayville",
+   "publisher": "Todayville",
+   "published": "2026-11-29T06:35:15Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Australian Government (DISR)"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
+   "title": "New York Bets $228 Million on the Future of Offshore Wind",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUk4wNklBbXIzSHJJTGhxcWlDOGtZcGxtQ0ZPQ29DLTc0N3liN1AtcE9abjJoaTgtV2ZvSTlVc1Y5NHU1Yk5WYWM0c3dvbE00TDlXVEI4VHM4YjNHamFqSU1YT3NjWG5EbEFlcm5PSlYzbHRGUzNiZkRwNmVrNjNYU3hDeUNmdjRPcnBlSUxlQU9WN2lwU1VFM25kdTdfdTNNeU43cWFRRlEyaFRDQjZCSzlB0gG3AUFVX3lxTE1kdDdjLUNSNjZFVXFJdWR4MlJ2dFJvU0x3bF9MbnN5a0liZ1RFeDZraExjZGxFOHhOeVJ3anZHbzNDc2VYdWc4SnBTak1LeTBWWXVXM2pPYnNIV1F5ZXhzY2wzTW9BeWdXX2gzLVVEX0Vjek9IX0JMNV92RnRxVUJJLUZWRUxlZzNucTNqbHdpMUltTjdHeHdKRUNBRExvMzl2WkJGWl93Z3NoVWY1WGNVRnRwd1FtSQ?oc=5",
+   "summary": "New York Bets $228 Million on the Future of Offshore Wind    Crude Oil Prices Today | OilPrice.com",
+   "publisher": "Crude Oil Prices Today | OilPrice.com",
+   "published": "2026-11-28T16:00:00Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil",
+    "renewable"
+   ],
+   "subcategories": [
+    "Oil & condensate",
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
   {
    "title": "Pakistan's internet services return to normal after submarine cable repair",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWDV0TEQyRm8tQklqNV9uRmduak5oblAxdmsxaWFlZUFWOWhhSldDVFZLOE1Ld003djVGQ2hjbXpIT0stMEk3Sy1rb0YwSV9kMWxpNzhTUVBCTEM2NE5jVlg0cDEzLXkwdmJpa0VHTHpsRHN4M1RBWTBKcVpMbU9lSndOUU1hN0pvOGlKX2tvN3FONHBvdG0yWHNKWkVZaFB0RmYwYWIxQ3ZxWHJGZEI2adIBU0FVX3lxTE1zWG9UM2l2UzN6NzdiVGhMNkN1bEFpOWJhQVlxMEkya1paTFh5RWE4alRqRDljaENpV0ZnLVFnU3BVWGlpSUVjY1hXd1Z4LUhqQVVv?oc=5",
@@ -362,6 +600,25 @@
    "first_seen": "2026-11-28T03:12:09Z"
   },
   {
+   "title": "Australia approves reserve of up to 20% of exported gas, changing rules for LNG giants",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ3lsNXF3VkRtbjduR29RSXFYelMxc3loZ0MyUEVub182LUx2NnZxaDQzZHN6NmRlSHNLT2pCR3c2MC1OUTRfekZmTUwyOWpoc2lnS3RnY3hDX2p5NnFqbXhuSHpBenhDZDA1Sjk1N3dkUW9CYzNLTjU4SUR1NFF5QXhYV3NHZWpIVjhRTDdQeXdVNngwNDB1cXhBV2JOaFduLXpuVTlROElSejdxamdRV3NyNUN2R2Y2b3NCcUxEWDZBS3RXd3c?oc=5",
+   "summary": "Australia approves reserve of up to 20% of exported gas, changing rules for LNG giants    CPG Click Oil and Gas",
+   "publisher": "CPG Click Oil and Gas",
+   "published": "2026-11-27T19:22:00Z",
+   "source_id": "gn-ports",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
    "title": "Australia passes gas reservation law requiring domestic supply from 2028",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU3V4UXVUUUlLOFVER2NVMC1vVU9wSE41MTIzZTIzcmRJX1lKVWZJNHdDOW43WWlPbndKaEN1SjBFZ0JtMXUyak11SXgyS3FKSE1oZnp2UnMydEhpMkZnMjFTcm5Tb2k1dEtqR0otYUVrVHVxWDdxRHB5NGNFdzB0aVE1SXBrbm54MnZsMGZHRDRSNGJVMlFMS01kOVNCQl9EZFVnWA?oc=5",
    "summary": "Australia passes gas reservation law requiring domestic supply from 2028    London Daily News",
@@ -457,6 +714,25 @@
     "OTH-036"
    ],
    "first_seen": "2026-11-28T03:12:09Z"
+  },
+  {
+   "title": "Australia and Singapore seal cross-border CO2 storage deal",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2xRVnRBMGNkQWVfd0QzaHBMVjVJNVdUblBrV1BicmNITmZOX3ROdUwxTlJuRndqUlVsdC0xZnM4RTJHOXVvUWFwTTExeVZXTTlUYWNJRERrYThhU3NIc2pNcTdUNUhrenVZWVNiR2hSM0hnV2xqcTZleFFlZDlNTzV4Q3FrNHpiQ2NSU2o4RmRFOWxxdFVOZXNjbFFINHhHYWY0?oc=5",
+   "summary": "Australia and Singapore seal cross-border CO2 storage deal    Energy Live News",
+   "publisher": "Energy Live News",
+   "published": "2026-11-27T12:44:27Z",
+   "source_id": "gn-ccs",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "other"
+   ],
+   "subcategories": [
+    "CCS & gas storage"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
   },
   {
    "title": "澳大利亚通过法律，要求液化天然气出口商将20%的产量供应国内市场",
@@ -870,6 +1146,50 @@
    "first_seen": "2026-11-28T03:12:09Z"
   },
   {
+   "title": "NOPSEMA accepts Chevron plan to drill six Gorgon Stage 3 wells offshore Australia",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRjZPOFYzMDh3UmdmRUxicE9PTXZsbkNrMTliRHdDblpnbnoyUVR2ejFsczhCZU5sUTBGZUk3clhzcV9lcUlieXFyYkFQdWZJVkNoWWVmNWNfSThyMllYNXJNZThQREpEYzhlVTVWM2pUR2VrSS1fdDhDY1AtaVl4RExNbHNUTklCSzhFaFJwRTNFVTVWbUloZmlwOGFGaHQ3RW9Dc093VlB6dnR3MkNmbkNiWm1xekhyM3FEc2ZicE4?oc=5",
+   "summary": "NOPSEMA accepts Chevron plan to drill six Gorgon Stage 3 wells offshore Australia    World Oil",
+   "publisher": "World Oil",
+   "published": "2026-11-27T08:00:00Z",
+   "source_id": "gn-gas-policy",
+   "language": "en",
+   "operators": [
+    "Chevron Australia"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG",
+    "Oil & condensate"
+   ],
+   "projects": [
+    "FOS-004",
+    "FOS-015"
+   ],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
+   "title": "Woodside Energy Group Ltd(WDS)股票股价, 市值, 实时行情, 走势图, 财报",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vdG1zMUFlZGRRM2FWZm5BRk1EZ0EzMWFnU29FbFlUcDBBNzYtN3NxTzdVVnVFR2pvb3V0MkN0dWZFWHp3MmlXSVFDbk1xQUswX2c?oc=5",
+   "summary": "Woodside Energy Group Ltd(WDS)股票股价, 市值, 实时行情, 走势图, 财报    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-11-27T08:00:00Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
    "title": "Emergency response at LNG plant prompted by leak",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVndJRTItc1V6bVhzVGJVNG5lVzRmRjRua2N5Q01JV05neUhLYWMxeFBOU1hYVDlOTEhRWklWcGFVV29VWl9FaGdBblE3MDNHbVpMdXRNNURiSDZNOXBRSGhvcDdtQjdQQTl5d3QyY0d6NkY2b0IxM1ZEQXQ0NVp3dDVxX3FqeGFOZ2pkY2FVdHo1aW5BQnRkVkt6UE5La0p5Y0FXR0tGdzZKUDNwandlYVVJcThSZzZXUkJuMnhRYjR6MnNoeGl4MGZnZlBlUDFrNGk1dEdHczNtVDFwbEVVb3IyT3ZIbXdPczVPenpn?oc=5",
    "summary": "Emergency response at LNG plant prompted by leak    The West Australian",
@@ -1079,6 +1399,27 @@
    ],
    "projects": [],
    "first_seen": "2026-11-29T01:56:37Z"
+  },
+  {
+   "title": "BHP, Centurion Steer Hotel Projects Into WA’s Port Hedland",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUTZ1YUtqV3pPNkJDSzlYeEx0QzlTVG9zYS1VbGxxYVN3aE4tYVBBVnJDbWY1d3ZHTjJMYlJUMml4M3pHZFp2RDBEY0RSU1Fsc2RoRFBqWjc4dEhJUUt6OFpuT1RZU2hMX20xeGdiTGZWMjl4Njh2cmZITDlnb0NpUFZfYl9EcnhYdk5BUEtrMy0tVmNkdjRxTWtYd3JDWF9TQlh2RmphTzM0TlVXZG1jeEtucGZyQUJUQmVqbFNQOUVWd0ZiTG5FWm5SSW1kdw?oc=5",
+   "summary": "BHP, Centurion Steer Hotel Projects Into WA’s Port Hedland    The Urban Developer",
+   "publisher": "The Urban Developer",
+   "published": "2026-11-27T02:59:35Z",
+   "source_id": "gn-ports",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "WA"
+   ],
+   "categories": [
+    "other"
+   ],
+   "subcategories": [
+    "Ports & LNG terminals"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
   },
   {
    "title": "Australian Parliament requires LNG exporters to reserve up to 20% of gas — The Japan Times",
@@ -2177,6 +2518,25 @@
    "first_seen": "2026-11-28T03:12:09Z"
   },
   {
+   "title": "Australia set to pass law for LNG exporters to reserve more gas for domestic use",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYXVqU1pBTEpISWkyTlNwZlBuTk1DeUlmNFhDYjVtOTVOM18zVlIwZ1ZpUE1JOWF0U0ZKeHRuQ3dzOUx5bmI0UXFIZGpoN0lhYURwejZVSlBBbEZrbDlNck5wY0xfM3JfWlFJUFdKN2h2MF9jTGxIdzhaQXM2VUUzWnV4OFNMaWlaSmtwakhjS2NiMF85UER3dTZCbmdGd293UzVfbkdpNXJxbFBGaGxLREFicHpQVVNIMHB6WTZocWExVWZxYUc0?oc=5",
+   "summary": "Australia set to pass law for LNG exporters to reserve more gas for domestic use    Mining Weekly",
+   "publisher": "Mining Weekly",
+   "published": "2026-11-26T08:18:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
    "title": "WA Ties Gorgon’s August Emissions Event to CO2 Venting Amid CCS Constraints",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMFo4a1UzTDJwZnhHNXpQdGJrbWRMS3JXVzhSekxLNGZjUkIyWlh2cjBYRTBMbG1mT1VFUmgyMTJVTnRERmR0U3BIdHRXYlM1WVdzMGc2OTJHbVJYQ3l4alF4NE9XWXZoVXF5cm54YnJPcDJna01fMWtGM1ZFejJLenZ1UHA1ZTdFb2xRVE5vQTRwT01mMS12eWtLWmlXaDBlZ1QtVnl3Y0FfdC1QdTVaZ2ZlOUhmVVJhMDlPcTFoQ2txMHgxMnByeUgyRllUZw?oc=5",
    "summary": "WA Ties Gorgon’s August Emissions Event to CO2 Venting Amid CCS Constraints    https://streamlinefeed.co.ke/",
@@ -2360,6 +2720,29 @@
    "first_seen": "2026-11-27T03:34:48Z"
   },
   {
+   "title": "Woodside Energy (ASX:WDS): How Close Is Scarborough to First LNG After a Production Rebound?",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObFJoTW9tczAxejFaaTJpNkpYaF9MOV9nbEJwcUE2Njd1QmZsY1o4QU1OeDFPRDV6czBsRmdmVkVOc3YtX1lTQ0M3ZF8wSG1iSWpoRExQZGtUWEZpWGJCUlctVm0tckVZWVBvQ0NTQjBlWEZsZkQ1dFpraWZvd0ZrV0oxc0EtSjhMTkp4N0NVb1JnS3VYYVE4OVB6ZktidnZ1OVRlZ1htSERQQzVQVTRVUlJlbGVOMExNLXVTSUhkcw?oc=5",
+   "summary": "Woodside Energy (ASX:WDS): How Close Is Scarborough to First LNG After a Production Rebound?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-11-26T05:15:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-003"
+   ],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
    "title": "What Is in Woodside Energy's (ASX:WDS) 20-Year LNG Agreement With QatarEnergy?",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZV85LUw4anF6OUxIMXhnSm1uUTAzOXVqTUZrZFdaWlZzd3I0VUZUYVhBWmNQMjdHYlR4cmp2V2xWU01JekNpNWtxWXMwWTR2eUx4X3hrRjcxeEhhV3Y0cjJZbV9BdjRFbzJKZ1Z2TWZFM2gtTTZyRGVNRFRqVU5PLXpuVmxBdjlRcGlBLUF2bkdmZHRPMDVJMmRGQU9Sa3l3RG9GdjFYMHJiTmJYaEhSYTRHSVhNRWg3dmc?oc=5",
    "summary": "What Is in Woodside Energy's (ASX:WDS) 20-Year LNG Agreement With QatarEnergy?    Kalkine",
@@ -2497,6 +2880,25 @@
    "first_seen": "2026-11-26T03:28:07Z"
   },
   {
+   "title": "ITRI and ORE Catapult Deepen Offshore Wind Energy Partnership",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSE5vV1lBWFpUV2ZJakZQa3UxYkdNbDE5em5XcHh3ZFhrSDVTVTdtNDY0VFBmZlhzS3YtLUY3VUpmUUtiZnNwVl9lYmlpa0pudVAwNUJpWWdtRkdRcmhQUWdwajFlakZjYUpYaXVnWlFzakd4V3RMa2tJQW9rblJ6Q0NyU0pvd0QxZ2xsLXd6QWZmU1JNTUtacTdVeFY3dEpuVEp6MnNBZUZsMXVHV3FSX0NUNFktems4X0FOTXU5TzRfVXI1c000VQ?oc=5",
+   "summary": "ITRI and ORE Catapult Deepen Offshore Wind Energy Partnership    Industrial Technology Research Institute",
+   "publisher": "Industrial Technology Research Institute",
+   "published": "2026-11-26T01:54:13Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
    "title": "圣诞大餐2026｜圣诞亲子自助餐及儿童餐 免费任食龙虾/和牛/乳猪",
    "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxOWjhEcTIwbDRybW9rb1VZWHBoMHhTUmtDVHNCdDE0cXIxRS1tcGNLRzRiT0VpUDRLX1NfMUJFemZzUE43THQzamhMNjRUWEpOMWJOb2VZUFNFMGQxVUQybGp5U0U1dzY2LS1ESkZ2ZFJLMUhFczhQeVZ6Z1NQMlNDNEtPNTJ1RzFjYzhWSHU5cGhWb1k2Q3NKa1pyZzA3dFR6YkpOLUFLUk8yVG5MejhwUUFQeF9HUC1Cd01ZeVRBZzhTVWltMlNMRUhmZGVyVFNCdlJXNkVlMGNYd1VCQzQwRGkzZWlseWwwY2lKRnpVZmo1ZnhDTTFfTHIwQllmMW1WVkVvRmkteVNMTTJHU2xCTmJyNXdlRDFHbnhLMGx6MEluc3JvVXFXcGJPVmtUbXRQR2VNTzBpZ0g3MlNBa2RsZ252ZllnUWE4WlNzVTdSR0o1bDdyT01LWXh3ck9oTEp0VlA4Q0JPbkdYT3h3ZFVpYnltSG9uZ2RRZC1laVR0SUlnY1pZbWhqVWQtLUJ5bWs0Ri14Ymw0cTM?oc=5",
    "summary": "圣诞大餐2026｜圣诞亲子自助餐及儿童餐 免费任食龙虾/和牛/乳猪    香港01",
@@ -2580,6 +2982,30 @@
     "FOS-015"
    ],
    "first_seen": "2026-11-27T03:34:48Z"
+  },
+  {
+   "title": "Chevron seeks clarification from UN over Gorgon emissions claim",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZGh5MkNyblRrQ0dmUDVMVnpvVEh2Z09yVFV5TXFDNGliS2JzNlo2MzUwd2s4bTl5eUtnbklsUzBycDd6WkxpZEYyZklJSnBJOHhUeGJLRWZhODNfd2hjZGQwZllFblBRUi1kaWhPS1dGU09TSk52M0ozeEpkNWNjME1yVExtWEZ3b1Z3eEFHVENpelJ6VURCaEQzcjRFWXItTVJucUFKUXh6eDBVZ01yZGF2UGx0N3hCelE?oc=5",
+   "summary": "Chevron seeks clarification from UN over Gorgon emissions claim    Upstream Online",
+   "publisher": "Upstream Online",
+   "published": "2026-11-26T00:14:06Z",
+   "source_id": "gn-ccs",
+   "language": "en",
+   "operators": [
+    "Chevron Australia"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-004",
+    "FOS-015"
+   ],
+   "first_seen": "2026-11-30T02:35:34Z"
   },
   {
    "title": "Membrane Coagulants Market To 2035: Water Reuse Mandates and Desalination Pretreatment Support Forward Growth - News and Statistics",
@@ -2780,6 +3206,25 @@
    ],
    "projects": [],
    "first_seen": "2026-11-26T03:28:07Z"
+  },
+  {
+   "title": "Eco Wave Power receives Letter of Intent to explore up to 100 MW of wave energy capacity in Africa",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdzlUM1oyMTVRT2RPdEZhWl9QME1zSmdOaTE2UEpxbWRpSEozRi1obk42NkVFUXBfSWtnTGxWVU00dW9iSUlQb2x6ZkpXUVdVVjBNNXF0ZThQSnRaanpmVnd6N2o3XzluVFoydUJlX0c1OEtmWm1DdW9IS1FoR3liTUJzTG4yMWFza3cyNU53alFBNkJ4TUFta2szVWdIUFFYY3lQNQ?oc=5",
+   "summary": "Eco Wave Power receives Letter of Intent to explore up to 100 MW of wave energy capacity in Africa    Renewable Energy Magazine",
+   "publisher": "Renewable Energy Magazine",
+   "published": "2026-11-25T12:26:03Z",
+   "source_id": "gn-wave",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Wave & tidal"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
   },
   {
    "title": "Mingyang Eyes Offshore Wind Projects in Philippines",
@@ -3458,6 +3903,27 @@
    "first_seen": "2026-11-26T03:28:07Z"
   },
   {
+   "title": "Henry Hub natural gas and Woodside Energy (ASX:WDS): Louisiana LNG in focus",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDVmay15ekdzVXhpeXpJQ3dmU2FKRE5nNTQxdmliWU84T2trY294STkyOWtzNmoxZ3JFR19WbUtyVW91NU9aR3Rpa3UzMGt5T09QVFdheGMzWjZBNy1GTE1QVkdPelVWYm1RVXp0M2tGaExILTJzMkhTLXRvRWtoYkJKdW5wQUJZaFpLQmlWN0NxZHhhU2FNcEE1TDhXZzk4ZHZ6a0JBZGc5Zw?oc=5",
+   "summary": "Henry Hub natural gas and Woodside Energy (ASX:WDS): Louisiana LNG in focus    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-11-24T08:52:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
    "title": "CalWave and SKF join forces for deployment of fully submerged wave energy systems",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeEJBNk1NdUEza2J2aTQyVGs4aVRfczRIYXJuMGZXVE5EcTVveWg0cFlqWWtNNEdXSUFDZWh2M09OdWE4ZFFfT1YxMjVtQi1zQjBFVmhlczBKQ2NDdkRmMW9ZWk9zNWZVYUNhdW8yNnUyTlZYM25UNUs1YlZleDFraWlLLUJ6REhJRHRVaFFfWnhZYnI4S2N1MWtDWnVyVzhFdmRyaGRiTnB0cGZSS0FSaGREc3lXVE9BNnlGRDg5OWJ1WVBDc3ZWd1pNSVhHRjdkSGxTS1d3VUVxQU0xaC1SWVI5VQ?oc=5",
    "summary": "CalWave and SKF join forces for deployment of fully submerged wave energy systems    Factor This",
@@ -3475,6 +3941,42 @@
    ],
    "projects": [],
    "first_seen": "2026-11-26T03:28:07Z"
+  },
+  {
+   "title": "Borkum Riffgrund 2 Offshore Wind Farm, North Sea",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSFo1enpTQWhnaDQ5aDFjbDVlNElCVGE4eERsNHB2M0ljcU9HUjBvTVJqTEhVS1cybEVzYVd4MVNxYV9sR3pwYTk0SEhITUtTazY0Y0lZT3ZpZUVnOVVmUDBUekVrZGZIZGRMemlqazI1QkJiOWEwdEFmakJiWmh3cEVzdzZJOVRvbThaUnNPOWNMSU0?oc=5",
+   "summary": "Borkum Riffgrund 2 Offshore Wind Farm, North Sea    Power Technology",
+   "publisher": "Power Technology",
+   "published": "2026-11-24T08:00:00Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
+  },
+  {
+   "title": "North Sea decommissioning set to attract £24.7bn over the next decade",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOFVyaGFQQ1pneXBYQXA3WkI3SEJnbThZbS11d0Z4Z2ZaMWtwb3d2NFdyTTlvTnBhS2pyV1dDa1Y5bUZFUzgzODY3MEtJSHBpNjBPRV9pQnpzX29YUExmMkdHZXByT21SSmpwQ3NQTVhtRXhETW5uQzI5djR4U2xmN1pkN3U?oc=5",
+   "summary": "North Sea decommissioning set to attract £24.7bn over the next decade    Yahoo News UK",
+   "publisher": "Yahoo News UK",
+   "published": "2026-11-24T07:06:00Z",
+   "source_id": "gn-decom",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-11-30T02:35:34Z"
   },
   {
    "title": "Fresh Investment Signals Long-Term Confidence in Australia’s LNG Sector",
