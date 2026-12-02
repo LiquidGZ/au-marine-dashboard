@@ -1,0 +1,43 @@
+{
+ "since": "2026-11-01",
+ "until": "2026-12-01",
+ "headlines": 908,
+ "projects": {
+  "FOS-004": 14,
+  "FOS-015": 14,
+  "OTH-036": 3,
+  "FOS-003": 11,
+  "FOS-008": 14,
+  "FOS-001": 27,
+  "FOS-005": 1,
+  "OTH-029": 3,
+  "FOS-033": 1,
+  "REN-001": 2,
+  "OTH-056": 1
+ },
+ "operators": {
+  "Equus Energy": 1,
+  "Chevron Australia": 26,
+  "Woodside Energy": 76,
+  "Shell Australia": 59,
+  "Santos": 11,
+  "University of Tasmania": 2,
+  "Australian Government (DISR)": 10,
+  "Ørsted": 1,
+  "Ocean Winds": 2,
+  "Carnegie Clean Energy": 6,
+  "Water Corporation": 15,
+  "AFMA (Commonwealth)": 14,
+  "INPEX": 14,
+  "Beach Energy": 4,
+  "Marinus Link Pty Ltd": 3,
+  "BCI Minerals": 7,
+  "ExxonMobil Australia (Esso)": 4,
+  "Huon Aquaculture (JBS)": 2,
+  "TotalEnergies": 2,
+  "Amplitude Energy": 1,
+  "SunCable": 1,
+  "Pilot Energy": 2
+ },
+ "stale": []
+}
