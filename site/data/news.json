@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-05T02:50:59Z",
- "added_this_run": 28,
- "total_items": 1667,
+ "fetched_at": "2026-12-06T02:13:34Z",
+ "added_this_run": 26,
+ "total_items": 1693,
  "earliest": "2026-09-30",
  "errors": [
   "offshore-energy: HTTPError: HTTP Error 429: Too Many Requests",
@@ -10,66 +10,66 @@
  "per_source": {
   "gn-lng": {
    "in_feed": 34,
-   "new": 2
+   "new": 1
   },
   "gn-gas-policy": {
-   "in_feed": 40,
-   "new": 2
+   "in_feed": 33,
+   "new": 0
   },
   "gn-decom": {
-   "in_feed": 9,
+   "in_feed": 8,
    "new": 0
   },
   "gn-wind": {
-   "in_feed": 56,
+   "in_feed": 58,
    "new": 13
   },
   "gn-wave": {
-   "in_feed": 7,
-   "new": 1
+   "in_feed": 6,
+   "new": 0
   },
   "gn-ccs": {
-   "in_feed": 21,
-   "new": 2
+   "in_feed": 18,
+   "new": 0
   },
   "gn-aqua": {
-   "in_feed": 42,
-   "new": 0
+   "in_feed": 38,
+   "new": 2
   },
   "gn-fish": {
-   "in_feed": 53,
-   "new": 5
+   "in_feed": 56,
+   "new": 2
   },
   "gn-desal": {
-   "in_feed": 14,
-   "new": 0
-  },
-  "gn-cable": {
    "in_feed": 11,
    "new": 0
   },
-  "gn-ports": {
+  "gn-cable": {
    "in_feed": 13,
    "new": 0
   },
+  "gn-ports": {
+   "in_feed": 16,
+   "new": 2
+  },
   "gn-minerals": {
-   "in_feed": 4,
+   "in_feed": 5,
    "new": 0
   },
   "gn-zh-energy": {
-   "in_feed": 23,
-   "new": 2
+   "in_feed": 21,
+   "new": 3
   },
   "gn-zh-wind": {
-   "in_feed": 3,
-   "new": 0
+   "in_feed": 6,
+   "new": 3
   },
   "gn-zh-fish": {
-   "in_feed": 33,
-   "new": 1
+   "in_feed": 18,
+   "new": 0
   },
   "gn-zh-other": {
-   "in_feed": 3,
+   "in_feed": 4,
    "new": 0
   },
   "reneweconomy": {
@@ -78,13 +78,205 @@
   }
  },
  "by_month": {
-  "2026-12": 154,
-  "2026-11": 915,
+  "2026-12": 178,
+  "2026-11": 917,
   "2026-10": 597,
   "2026-09": 1
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "Weak mag. 2.8 earthquake (unconfirmed) - Indian Ocean, 172 km west of Lagrange, Broome, Western Australia, Australia, on Sunday, Dec 6, 2026, at 07:24 am (GMT +8)",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcnNjcFRLVTcwQ3dsc1FKUVRJbjlZdy1YUndhcHZULVJTR25aTWlDaDlteUQyNG4wSjRSbGlGR2l1TkxDc3ZfbjI2VDVQbjZyTy01dnVYN0g0bkxDOXNRZXVxYjBJclduVDJOUy1OS1Y0YV9WeVlkUTZkT05iOGpGMnFSUlRCMEdwQTNSSlZ3d1JQRngyM3hCMGRZUkx0bzFHVmFic1V5QXBtb3R6?oc=5",
+   "summary": "Weak mag. 2.8 earthquake (unconfirmed) - Indian Ocean, 172 km west of Lagrange, Broome, Western Australia, Australia, on Sunday, Dec 6, 2026, at 07:24 am (GMT +8)    Volcano Discovery",
+   "publisher": "Volcano Discovery",
+   "published": "2026-12-05T23:33:29Z",
+   "source_id": "gn-ports",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "WA"
+   ],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Exploration & appraisal"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
+   "title": "丹麦拨款4300万克朗研究海上风电蝙蝠碰撞风险",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wWnRuQVRVSGxQQ0pUeU9iTEZVbG9pNHlHRk1PM0c1RmxicDhFbXV0VGRocnZKWTEtNVEwX3pBT1RySmpTVmhEYWhNZzZnWFhSYkJ5SXlSeVc?oc=5",
+   "summary": "丹麦拨款4300万克朗研究海上风电蝙蝠碰撞风险    维度网",
+   "publisher": "维度网",
+   "published": "2026-12-05T20:55:35Z",
+   "source_id": "gn-zh-wind",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
+   "title": "Product recall roundup: Woolworths seafood, The Iconic pyjamas and kitchen item",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM3hXZXloZHpXTHVINU52allmMXVVakJrRnRHN1g2YzdwUGVlNk9oS2Y3NXJieGJIV0NhelEyQ3cyRldKUVdjeHRNX0NjdXRRMnpPY0VOeHY1RjMyeGdUNEtuTjRjU0FYdkJWV2sxZTNCdnpqWWVZZVN6YnRJdDA0NkNIOTJjRXB1YUNOMVpvaFFzS2szWmdvVGZjeHl4X2w5UUtzVElJakUzUTJUVlBhdkkxZklvaV9SMUlMWkFxY1g?oc=5",
+   "summary": "Product recall roundup: Woolworths seafood, The Iconic pyjamas and kitchen item    Yahoo Lifestyle Australia",
+   "publisher": "Yahoo Lifestyle Australia",
+   "published": "2026-12-05T18:00:00Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
+   "title": "Which fishing and aquaculture industries operate in the Top End region?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbUV4bzBlbHdoQVVfdHUxUkdUb0dSVDllOFhzVDZ0TFVMUUd1d0JydExUQUpNVkhiWk9xanBJUW03T0taOEFORVo0Wnc1VnFBbllfMllSb0E5WW1BczdEZFlQWXAtUWxQOGdYaDVoODJoNUk1QkdNVmNIV0lmSWpOV0t3cWZQc055NVVDNE10WmxpdWZYaEhCa2xBb091MWRmZlZyLUFn?oc=5",
+   "summary": "Which fishing and aquaculture industries operate in the Top End region?    Britannica",
+   "publisher": "Britannica",
+   "published": "2026-12-05T16:52:39Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
+   "title": "Developers promise a 'catalyst' for change as the largest floating offshore wind farm in the world gets approved by the Scottish government",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNU1AyU3oyWlBmYXZyQlBKUzFZN1VfWEtpWm1Xck5yV1JaUkdySVo0VW15RDJRV3hIa3dZdkpzcTBwMEFuTklkQmFqN3habEJFMTdGYXZDdmJFUEFfYldGMEtYRDYxaklFSXpKQmN0b05xd3NvMHZ1ZkdacGlYd1dTTmNkY0tUX1ZONjhwRVFxeUlOVVBqeUJBb3dWbHZ4QTNicXZJUTkyV1gzRHQ2cXNfYU9WMUtpRlRlcVVuR0ZQVTVmZzJPUU5wOWVFaGNBeXhuOW9UWkhCZWFiSjYyNHhnVV9DbzNaZS0xQjFyRFNxeEtYdEhFUG0tVWVNTnhsQkdRWmlGekl5OGw?oc=5",
+   "summary": "Developers promise a 'catalyst' for change as the largest floating offshore wind farm in the world gets approved by the Scottish government    TechRadar",
+   "publisher": "TechRadar",
+   "published": "2026-12-05T12:30:00Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [
+    "Australian Government (DISR)"
+   ],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
+   "title": "‘MIDI plan could saddle Bangladesh with $25.8bn annual LNG import bill’",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVFdXRFhUR3lMZ2g0NjdKYWx3OHd2OGdRNmJ6bE9QZTRsckdoYUZmb2cyaDFvT1ZtYVdDUGJ4blNyeVVGaXNPZkpBWEdTTFgxVm5KX3MwV0FhUkdfNGNLWVltZ2dmSDQ0U01XXzNqaERIMzRVdFdCLW80T0RTUWh3bmFsQ0xRV2VtZS15cFc4SktnSkNZSHRJNE9rbFJvb2U2M2RJWjhXNk5mLVBsRlBsdTJB?oc=5",
+   "summary": "‘MIDI plan could saddle Bangladesh with $25.8bn annual LNG import bill’    Daily Sun",
+   "publisher": "Daily Sun",
+   "published": "2026-12-05T12:23:35Z",
+   "source_id": "gn-ports",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil",
+    "other"
+   ],
+   "subcategories": [
+    "LNG",
+    "Ports & LNG terminals"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
+   "title": "Eco Wave Power推进以色列波浪能自动化交易研发",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00aUxyUDgyNHExclpaYVNrWEFJUUNKZ0xTRF9Ca09tXzVyNzRqWEJPWHZNd2x6RWNwZkhKTHc4UnpLSlZJNUVGSFk0ZzJhM3hKVV9Ta3FIRG4?oc=5",
+   "summary": "Eco Wave Power推进以色列波浪能自动化交易研发    维度网",
+   "publisher": "维度网",
+   "published": "2026-12-05T08:28:00Z",
+   "source_id": "gn-zh-wind",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Wave & tidal"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
+   "title": "澳大利亚Wave Swell启动波浪能供电数据中心研发",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OZ05lOFIzTUJJZXJBOHYzQ1AxYldzSEhmLW41YWxhVUxZQ3Roa0JOT25oRDdYeGJuWE42SV8yTmhZREdnQU5vVUJiZTE4UGdNZHI4c2JlWnM?oc=5",
+   "summary": "澳大利亚Wave Swell启动波浪能供电数据中心研发    维度网",
+   "publisher": "维度网",
+   "published": "2026-12-05T08:26:00Z",
+   "source_id": "gn-zh-wind",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Wave & tidal"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
+   "title": "塞内加尔与伍德赛德推进桑戈马尔油田二期研究",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3ZGVZWE9LbXJ5QzhITDZCREs2UVVsOXpocVlqZ3FubHJBQnJkQks1ODRJT2hNZnNfY2lERUVrNlFQNnAtb2dobXZEdXd1ZFlBMzY1NVVTSno?oc=5",
+   "summary": "塞内加尔与伍德赛德推进桑戈马尔油田二期研究    维度网",
+   "publisher": "维度网",
+   "published": "2026-12-05T06:29:00Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Oil & condensate"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
+   "title": "LNG价格飙升日本转向煤炭发电- 新闻和统计",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT3FuYTdNUEJFUUxTTDJKRW0wZllvTG92RUhBUGN1UUhaNDMtM1QxLThVdkFBNUhuc0txYnpGbGNLeWpmQ3VrZ0RkM3RYWFcteDJNeUJmSDY4QnJ3T3Z1b3BBRFFwdXpweENSV3dxbFdHdzMyZ2N3WktYa3pzTmc5aFJnWkc?oc=5",
+   "summary": "LNG价格飙升日本转向煤炭发电- 新闻和统计    IndexBox",
+   "publisher": "IndexBox",
+   "published": "2026-12-05T04:32:59Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
   {
    "title": "Offshore Wind Turbine: Scotland approves Ossian's 265 turbines - El-Balad.com",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NV29HVVExclUwZVhKYk4wN3p6UG1OeGNpcEJhUkhJcmk0cW5fdUxLWGczcV9UeFk2dEZ0TjVJVzhQcTJVQzNxTw?oc=5",
@@ -105,6 +297,25 @@
    "first_seen": "2026-12-05T02:50:59Z"
   },
   {
+   "title": "EIB backs Zeevonk offshore wind phase 1 financing in the Netherlands",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeDIwM2JBV3hRSGdRQVZvLWRSYzF3b0lvQUFMMUNGN2h2S0ZSNFlaRzJtall4Q0MyYW14Wnh4enE2UjZOYW4xZnN2R1cwcW1QSmlaRjY4cHBZSUdHRTNJTjdQdDJyRE1qZWNKejA2UjVodjBTWWxfcC1DQy1BcjE0YzNEbnowLWljdlpqbkJKNVJTLWFTRk4yYWdUWQ?oc=5",
+   "summary": "EIB backs Zeevonk offshore wind phase 1 financing in the Netherlands    Traders Union",
+   "publisher": "Traders Union",
+   "published": "2026-12-04T16:25:40Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
    "title": "EIB lends EUR 210m to back 1-GW Zeevonk I offshore wind project",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUnhmVGpoM2d6dU93UnpBSzNpNzJua3V0RGZjekNzTmF1aGp6TS1Ib296LWlFcDI1RU1ZeHpzbDZDQUVBU1VuT1hPc1ZvaTZlZjQxd2lqczFIdWNTS0FvbUNERzR0MS1paU42M3VXV3JST0cyb1BZaEVrZGljMWFKNUZxSVVuMVI3aldLQnpFUU45LVNYZlF6dTd6VjB1dDF0Y2lKX2JR?oc=5",
    "summary": "EIB lends EUR 210m to back 1-GW Zeevonk I offshore wind project    Renewables Now",
@@ -122,6 +333,46 @@
    ],
    "projects": [],
    "first_seen": "2026-12-05T02:50:59Z"
+  },
+  {
+   "title": "Illegal fishing nets worth Sh1.6 million, destroyed by the Kenya Fisheries Service at Koginga Beach within Homa Bay town. Photo: Sitna Omar, KNA.",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQalgwWDJLVmJyRjZ1VTJTNHR4dnB4eXNSckdPb2xXT0ZMcDN1RVEtTWZBSF9vZloyLUtITW9lQnVUTVk5Njl3T012bFU2MDU1ZHpGbHh1QW9rbmJIcFFMX2M4RFJkcU1WeUhsZ1NmTzkyUmlYWU9HcmFvcmxNNEM5VVBSSllCNVNnUVNEbDJ4UnhGWnBtckNkbjhCN2NWamN2MTVjaXBzLXlMWlh4S2lRamV2QndiamprUm83aGRLWkRMaGVxTzUzWGtLSzViU3lZeVJXaEZyR1phYUo1d2c?oc=5",
+   "summary": "Illegal fishing nets worth Sh1.6 million, destroyed by the Kenya Fisheries Service at Koginga Beach within Homa Bay town. Photo: Sitna Omar, KNA.    Facebook",
+   "publisher": "Facebook",
+   "published": "2026-12-04T14:23:27Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [
+    "Beach Energy"
+   ],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
+   "title": "Trump Fails To Fight Offshore Wind Turbines, Again",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPaFB3ZG1GTm9LMnF4OW5IZ1dackphblF6ZEZ2LXlQLXlmYTRoTXV2QThSaDd2XzRFQ0xkQ3JYU0VJTHZrVWdpSTE1T3M4RWdsS0hsb01qYnd3dllEQmNPb2pMMHdxWUhKX1dUazhHZ2pvbmtyNUJnM1FCUXRJWlN0SlZEZEY5eDE4SGRRTmpLeUdkWkZIWFZNeURVS3lVRHJubXhiLXlzMG13UGwyT0YwaUhZX05pSXhGZTluRS02aWR3NldkWllKT2g1OHZWU3RkOE9GUmFtRDZzQW41bms1NDVIN0VtaTg0aDF6LV9uTEpOWkFZQS1pWk12Y3hpSUpRbzVlZlJDZC1Eem1BWm5jQjJnSFNkLVE1YTlYRjJtN1g0V0RCUVdBbA?oc=5",
+   "summary": "Trump Fails To Fight Offshore Wind Turbines, Again    Trending Now Sustainable Construction",
+   "publisher": "Trending Now Sustainable Construction",
+   "published": "2026-12-04T13:19:43Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
   },
   {
    "title": "农事“丰”景｜澳洲淡水蓝龙虾如何安家塔克拉玛干",
@@ -162,6 +413,27 @@
    ],
    "projects": [],
    "first_seen": "2026-12-04T10:36:50Z"
+  },
+  {
+   "title": "Scottish Government grants consent for 3.6 GW Ossian floating offshore wind farm",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMGFPc2stSG0zeEVHbTNyajhEaVVfUzBlZk9rZTRRT2NiajZOcmxBTmtiM2dnbFo1cUJGTVNuNC1oNElmbGQwdW8wc2pzVnZuUng5SHQ4WWtYdlo0MkNJemJNREpPUV9wSjh4VUpHSGVUTGNwOUo3djkwV2NKZkVLS0hJRkVJT3dPV09LdzBKZ1B0ajNGQnhhQ3FvQmhObnByZHdmbktIOWdOMllsNGZvZ1h5Qk8tU0ZiWkpCeUtJVFBZZHExTm5Rdm1sQ0dlM3p4ODF4V3d5VGc4dw?oc=5",
+   "summary": "Scottish Government grants consent for 3.6 GW Ossian floating offshore wind farm    Windtech International",
+   "publisher": "Windtech International",
+   "published": "2026-12-04T10:19:01Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [
+    "Australian Government (DISR)"
+   ],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
   },
   {
    "title": "A world-first LNG carrier completes first visit to Chevron’s Gorgon gas facility",
@@ -710,6 +982,27 @@
    "first_seen": "2026-12-03T20:58:10Z"
   },
   {
+   "title": "Ossian floating offshore wind farm in Scotland granted government development consent",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVWtEdktISHNUdnhJYjNSMkFIN1VyQXhBc2RrTDRnazBId0FoZmt1SW85UUZLLXltMTBneV9RT3NILW02d0Y2RW41dVJ1bVpVQlNLSE5ZTGdpQno2aUI3Y3ZJTEJLVEFHTUZubUphMjhtN05IYlNkZEszaW9Hd1VDX2dwYlpIZXVlRTNRQ0d6d2FHWUdQS2hnWGdYd1pVOGdmYUhkTFhWMzRTOHVCNFU5eG16eDB4UzZTaW11SkF0RW4?oc=5",
+   "summary": "Ossian floating offshore wind farm in Scotland granted government development consent    Construction Review",
+   "publisher": "Construction Review",
+   "published": "2026-12-03T15:50:11Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [
+    "Australian Government (DISR)"
+   ],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
    "title": "South West Water abandons plans for Par desalination plant",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45Y1dHTll4Z25EYWVaSnQ1SkxhYk1jekhIVjVWdmhvZTNHUjdtemVPX3NIMWJrTFJlMklFSUNaVTRDVVZwZWE1TjRHQnFWTlVGU0hZUWV3VVRZakU?oc=5",
    "summary": "South West Water abandons plans for Par desalination plant    BBC",
@@ -729,6 +1022,44 @@
    ],
    "projects": [],
    "first_seen": "2026-12-04T10:36:50Z"
+  },
+  {
+   "title": "Zeevonk offshore wind farm phase 1 takes FID as Vattenfall and CIP plan 2028 construction start",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQVBFME5FMHBWR2dEbnlzMUp4MWU0WGVXQkh3bjQtUVlNQ2NkMTlyN0lYZHBCbk4wRWw2OXgxQnBwSDBfelNrWFlOd0laVVo2X1FmSDFETU10UnphbG16Wjc1UVJMXy1CQy03TklfVzVKaW81eFZwNWo3X0xUTkVkX3c0ejN0aURxUU81b0tHbDY4TXFHdHRVb0ttdVAtUmhCdGhPRERGLU52YzhOX043LXRwTlVrUC1rZGZzb3R0YmYwcDQ4eTRmYjdDOHlDQQ?oc=5",
+   "summary": "Zeevonk offshore wind farm phase 1 takes FID as Vattenfall and CIP plan 2028 construction start    Construction Review",
+   "publisher": "Construction Review",
+   "published": "2026-12-03T15:15:11Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
+   "title": "Offshore Wind Developers Gain Exit Option in Germany Leases",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbk51R2JoVFk4dnZrTlpMR2tvZm51bWtmTW1wcG5JRGJoY213ODZmbGVTYktwb0o3VGpBRUtyYjNmUTBYWW01d0pqTGxiMzVEalNLQ28zdjJUY0hRTURvYWxPQUhlNEpHQUVpQjhrZ1hlT3UwYU9RdVRRSXN0eVdnV3pZcE15OTRwYWgySEFzUTA?oc=5",
+   "summary": "Offshore Wind Developers Gain Exit Option in Germany Leases    NewzTodays",
+   "publisher": "NewzTodays",
+   "published": "2026-12-03T13:59:54Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
   },
   {
    "title": "Natural Power Supports Muir Mhòr Offshore Wind Farm Through to Consent",
@@ -1060,6 +1391,25 @@
    "first_seen": "2026-12-03T20:58:10Z"
   },
   {
+   "title": "Norway won’t rule out Chinese turbines in offshore wind, energy minister says",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45SC1VNURialRwRXlpRjE5NG0ydWl0WElUUVFYZzUwQlU2ZTBRbVJ4d040RHZfUWhNNUg2d1doajlnLTc5VTZHODV1em41ME5zRzhqOWE2Z0hSUGk0SVhrVWtiUGowS0F2R3Vv?oc=5",
+   "summary": "Norway won’t rule out Chinese turbines in offshore wind, energy minister says    EnergyWatch",
+   "publisher": "EnergyWatch",
+   "published": "2026-12-03T08:00:00Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
    "title": "Australia, Brunei deepen cooperation on oil and gas decommissioning",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUzRGbzk2MmJmV1JjWmtZSzJSQmhaQ3Y3dGpXMUN5T0JoMUpWTTN4Yk1vNlF0dl9FazctV19tVEg1cWxSS1BYcG9pa3d1YVJzeXFUQ09MQTA4LUI5akNHdjYwc3ktTml1VUNSRENDcUgyT2xMZ2FGSmVkQzJseUhVdUJTX2ItRUl2anh5N2JrOGpEcTFjeW94a2Y0Q3RXQQ?oc=5",
    "summary": "Australia, Brunei deepen cooperation on oil and gas decommissioning    Borneo Bulletin",
@@ -1259,6 +1609,25 @@
    "subcategories": [],
    "projects": [],
    "first_seen": "2026-12-03T20:58:10Z"
+  },
+  {
+   "title": "Antarctic krill fishery receives sustainability certification despite concerns - news - Mongabay",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYzkwbWc3bnQ3US1Hb3dTdUREUXk4TXV1aW1kVUQxZkNVU3V6bVBoYmNjTl84MkljQmVxUEdHZzhHNF9BQldBZmZaYWhiTlgteGYwLVJwQ1lXT2puUzdjV1ZTMGlYdmdqVFduUkw2dlVOSVNLS1RJa2NSQ0dqVVRWSHJ2X0RFQlBXYmRYMkhkbUJSaUhsZ3dERE9fa3g0SXJ3bEd2NmtCcmdfLXdJN2Y5YWJleEdZSk1iaG9B?oc=5",
+   "summary": "Antarctic krill fishery receives sustainability certification despite concerns    news - Mongabay",
+   "publisher": "news - Mongabay",
+   "published": "2026-12-02T23:46:25Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
   },
   {
    "title": "Australia’s domestic gas scheme to test investor confidence",
@@ -1772,6 +2141,44 @@
    "first_seen": "2026-12-02T16:41:55Z"
   },
   {
+   "title": "Germany opens one-time return window for offshore wind sites",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb01EVzBZMTJVaXhpTW5TS2hTNTNHenZNX0tFLVRzVXRXVUxnOFFlanhoaklXTEQyTTB6Ykw1RjVlSzlhVjBYaE9jb09fSHRUQmJONDRrbW1tYWhaU2MyWk93U1JQRlZDZlBrU3QtX1FGRUxvaVFxRnhOZmdYenZtQWVudkROVWVrYW0wQmRSeUpKTFlQNlhoWmNRTjljNzY3Nk1QOGRUenU1M2d0S1JBY2VmNA?oc=5",
+   "summary": "Germany opens one-time return window for offshore wind sites    marketscreener.com",
+   "publisher": "marketscreener.com",
+   "published": "2026-12-02T10:51:24Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
+   "title": "Bahlil提议出口净液化天然气到新加坡的价格为每千瓦时4,966 印尼盾",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmtRZHJkaFN1MDlOU21GNDZsV0NyMEtZZ25qWU9NRHFkeTFTUGp5bTQ1YW9mS1pyT3lQRlRyYTNjcUlqS1JNZjFzQVVtWUctV1gyeVNUMVZic2RwZlJhSjJFbXhWVHB6Nng2MVZtWkVlRGhWRHVtSVFTLUJBOUszUmRsTUdHUHV6SXJDU1BUc0twaE5kOFZZcU1YZHJyOW5Rc25lNEJ5akI1YjQ?oc=5",
+   "summary": "Bahlil提议出口净液化天然气到新加坡的价格为每千瓦时4,966 印尼盾    VOI.ID",
+   "publisher": "VOI.ID",
+   "published": "2026-12-02T10:39:59Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
    "title": "The EU's Russian LNG Import Bill Hits $11 Billion Ahead of Ban",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZU14UTRUN0RUZjBad204UzBMd2V3Zm0zR2tEZlE0Y19GWnEzX0J1bzdFd01rNWZPd1JPaV9Id3l5ekdhTUpvdTRrSEhJZnlIN3dRcHBwYVMyRTBTNWdmdWx0UWFHTC1KdVFKaTRWUFZaQzFqdUZhMm1za1NoUXp4MUN3X1pJRGRseDQtVVJ3WUpfQ3hfbnV4SC1TUFU2cUV6aEd5XzJFa1NGcUx0c1EtWmV4MjBpaWPSAbwBQVVfeXFMUFlESlZRZVROTDhicXlSdHk3M19Nc3F6YjllaFRMTjN1b3BQbkZLS0stTG8zUDZQYWFjUkl4U3RqSThFMnB4VUNyS3c4TElIQWJyTEY3dFB5WndOdzRuSTFqMWFma0NJRWtqbzlXelYwemFUcU1IZHlDanRONWZpNHNXbjYwYVhfeDVoNzZpSmV6WnY4RlAtMW9PQjNUUHJCb2w2bTVNRUViTXlyVndGSllmWFVfbndwNXdtMWQ?oc=5",
    "summary": "The EU's Russian LNG Import Bill Hits $11 Billion Ahead of Ban    Crude Oil Prices Today | OilPrice.com",
@@ -1811,6 +2218,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-02T16:41:55Z"
+  },
+  {
+   "title": "EIG's MidOcean Takes 13.05% Stake in Santos",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUV9mSUdkazhLMG9NQ29aUXc0VWxzTjQzOEZ4UWc4emlxQmFnai1KaEc2dWdfS3ZRZTFWZk5DeGpqaUpQM1Jib1lMalByS0ZnVjhfZmFVczFQT3h6TFQxNnR0em9HQlkxV19Vd2syam43UnhQeGZsV2d3SzhLTVIyM3RMcnZtQkU?oc=5",
+   "summary": "EIG's MidOcean Takes 13.05% Stake in Santos    Offshore Engineer Magazine",
+   "publisher": "Offshore Engineer Magazine",
+   "published": "2026-12-02T09:12:46Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Santos"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
   },
   {
    "title": "La Réunion puts aquaculture on its 2036 food sovereignty agenda",
@@ -2588,6 +3014,29 @@
    "first_seen": "2026-12-02T16:41:55Z"
   },
   {
+   "title": "TotalEnergies and RWE Create 5 GW German Offshore Wind Hub",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYzNlNktuendDUjFFbkxxOEt2MFMweXVWOUZkLWNkSEUtUnpKaWxTNDRQejByaWp0MEpTYXdBMUFxbUU0RmJqNlJPX2RtczY5Y3RraGQ3TWtxZkQ5c2RBR2ZEVG5PN2FVaURMSUpxRkNieFJlUkhYUmV5eF8yd0V2Vi1sRmJxQy04cVQ0bTBRVkEtX1dYaVhadzdyb05rZ9IBowFBVV95cUxOblRkOGlfVFFxem9FZnJVY25QVzZldXViX1YydnY4V1lONjlsQTRPY3RvVjFyaXd1amhKdWozR0h0M0xteFV6ZVJVeEw2alJHenBaQnNpNEY3Q1JIcnlxU19iUWZ2QmgzS2V5eUVKellpZGJQc3ZScnFfdF9HeFB4R3VMQ2E3RTJodEZiOGVneG9SalNJUjI4dHRPOTFNbUs4OE9V?oc=5",
+   "summary": "TotalEnergies and RWE Create 5 GW German Offshore Wind Hub    Crude Oil Prices Today | OilPrice.com",
+   "publisher": "Crude Oil Prices Today | OilPrice.com",
+   "published": "2026-12-01T10:15:45Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [
+    "TotalEnergies"
+   ],
+   "states": [],
+   "categories": [
+    "fossil",
+    "renewable"
+   ],
+   "subcategories": [
+    "Oil & condensate",
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
    "title": "What Does the ACHIEVE Programme Mean for Carnegie Clean Energy (ASX:CCE) and Wave Power?",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPME5udjctTkhQQjNpTnZQWnRMaWNUTmhtQTJJa2ItcnAzSlM0QVhrQ3VrT1lLcEU5YTh0YUZSTU5QbWpPOTA4RVRQaGQxYlo2Tk9ZN2lYMnB6ZDZVR3o4TGRhZXhuTjZHb3p2emFrUzJxaWRQaklveG5pV0FOSnhQb1R1YWVVd2YyRmMzX0tPSlhZazg5WEpRTFdNVXlxZkd4VWZlQTlXYmlSTHo5LURmMkRHbUw3Ry1qd2ZidFVQc0c?oc=5",
    "summary": "What Does the ACHIEVE Programme Mean for Carnegie Clean Energy (ASX:CCE) and Wave Power?    Kalkine",
@@ -2848,6 +3297,27 @@
    ],
    "projects": [],
    "first_seen": "2026-12-02T16:41:55Z"
+  },
+  {
+   "title": "TotalEnergies (TTE) and RWE Complete Share Swap to Form 5 GW Windbostel Offshore Wind Cluster in German North Sea",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU2hoWl82TDNISEMzRDduUFhhMHFIbVJkZ2tpQVJ5NkNIcXpLaEJQdWJaUjNQUnk2SG1xYUZ5c3dNOU1VX2JrclRuQ2kyWlpNUTVmOW5PakUtd1FGSDRRNC1XWUNPb0p6VWVmSGh3UnRJSFRIamN6bUNRVl8zZl82LUhZdkc3NGlCendGQk9wM3hfdmdnTURJZTBXLVF0dmEtWWhUSmpraHNoUFJGQkpoWEZia2J0SE1ndEo1aUZwUUY4MFBRZ0JpQmk0X1JJOENScDlKbFBVYWhkOEQ2MUsyWk9Hdmthamc?oc=5",
+   "summary": "TotalEnergies (TTE) and RWE Complete Share Swap to Form 5 GW Windbostel Offshore Wind Cluster in German North Sea    kalkine.co.uk",
+   "publisher": "kalkine.co.uk",
+   "published": "2026-12-01T07:20:00Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [
+    "TotalEnergies"
+   ],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
   },
   {
    "title": "Dark truth about Aussie Christmas seafood revealed",
@@ -3166,6 +3636,25 @@
    "first_seen": "2026-12-02T16:41:55Z"
   },
   {
+   "title": "Jeonnam II Offshore Wind Power Co., Ltd. announced that it expects to receive KRW 8.544 billion in funding from SK Innovation Co., Ltd.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTXNvSjZZR0xZS3phdlg5T3ZJSW5keFFZOG1OZ0lBbjJ0UzR6UGhnSjNOZng1WGhNX2IzdUxDY3lOWk1RWTFMXzI2b3ZsTkR4Um5kUV9GN0FZMlMwVVhiN0RvaDlINUJrQzdCQnk1cmgyM2JZU0w3ZnZpeHV4bmVjUGpwME9xOWdIMkQ2SWd3N0tfazBPb0gzdmlWRWlqZm5VSTJJT2k0WF9uSHo1MTQ1bWZIT0N3eUc0bnFxaWdRWGx2UGF0bG4yVVZtQzdibkU2YUtacktVSDlTLTVIckZ2S3k0b3g?oc=5",
+   "summary": "Jeonnam II Offshore Wind Power Co., Ltd. announced that it expects to receive KRW 8.544 billion in funding from SK Innovation Co., Ltd.    www.marketscreener.com",
+   "publisher": "www.marketscreener.com",
+   "published": "2026-11-30T23:00:00Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
+  },
+  {
    "title": "Equus Gas Project Showcased at Western Australia LNG Forum in Tokyo",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR2JqRC1wN09wUk5ieG1HTzEzOE5nYUVRUkZ6WW0tLXdmaEs4NUNCNGYtWGtYOVl2SFJ0cC1HX0h3MjBlSkNiemJ3ckd3U0xaUnk2Qm5WbDRzV3ZpVTlYSXBGUm9mdXBaX0Y2X09xbjU4MWRsY01vaVhlZG9BdnpTU1NjeXA3ZzcyUF9hcC1oeUFyWEJsM0dvaktPakR4LXNFUnp6UFB2QVpRb1IyMk5nRE1YczhnNVBxTWNB?oc=5",
    "summary": "Equus Gas Project Showcased at Western Australia LNG Forum in Tokyo    TipRanks",
@@ -3305,6 +3794,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-01T09:49:08Z"
+  },
+  {
+   "title": "Argentina LNG advances with US$ 50.75 billion investment",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxRnBnbjIxOWo4UXNyM0NIRzIxOFlTaHdOX3JRYThZR3FaMkZ0V3hwZ2tVYklkRTlHUGNhWi15aDlXcUtxX0EyN1A1c3dPdXRrdktFTjFCanZXeHU3YTFOUlZYZ1hKUElGbGNfcl93alBqc3RCZ2NPT1BB?oc=5",
+   "summary": "Argentina LNG advances with US$ 50.75 billion investment    Inspenet",
+   "publisher": "Inspenet",
+   "published": "2026-11-30T20:32:33Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-06T02:13:34Z"
   },
   {
    "title": "Inter Array Offshore Wind Cable Market To 2035: 66kV Shift and Floating Wind Support Growth - News and Statistics",
