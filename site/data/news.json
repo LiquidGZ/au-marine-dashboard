@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-06T02:13:34Z",
- "added_this_run": 26,
- "total_items": 1693,
+ "fetched_at": "2026-12-07T02:24:36Z",
+ "added_this_run": 21,
+ "total_items": 1714,
  "earliest": "2026-09-30",
  "errors": [
   "offshore-energy: HTTPError: HTTP Error 429: Too Many Requests",
@@ -9,67 +9,67 @@
  ],
  "per_source": {
   "gn-lng": {
-   "in_feed": 34,
+   "in_feed": 37,
    "new": 1
   },
   "gn-gas-policy": {
-   "in_feed": 33,
-   "new": 0
+   "in_feed": 29,
+   "new": 1
   },
   "gn-decom": {
-   "in_feed": 8,
+   "in_feed": 6,
    "new": 0
   },
   "gn-wind": {
-   "in_feed": 58,
-   "new": 13
+   "in_feed": 54,
+   "new": 5
   },
   "gn-wave": {
-   "in_feed": 6,
-   "new": 0
-  },
-  "gn-ccs": {
-   "in_feed": 18,
-   "new": 0
-  },
-  "gn-aqua": {
-   "in_feed": 38,
-   "new": 2
-  },
-  "gn-fish": {
-   "in_feed": 56,
-   "new": 2
-  },
-  "gn-desal": {
-   "in_feed": 11,
-   "new": 0
-  },
-  "gn-cable": {
-   "in_feed": 13,
-   "new": 0
-  },
-  "gn-ports": {
-   "in_feed": 16,
-   "new": 2
-  },
-  "gn-minerals": {
    "in_feed": 5,
    "new": 0
   },
+  "gn-ccs": {
+   "in_feed": 15,
+   "new": 1
+  },
+  "gn-aqua": {
+   "in_feed": 27,
+   "new": 1
+  },
+  "gn-fish": {
+   "in_feed": 57,
+   "new": 4
+  },
+  "gn-desal": {
+   "in_feed": 17,
+   "new": 1
+  },
+  "gn-cable": {
+   "in_feed": 8,
+   "new": 0
+  },
+  "gn-ports": {
+   "in_feed": 11,
+   "new": 2
+  },
+  "gn-minerals": {
+   "in_feed": 6,
+   "new": 1
+  },
   "gn-zh-energy": {
-   "in_feed": 21,
+   "in_feed": 20,
    "new": 3
   },
   "gn-zh-wind": {
-   "in_feed": 6,
-   "new": 3
-  },
-  "gn-zh-fish": {
-   "in_feed": 18,
+   "in_feed": 4,
    "new": 0
   },
+  "gn-zh-fish": {
+   "in_feed": 17,
+   "new": 1
+  },
   "gn-zh-other": {
-   "in_feed": 4,
+   "in_feed": 2,
    "new": 0
   },
   "reneweconomy": {
@@ -78,13 +78,268 @@
   }
  },
  "by_month": {
-  "2026-12": 178,
+  "2026-12": 199,
   "2026-11": 917,
   "2026-10": 597,
   "2026-09": 1
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "Regulator Monitors Woodside's Pyrenees Oil Project",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOFphejBtZUJDbnJYTm04dE9zeG9Mc0xHUE5iTzRTMU5KUU9QUkRucnRzdk83SFYzbGU2cnlkSWlUcGNBeXRTTEF1YVlxX0FZcnZTcVFOSHdvS0NuTDRJekFhTnVBR1hzX1prLUZ0QUt6eEk0M1lnVmpVVkUtcnZ2bFgzbVJvMF9zbDl3WmVpS2YtX2xX?oc=5",
+   "summary": "Regulator Monitors Woodside's Pyrenees Oil Project    Wisevoter",
+   "publisher": "Wisevoter",
+   "published": "2026-12-07T01:33:00Z",
+   "source_id": "gn-gas-policy",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Oil & condensate"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
+   "title": "Katter Criticises Great Barrier Reef Gillnet Phase-Out",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON1BRMnpNRHNsYkNsTm9JM0pKZnYwSlpwLW0xSllXYlZMTVV3bnI5ZnhidEVySU1TN25iYjA5WWRSOWZxMzB4d2VrRHNTSWgycnVrRkhBenVfYm1PdDJyQXNLWVNVYm5xWkdMbkMxY050SXIxdV9GQTRRek9tbUVHRmdSX0NSZHFxX0EzLUUyZw?oc=5",
+   "summary": "Katter Criticises Great Barrier Reef Gillnet Phase-Out    Wisevoter",
+   "publisher": "Wisevoter",
+   "published": "2026-12-07T00:46:00Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "QLD"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
+   "title": "Great Barrier Reef gillnet phase-out will raise fish prices and imports, Australian MP says",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNlRXYkJVWHlpYjBNckFVZ1YwUmctQjBXQWpNUmJNR242a2NJdzZTVUh2dGRjOW1zX0pSZUxWakVOQnVjWk1HcmNoSVNEWDBnMDd5U2c4clhsYXplN2NmZ2lvMG5QWm1WWlhBR2JsQ0hlLU96VkhHMUZhc09aODZBYjJ6dlRsZC1pUDh6TWlxaDFfanEwNVHSAaMBQVVfeXFMTUtWbDZXY2VnNDVLWW5xN0NMVk41dk0yem9FalBxZnNkV1EtbU9NdlVES3ljMDdKVmhzWi1LVWFOT3h5QnV6UVJmbFBCbi1SOEFUa1E0SnVXOVIxWndaYmJibnNtdVVuc0F5Y3hqMGd2QTg3TGJReTVyQ1h2M21OWFNLMHBCOUtwMkg0NXBrcUluc29YQjNmbFE0M21pNmVESllVOA?oc=5",
+   "summary": "Great Barrier Reef gillnet phase-out will raise fish prices and imports, Australian MP says    Baird Maritime",
+   "publisher": "Baird Maritime",
+   "published": "2026-12-07T00:32:13Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "QLD"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
+   "title": "Weak mag. 2.9 earthquake (unconfirmed) - Indian Ocean, 170 km west of Lagrange, Broome, Western Australia, Australia, on Monday, Dec 7, 2026, at 08:19 am (GMT +8)",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0w1Z1IzZTJxbmpxRGdvMjdHbE5ZMHNySWpZd1pUOGM2Ni1oX21KY19ZaEFlRnN2S3g5b3M3QUpicm56Z29GWnZmRnNxaWxfYWNicEV2UThYdjFKZXQ4WG54VUZCY0NmUVlSc0oxRGtVdFM0VnpRbGJpajJPSlVRRVI1NHVZRUt3M3E0aVVPNDlneFc4R1kxZHRZb3NQWFY5bTJyUEltcnVEQXZI?oc=5",
+   "summary": "Weak mag. 2.9 earthquake (unconfirmed) - Indian Ocean, 170 km west of Lagrange, Broome, Western Australia, Australia, on Monday, Dec 7, 2026, at 08:19 am (GMT +8)    Volcano Discovery",
+   "publisher": "Volcano Discovery",
+   "published": "2026-12-07T00:25:55Z",
+   "source_id": "gn-ports",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "WA"
+   ],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Exploration & appraisal"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
+   "title": "County sees offshore wind as viable renewable energy source | Your Turn",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNcng0b1RCaExnNkZ1U3JOb1JZMllFYW00NVg5RmdoLWlaejhseFFkYlBXOHlwR2NvSWpwNEpNR2hBRC1kZ3hiekdlYkpOVktyYkpROXAzVDVCWVFNeEpreTl4OVpvb3ZxZEdsRQ?oc=5",
+   "summary": "County sees offshore wind as viable renewable energy source | Your Turn    Modesto Bee",
+   "publisher": "Modesto Bee",
+   "published": "2026-12-06T23:58:00Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
+   "title": "Pacific Fisheries Body Adopts Albacore Measure Without Allocation Deal",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHFrejk2ZDRYU0lwS0NIQWwxTWhYMkI5SWowaVo5NnNqaGpJbW9aNWgzX3FTWHJmRmNmNlduejNYRVFMWXZIWVlCTTV5MXQ4QWFBQmtRX1Y0M3hvMmh6SWtETzdzSTVsTjhFTXhSMW5wZG9vbTBKeGZzSG9JMWZvdEFJSmdFWkt3RXJVMDNtWlZKakZJ?oc=5",
+   "summary": "Pacific Fisheries Body Adopts Albacore Measure Without Allocation Deal    Wisevoter",
+   "publisher": "Wisevoter",
+   "published": "2026-12-06T21:24:00Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
+   "title": "Delivering Kangaroo Island’s latest desalination plant",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRjA5N05RUTI5bmlxSXNzTnFKd3l1NUF0dG1OZGQyNWNJWUpfeklvVkFZWkFqV3VuaEpZRXhmN2lKVC1GS1JRS0pYc2M1QVgtdVc3WUtLRk5PZ2g5UDBXdnpfMC1BaEVvNzczckxaN0dkNmkxeU9hejdR?oc=5",
+   "summary": "Delivering Kangaroo Island’s latest desalination plant    www.wsp.com",
+   "publisher": "www.wsp.com",
+   "published": "2026-12-06T09:49:48Z",
+   "source_id": "gn-desal",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "other"
+   ],
+   "subcategories": [
+    "Desalination"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
+   "title": "China's offshore wind power installed capacity tops 50 million kW",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc0NFV1VsM0N0aDFyZ0hoWTA5SDZfQmhQOFlET2dqYlNZVk02N0RDcWZGSGFiVmZSMmdHOU1CUThlRTEzM0lEZGhfbHhpMC1rWTZ6R2tlNUZVZjgteC0yT3dBVkFJZkR0TEpoNEZ1RFY0b0hrTXVnWmVGOGNQa25DdHpDNHR2bERjQ01DZ0c0Y3hoUHZIaUJiX0Izc21aTnJ1a1lIY0J4WUxKZ0VKNlpBZjF6bzU1anM?oc=5",
+   "summary": "China's offshore wind power installed capacity tops 50 million kW    巴士的報",
+   "publisher": "巴士的報",
+   "published": "2026-12-06T09:06:00Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
+   "title": "In Chiba, world’s first carbon capture for steel faces cost and community challenges",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQVJ6SGFIWjBuS0EyYzczejZDTGNNOXZIQU84Uks1d1lsMkxBVWhUN1JMTDdHWG9aclVOc2Q5Ym5CVUJyVXVNelVmNnN2b0ZIdkJhQ3kwZ0tnSGtXd0tjckZBNzdSLVZKLXp6OEtGWTFHMHZ4QlJYQ0ZkU2pIdFA5eXRITnVaWlJ0Vzc2UjdWZDhqZw?oc=5",
+   "summary": "In Chiba, world’s first carbon capture for steel faces cost and community challenges    The Japan Times",
+   "publisher": "The Japan Times",
+   "published": "2026-12-06T08:51:00Z",
+   "source_id": "gn-ccs",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "other"
+   ],
+   "subcategories": [
+    "CCS & gas storage"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
+   "title": "半场战报：悉尼0-2墨尔本胜利，桑托斯、吉列尔莫-梅破门",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlRlYxOWozNDFHMHc5Wkd4ekd5MjBEMXdvMzM5dm8xLUk1Q0NmbTg2Z1JhMXM3VGh0bTBQYjI2SG4xbzlpdjVHTmppSXJzNGpiV25lbk4xdw?oc=5",
+   "summary": "半场战报：悉尼0-2墨尔本胜利，桑托斯、吉列尔莫-梅破门    懂球帝",
+   "publisher": "懂球帝",
+   "published": "2026-12-06T07:00:00Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [
+    "NSW",
+    "VIC"
+   ],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
+   "title": "澳洲岛屿靠稀有海鲜出口创收数百万",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ra1JjRUxLbVFaLUhNYVV2RHNXeUh0NDlFWHJyRFJBeEtYaEhVTTg3cnBycm0wRlI5NXg0bEpyV1V5M2lRbXdWTVZtSm5UaWdQc2pDZHI4NnVaa0tqVFlfS0p3?oc=5",
+   "summary": "澳洲岛屿靠稀有海鲜出口创收数百万    1688澳洲新闻网",
+   "publisher": "1688澳洲新闻网",
+   "published": "2026-12-06T03:12:45Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
+   "title": "Wild harvested in northern Australia and highly sought after in China, a tropical island paradise is hooking its future onto an unusual seafood. - ABC News & Headlines – Australian Broadcasting Corporation",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd3FHTk0tYVNKWm1wZUxBTVNzbTJTZUNVOWtMR0dWang4NGMxNFBjY1Q4MFdQSTVmekU1dE9pU3VTQzl4Rk9tOHd5dnZEVHBMMmR0b3I3Yno5Y21sbWY3a1hZNm5VQ2lPVk10ellGek5YSkdicG1yalhJdGhKV1BjSmsyaUI1M1V4cUJqTU5B?oc=5",
+   "summary": "Wild harvested in northern Australia and highly sought after in China, a tropical island paradise is hooking its future onto an unusual seafood.    ABC News & Headlines – Australian Broadcasting Corporation",
+   "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "published": "2026-12-06T02:52:00Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
+   "title": "Tassal demands end to fishery bans after tests",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPOEk1V2xKNDlKRkU5OTZnbEVKWlY4U05ia3pjcU5mbF9tbnpUblRkRlBOQzI5cDV2eHI1Y2hMNGdLVXR5SGdUbXpzczgtU09wOEFzZWpqTUNvb2p2RW1UeWNFNXMzY2xSMDk2MFpTR1huZVJIdkZudmlUS1dCMXc3bmZOM1d1eFZBSmMxWEt0ck1KY1BrQmpPRUthSDNoTUhiNXVzZW5tY1NhWkFORm9DeXJkSVRHQjVyLS13SXhrOTJ6cVlZV1o0VXRSRUN6MWhMVlVvdkN0NDZwV2k0NjNLb3JQTmk5S0tUdWlMMm5FdUZZdWFlZS1hQXJnMGg0UjJyaHhlUFhXRQ?oc=5",
+   "summary": "Tassal demands end to fishery bans after tests    The Mercury",
+   "publisher": "The Mercury",
+   "published": "2026-12-06T02:24:00Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [
+    "Tassal (Cooke)"
+   ],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture",
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
   {
    "title": "Weak mag. 2.8 earthquake (unconfirmed) - Indian Ocean, 172 km west of Lagrange, Broome, Western Australia, Australia, on Sunday, Dec 6, 2026, at 07:24 am (GMT +8)",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcnNjcFRLVTcwQ3dsc1FKUVRJbjlZdy1YUndhcHZULVJTR25aTWlDaDlteUQyNG4wSjRSbGlGR2l1TkxDc3ZfbjI2VDVQbjZyTy01dnVYN0g0bkxDOXNRZXVxYjBJclduVDJOUy1OS1Y0YV9WeVlkUTZkT05iOGpGMnFSUlRCMEdwQTNSSlZ3d1JQRngyM3hCMGRZUkx0bzFHVmFic1V5QXBtb3R6?oc=5",
@@ -574,6 +829,27 @@
    "first_seen": "2026-12-04T10:36:50Z"
   },
   {
+   "title": "Santos (ASX:STO): Gulf Shipping Risk, Supply Recovery and the Oil-Linked LNG Connection",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM25qWUFGRmh3YjU0YnBQaEJRSUxLR21JNWRIUzlkYXFQYnFjdmdEVTNvMGY5MDFuUEMwbkljc3JkbncxM3pMR0taSkhkRzBURi1aNkh3LUtaYU9rLTN1NkxDQ1Y4MmZtRHV3VzdaUGx1U2tMNk5NTW5ZUk9JTGNwYXJhcTJDcXF0MVBwUFI5S1hoMTJoUVFpTWc0SVNYLU5uVmNuMTZ0NVExUldnRHNZVWJNOVJ1M1BDbGdJYXVIQQ?oc=5",
+   "summary": "Santos (ASX:STO): Gulf Shipping Risk, Supply Recovery and the Oil-Linked LNG Connection    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-04T07:01:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Santos"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
    "title": "CB&I ties up with Timor-Leste's Ministry of Petroleum and Mineral Resources to advance LNG, gas and CCS projects",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTWl1ZENZOEVFV21zeXRlRlpkWUFVZ0toRm1yZ0lvTTZTTGE3S3kxR0VQR0I1dERrZjNBWERTQnJiSWRXTjdFc2pnb0FYdVNHcm1zdUUwOFZnMUVPaEVLZ0tjSjVfRmpRaEN1UVNkRDhaa2JZNWtzRjFvLWlhNTB2YTJOTmhDaWZvbG4xbUNhTTY5bkhSUnJraTdQVjNLNDZGdkE?oc=5",
    "summary": "CB&I ties up with Timor-Leste's Ministry of Petroleum and Mineral Resources to advance LNG, gas and CCS projects    Upstream Online",
@@ -757,6 +1033,25 @@
     "FOS-015"
    ],
    "first_seen": "2026-12-04T10:36:50Z"
+  },
+  {
+   "title": "Seabed Mining’s Refinery Is Not Someone Else’s Problem",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMXJZT3ltNmg1cmQ2UXA4SnUzZXZ5ZDJvWmE5U1NVb2c0UVg1QnR6OFgydEZfUEgxcENjR243M0hRc185OElIUGIzblRlaTNna2RvbGJYOWVUNzF5dnpVYWlZUGNNWWdOeUdCYWxybklwcWNtaXdkNnpTaDRtVjVXQXpmWC1FN05CclE?oc=5",
+   "summary": "Seabed Mining’s Refinery Is Not Someone Else’s Problem    The Energy Mix",
+   "publisher": "The Energy Mix",
+   "published": "2026-12-04T01:03:03Z",
+   "source_id": "gn-minerals",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "mineral"
+   ],
+   "subcategories": [
+    "Seabed minerals"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
   },
   {
    "title": "澳洲比奇拟最高2.25亿澳元收购桑托斯油气资产",
@@ -1062,6 +1357,25 @@
    "first_seen": "2026-12-06T02:13:34Z"
   },
   {
+   "title": "Marine algae grow up to 521% faster when exposed to offshore wind turbine noise, study finds",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa29ZSDNYOGxldEpkQTRGa1BzSDNGQk51aDlMSlVySnk1dzl3WHVid1pkcWhUMG41S2I3Vm5qTktOVTJWTXpNMTNaV3pael9FMGZfNWk3OTJCY3hqTGlxOVNlY2hFYlR3SUREbXNEMjNjR0p3RTZGSWZlUDJuclp5VGdmMlRqaC1UMGtvNXc4d0w?oc=5",
+   "summary": "Marine algae grow up to 521% faster when exposed to offshore wind turbine noise, study finds    Yahoo",
+   "publisher": "Yahoo",
+   "published": "2026-12-03T13:59:00Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
    "title": "Natural Power Supports Muir Mhòr Offshore Wind Farm Through to Consent",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUNWOHI2VVptQUJSUjdheEhDeUlKX1c5OEJ4MDdVRkRHS3FZcmxWTy1WbWRnbFlSNlB4MzA0dmhZakEtMmpyNWFjbHRSREN1MmFwSk1ldFVvcUF1WG5EODZKb2plY3g5bjlBRXpqbW9TQmNaSHdlLUNFZ01xOGJfZDgwZzlGUUNXVWRlUUtMMlNwRDVCQjUtRWpIQQ?oc=5",
    "summary": "Natural Power Supports Muir Mhòr Offshore Wind Farm Through to Consent    Renewable Energy Magazine",
@@ -1201,6 +1515,25 @@
    "first_seen": "2026-12-04T10:36:50Z"
   },
   {
+   "title": "Vattenfall and CIP Commit to 1 GW Merchant Dutch Offshore Wind Farm",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOGpwa1lMREdWb1J4TFQ5OG55dXdqaFpPWE92ODR0VjFPZzhsMEd4eW5SbF8xWU5xNFNNVjdvVVprOTNwSTZqWWNXX25XVGNxdmtfaEZYem5sV1RqVS1fcTQ0WWtqdG5GR3loZEFIaU1wQTNjM1hnSENNM3NuZVR3bDJwTDhVV0xnVnlhaTI0M1BrZU9ubklJRWZR?oc=5",
+   "summary": "Vattenfall and CIP Commit to 1 GW Merchant Dutch Offshore Wind Farm    Securities.io",
+   "publisher": "Securities.io",
+   "published": "2026-12-03T11:13:17Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
    "title": "Vattenfall and CIP make FID on 1GW zero-subsidy Dutch offshore wind farm",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEN0tMaEVQYnVKTjR2MURLaHZPb1RlQmdwWllqRXRLenIzZFc5ZS01RWhHaUJtWW1BOGx1TGpvT09zNXA3Q0VxaUJ6alFub05VcHBKMG5rUTl4dWpYbDZ2TTJZZzBMbG1iRURB?oc=5",
    "summary": "Vattenfall and CIP make FID on 1GW zero-subsidy Dutch offshore wind farm    EnergyWatch",
@@ -1332,6 +1665,27 @@
    "subcategories": [],
    "projects": [],
    "first_seen": "2026-12-03T20:58:10Z"
+  },
+  {
+   "title": "Port Hedland wins national award for strategic green plan",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObmVtd04zcmxTdzhwcTRaaEg5bmdaUFJFVUxRMXZoN3BJSEEtT2t4X2ZjNXM3NVRuSzVPNXZkZTBhTzlZb2cyQXVjZ3JGVTVFa3kyeTNEYTZaM2JqeUJsR3F3LWo1em12Wl8xRW5QLWxNZ0tUbzlfclg4OUZBeVpJdXpHR2dfQVA5STVfcEloUWJ1amg3OERfRjRUcVh5cEZ3d0lkdVZJNFg0b0RxMS0tYkMxNC1WejVINTRjSVRFMnZmMUo0bnVCWGVaTTU1ZFp3djZRamdaM3hWSDZfWmVzcXFqUUVKdzhiU3c?oc=5",
+   "summary": "Port Hedland wins national award for strategic green plan    North West Telegraph",
+   "publisher": "North West Telegraph",
+   "published": "2026-12-03T08:37:00Z",
+   "source_id": "gn-ports",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "WA"
+   ],
+   "categories": [
+    "other"
+   ],
+   "subcategories": [
+    "Ports & LNG terminals"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
   },
   {
    "title": "Christmas Seafood Price Surge: WA Opposition Calls For Fisheries Overhaul",
@@ -1592,6 +1946,25 @@
    "subcategories": [],
    "projects": [],
    "first_seen": "2026-12-03T20:58:10Z"
+  },
+  {
+   "title": "東京ガス－ＳＭＢＣ日興が目標株価引き上げ LNG 割安調達での上振れに注目",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSEtRQ1NXeDdBT0NjRDVqam9ldVZOYlRjT2tBUkxFWlVaRXZzODVoaGNHNGQ4X0NMRDZOdXlnNnNycWQ0eWRBTVJqM1JuRzhFRDhRWkVtTnRFYm11aFBoMGZhNlFNc2F3R1owUU5keGNBeG51Yk54ZVQyc2xFakRkY09USXM4bHpUUWFB?oc=5",
+   "summary": "東京ガス－ＳＭＢＣ日興が目標株価引き上げ LNG 割安調達での上振れに注目    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-03T01:02:54Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
   },
   {
    "title": "‘Do not eat’: Popular seafood product recalled from supermarket shelves",
@@ -2426,6 +2799,23 @@
    "first_seen": "2026-12-03T20:58:10Z"
   },
   {
+   "title": "E&P Financial Group将桑托斯评级下调至中性",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWVBLRWplZFRqZHdiM0tvd1N3TW4wSmN1XzNHQkpGQU1FWW1yMTBDZDJLeXhsQXlYY19KLWxJanczSlk0dTV5WEp3NU1EZEdEVFdSNXJzOE5KUG5qel9odllpcmI1aFFteDBIRV90Qmc1LWNCSGpydG53S2V4c1lObWdMRmVJZWhibzJCRVNYckRzejFwU0JpMU9oR1pka3BVdXZjdkl4NA?oc=5",
+   "summary": "E&P Financial Group将桑托斯评级下调至中性    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-02T02:44:01Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
    "title": "MidOcean takes significant stake in Santos",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEVyTHN6Nlg3QzRDMnlueGRvaVNoaHY0WDE2RUdWNmdCc1RRQV9kRVVjdUdDT2dTalozSHVjMnYwYmRxcEI2TUhXd0ZGdTR6MkExZ053SXg4NVNVRXViTDNmQXVLVGtXNjRvaUNJU2xXNE5aRk40Q1MwVXc5b01GWmQxZTFta3k5TWJ1RHA1b0FNUUZQdG5mVA?oc=5",
    "summary": "MidOcean takes significant stake in Santos    Upstream Online",
@@ -3197,6 +3587,27 @@
    "subcategories": [],
    "projects": [],
    "first_seen": "2026-12-01T09:49:08Z"
+  },
+  {
+   "title": "RWE and TotalEnergies form 5 GW offshore wind hub in Germany",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWlFKYy1FbTFMWG95Z2xaY0NYcjRKMEFSZU5qNmhjMVNKZ1pWd0kwSlVQNlpfNkVCZV9rTTBVT0ZlM0ZxWmxyWVU1dFdmalFSN3RwTWlIcVN2cmlkZVAzWFdXQjlwTWRzamNYVmVidktJT3YwVzJydWdJcndIZmZfZi1RbXp4MTdUUEZsT1pCYlJIamMtbS0tdWx3ekdxZXo4eXNLSTBYZUZhUWlvU3hCYjVIQWtDRFJIY0JyeGt3?oc=5",
+   "summary": "RWE and TotalEnergies form 5 GW offshore wind hub in Germany    Investing.com UK",
+   "publisher": "Investing.com UK",
+   "published": "2026-12-01T08:04:00Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [
+    "TotalEnergies"
+   ],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-07T02:24:36Z"
   },
   {
    "title": "India Seeks More Subsea Cable Landings Beyond Main Hubs",
