@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-08T07:03:00Z",
- "added_this_run": 61,
- "total_items": 1775,
+ "fetched_at": "2026-12-09T05:29:00Z",
+ "added_this_run": 48,
+ "total_items": 1823,
  "earliest": "2026-09-30",
  "errors": [
   "offshore-energy: HTTPError: HTTP Error 429: Too Many Requests",
@@ -9,67 +9,67 @@
  ],
  "per_source": {
   "gn-lng": {
-   "in_feed": 41,
-   "new": 11
+   "in_feed": 33,
+   "new": 7
   },
   "gn-gas-policy": {
-   "in_feed": 29,
-   "new": 1
+   "in_feed": 24,
+   "new": 2
   },
   "gn-decom": {
-   "in_feed": 4,
-   "new": 1
+   "in_feed": 7,
+   "new": 2
   },
   "gn-wind": {
-   "in_feed": 58,
-   "new": 16
+   "in_feed": 60,
+   "new": 12
   },
   "gn-wave": {
-   "in_feed": 6,
-   "new": 0
+   "in_feed": 5,
+   "new": 2
   },
   "gn-ccs": {
    "in_feed": 22,
-   "new": 6
+   "new": 0
   },
   "gn-aqua": {
-   "in_feed": 34,
+   "in_feed": 41,
    "new": 4
   },
   "gn-fish": {
-   "in_feed": 56,
-   "new": 3
+   "in_feed": 58,
+   "new": 2
   },
   "gn-desal": {
    "in_feed": 22,
-   "new": 3
+   "new": 0
   },
   "gn-cable": {
    "in_feed": 17,
-   "new": 5
+   "new": 2
   },
   "gn-ports": {
-   "in_feed": 15,
+   "in_feed": 12,
    "new": 0
   },
   "gn-minerals": {
-   "in_feed": 7,
-   "new": 1
-  },
-  "gn-zh-energy": {
-   "in_feed": 20,
-   "new": 5
-  },
-  "gn-zh-wind": {
    "in_feed": 5,
    "new": 0
   },
+  "gn-zh-energy": {
+   "in_feed": 24,
+   "new": 7
+  },
+  "gn-zh-wind": {
+   "in_feed": 5,
+   "new": 1
+  },
   "gn-zh-fish": {
-   "in_feed": 35,
-   "new": 4
+   "in_feed": 38,
+   "new": 6
   },
   "gn-zh-other": {
-   "in_feed": 1,
+   "in_feed": 0,
    "new": 0
   },
   "reneweconomy": {
@@ -78,13 +78,755 @@
   }
  },
  "by_month": {
-  "2026-12": 260,
+  "2026-12": 308,
   "2026-11": 917,
   "2026-10": 597,
   "2026-09": 1
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "Salmon farms get antibiotic tick despite concerns",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUzI3TU1sNkw0M3ptR3piMnA0YWt0bndvQlBScE5vcTk3UFRpUGI0bEtPeXk5T0s3LXd3N0diS0d5V0c0YVk5NUxPSVdGVG5nUUpNSnpQeWIzLWtMcDJuelRlTnJNNXRQTXBJcjEwV1FBMXFnYzN5anI2RG9fNXU2bmNKd2NoeE5I?oc=5",
+   "summary": "Salmon farms get antibiotic tick despite concerns    https://aapnews.aap.com.au/",
+   "publisher": "https://aapnews.aap.com.au/",
+   "published": "2026-12-09T05:15:00Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "How can India and Australia collaborate on subsea cables?",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMVFmMzJBb1pFdEQ1TkE3OWdfRDFMR2hadC0tOFp2bWhvYnVmemNONU04RjR1aGhuVGZXaVhRUllqUEJZT0p1WlppV0JnNlZKT0tqb08tWEYydmtmMFBrZlRiMVlnd2JkNHBWWmxDZjB3bUJGbTdWaHFjLWZfOVZ4WHNJSmNRWUNlSERyYQ?oc=5",
+   "summary": "How can India and Australia collaborate on subsea cables? - Australia India Institute    Australia India Institute",
+   "publisher": "Australia India Institute",
+   "published": "2026-12-09T04:52:30Z",
+   "source_id": "gn-cable",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "other"
+   ],
+   "subcategories": [
+    "Subsea cables & interconnectors"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Woodside Energy Group Ltd (ASX:WDS): Why Does Existing LNG Infrastructure Matter?",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMlRFc1hyaHJlblBtZkV6dE16VDdoVTNjV1JYcHlUQ3o1by1iQUpfaUdRbGo5U0FKYzlkTUtHVVpweWNOVjZyeHVrU0JjOXh0MWNrMWxNa2ZKUUFLNGNoWFRKdDN4OHVPc3NQWEplQlVFb215Y1kzclZvUzhybFBrZGhzWWJlWnh5elZOWWtUNmdWMW4xMExUUV9ZR1R5MHMtVUg4X05XcHVPbjVJUEQ0Yw?oc=5",
+   "summary": "Woodside Energy Group Ltd (ASX:WDS): Why Does Existing LNG Infrastructure Matter?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-09T04:41:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Federal Parliament passes domestic gas reservation legislation after extended sitting",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHpfN3ZGYThFZVZMVmt3Ym9Xakx6S2FiRll4YU90Zk96QWhDYmxCdnF4RW1nQ3dGdS0wWXRuOE52VWhYUHhCd0ktQ2lLRFdlVnFIN28zN0pqVEJWWHcyQkdmeHNhNHc3TWRjclN3RW53RG1zWmVLZmVLcFhtWXlaam5SZzkyX3ZTMWI4aExfS05kZTVUUHhZR3g2MDdBYXFNVURPRVNXbmVoUmJEOTQ2LVhwOHJ4NHRiZDNNWVpPSHVQcHhobmttTXlEQk04a2h3VkhJ?oc=5",
+   "summary": "Federal Parliament passes domestic gas reservation legislation after extended sitting    Australasian Lawyer",
+   "publisher": "Australasian Lawyer",
+   "published": "2026-12-09T04:35:54Z",
+   "source_id": "gn-gas-policy",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Domestic gas"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "澳洲三文鱼养殖场获准使用抗生素！渔民担忧岩龙虾、鲍鱼出口受冲击",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aMTRoVTRkZElWV2J2eFU1MVg3QjV2SExsUC13TndFemVPa0hqQ1BnN3Ffa056Z0FpeFNhdy1oRHF6d1c2T0FBRjl1U2NjaXJjVFdEMWFmSVQzQWtxaElCbGVrRXB2TkhFZm5uaGpn?oc=5",
+   "summary": "澳洲三文鱼养殖场获准使用抗生素！渔民担忧岩龙虾、鲍鱼出口受冲击    1688澳洲新闻网",
+   "publisher": "1688澳洲新闻网",
+   "published": "2026-12-09T03:16:21Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture",
+    "Shellfish & pearl aquaculture",
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Tasmanian salmon farms granted emergency permit for florfenicol to manage disease",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUzJiZHIyQTJsSnNTT2kwSkFFcDdxdXN0b1I0bWF1d0dlNDc1a2dOSC1PaDRfZnhvS2FJNDhCZkdRN0RPNWNUNEloTjdsdnVDdnhGTlpCNmdGNXZac2N1NWo0dmNmTnFyU1drMXIzVzlSOTdFSjhCN0htU2hZcUI0TUhLSnQxVFNheDlQZHJZV080ZmkzdWEzSXFjWVNHWEFlRE9FNjFXc2hKWjJ1MEw3eEJmaWVwYWIz?oc=5",
+   "summary": "Tasmanian salmon farms granted emergency permit for florfenicol to manage disease    The Guardian",
+   "publisher": "The Guardian",
+   "published": "2026-12-09T03:15:00Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "TAS"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "China passes stunning offshore wind milestone – enough turbines in the sea to power 30 million homes",
+   "link": "https://reneweconomy.com.au/china-passes-stunning-offshore-wind-milestone-enough-turbines-in-the-sea-to-power-30-million-homes/?utm_source=rss&utm_medium=rss&utm_campaign=china-passes-stunning-offshore-wind-milestone-enough-turbines-in-the-sea-to-power-30-million-homes",
+   "summary": "New figures show China's offshore wind capacity has passed a stunning milestone, ranking it first in the world on both newly installed and cumulative capacity.",
+   "publisher": "",
+   "published": "2026-12-09T02:58:56Z",
+   "source_id": "reneweconomy",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "New England's offshore wind projects lowering prices ahead of winter",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjA2WjNRWUlqV0FiYVVaTGxOQkthMWxfdHp0VVp3M29jNWJDek96QmFFLUxyTTgxZmJaSjJuY1FEdnpocnVBZzBHd01RZWJZdzBMTUxaX3JDendodlFPdjl5VDZheDloMW9oQVVseWF4RjFyMU1RZ3MxbUhRVG4yVm5nXy11d09QTUxUV1NKZkpKUDFlZXd1SGp2TmtxY1NzaWVDdG1pVjVwZ3NMYzZXQ21n?oc=5",
+   "summary": "New England's offshore wind projects lowering prices ahead of winter    Big News Network.com",
+   "publisher": "Big News Network.com",
+   "published": "2026-12-09T01:59:00Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "TotalEnergies与Marubeni签署15年Papua LNG供应协议",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMWJjaURYeTd3RFBoc1lzRGVmaGhnWXI5dzZuekEwQ3J0dW5CbUFrczNWNjViRGt2S1dyYUdhYmJWV2s4eDdWVWVqLWcxSV9oX3RuNUJaUS0tSWpkZnBRNnB5a2ZWZENWcXdydDJfQVZ1TXJwWnFudTN2V3kwOC1HcnNDbDM0RkplbjhINw?oc=5",
+   "summary": "TotalEnergies与Marubeni签署15年Papua LNG供应协议    Sohu",
+   "publisher": "Sohu",
+   "published": "2026-12-09T01:45:35Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Eight UK Operators Have 115 Wells Out of Consent on Decommissioning, NSTA Reports",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRTlvVzNiVUJCRFdWRkozOHVucmdYLWtySl9BSnpGR3RiREdwWnVDMzNtS1dfZE9OcGJXeE9MVHJLUV9rMUlPTkcxMXU1SThmVld3SWlzRlppdDByY082am1hNVJ5ZVJsVkRKd2pYSUxnTWtsQTFUOExlV1VOQnI4Mmg5V3NOMkVVUExTampnOHg?oc=5",
+   "summary": "Eight UK Operators Have 115 Wells Out of Consent on Decommissioning, NSTA Reports    Wisevoter",
+   "publisher": "Wisevoter",
+   "published": "2026-12-09T00:43:00Z",
+   "source_id": "gn-decom",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "突发！墨尔本男子抓了88只鲍鱼！被判终身禁捕！",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJLVRhY3N5WG5hXzE1ZlZFaG53N0JydFhUTGczOUpwbWFpRkwxNnFiQ0hpUndJWG91N005T2UwZ2lCMmJRT1lPUHphemw3dHF1ZFBFM1VB?oc=5",
+   "summary": "突发！墨尔本男子抓了88只鲍鱼！被判终身禁捕！    yeeyi",
+   "publisher": "yeeyi",
+   "published": "2026-12-09T00:26:11Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [
+    "VIC"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Shellfish & pearl aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Indie moves to exploit latest gas discovery offshore Australia",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZURyWXJ4ZTh5WVpzN1dFN1pnS2pDdVlyU2ViM19PejZ6YVEwcUNrVmozeC12Ry1pR2wtZE5Eal9sNmZIOUpUNGI5Wk03cW9mcXptbTdNQW9abXJoT3JkMXVMOC1ReF9zU05saXFuZnhWZEhFUHF4eHlHbFpZYWJTYkRxTXA5NUZfOHFsS0YyN0hnLUFrVEtsc0w0Y3Nqb2ExSlhURmFnT01jejgtVjNaVXh3YkpjVWhfc0Zlc1FsV3o?oc=5",
+   "summary": "Indie moves to exploit latest gas discovery offshore Australia    Upstream Online",
+   "publisher": "Upstream Online",
+   "published": "2026-12-08T22:56:52Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Exploration & appraisal"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Tasmania's Salmon Industry Granted Emergency Florfenicol Permit, Independent MP Says",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTjEyYnpoOGwwSV9Ub2JwZmh2Mzlmc1RNai1Kak1JRmdaTWZ1M3JUSmU2N3NSS2V5eVBSQ2xLRmJ1OGFFLXkyNTVYV2RDT2lQT0lURlV1a0t5ank0c3dGWlEzTnpRTFpFeVg0ZGFTSXRaWm12ZHM0ekNqdC1wSGdrMW9VWHlZRDVqaGpqMUU4WFFGZTg?oc=5",
+   "summary": "Tasmania's Salmon Industry Granted Emergency Florfenicol Permit, Independent MP Says    Wisevoter",
+   "publisher": "Wisevoter",
+   "published": "2026-12-08T22:50:00Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "TAS"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Tasmania's salmon industry granted emergency antibiotic permit - ABC News & Headlines – Australian Broadcasting Corporation",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMWJUZ25vWXVvOEpLSDRzX0F3dHQyLWtyZEdHdU1oMXp5TWZKbGpuVEt3VjRGQlJIYWt0WTdkUmc2Vk1wT0szZjhKMEg0blpISUpzVXMzVnJpVVFjdkQtY014VndmcXItekJEa3lJTTJ5YnZ6clVubmFBMWZaTzlIX2thaUNmWm9YRUF2TlNDRUgySEx4UGpr?oc=5",
+   "summary": "Tasmania's salmon industry granted emergency antibiotic permit    ABC News & Headlines – Australian Broadcasting Corporation",
+   "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "published": "2026-12-08T22:30:11Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "TAS"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Mauritius unveils Africa-Asia subsea cable linking island to Google network",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNGl5cmJwM08xWHdIamVpMWRhcS1Fc1lUZXBkS3VrN19WV1czQWh3cTlWVkhQamdYYmhhY3o2YlNOeFo5eUdfQjhiN3ZRQ2pSWjZKb2JtQ0xmb0kwYXRSQTBxcWQxNml1eVhLdGNTUUtGc291SkRvNTluYXVBc0NZYU9aWTFZckNwRWVYSFhpV05vOXloV19vOUJMU2RCT1JnVERocmZMOA?oc=5",
+   "summary": "Mauritius unveils Africa-Asia subsea cable linking island to Google network    IntelliNews",
+   "publisher": "IntelliNews",
+   "published": "2026-12-08T19:23:03Z",
+   "source_id": "gn-cable",
+   "language": "en",
+   "operators": [
+    "Google"
+   ],
+   "states": [
+    "TAS"
+   ],
+   "categories": [
+    "other"
+   ],
+   "subcategories": [
+    "Subsea cables & interconnectors"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Eco Wave Power Lands Letter of Intent for 329 MW Wave Energy Project in Micronesia",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOHdCVmU1b0doRGRieVhIUWRwNXpyNDhxTUo4MmpMUGk0TG5hR1VXQXpURFlHMUpZd0xxM3F2bC1oU0ptazA5QlJmZVIwNkVRcnZmd2haYnJVSkdmdGZmZ1QyY2JxODUyeWNPNjA2bGxJQ0dyVEt5VlFmbUdjaDVHYkRhUjNfV3ZWcDI0SkhqcEgxWU51WVZudGZUazBVZFJSb0FwaHV2RUJldUJMckhEXzZ1M0o3OU4zS0xNMkhB?oc=5",
+   "summary": "Eco Wave Power Lands Letter of Intent for 329 MW Wave Energy Project in Micronesia    eco magazine",
+   "publisher": "eco magazine",
+   "published": "2026-12-08T17:01:12Z",
+   "source_id": "gn-wave",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Wave & tidal"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Eco Wave Power Receives Letter of Intent from Kosrae Utility Authority to Explore Up to 329 MW of Wave Energy Capacity in Micronesia",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQTlfNXMzbmJiM0pzR25QbUUwRGJJWlpoM2xLQXJYbEZkNFdtdzJQcWt6X01kWVFGVHFYRWcwZktlOEpxakhZczdST1RuNGVOaFNFUEdSeERMdGNsNmFNR0EyaVZJb2F0ZVk4WWlDYl9RMnMxYl9PQ0NveHJmMkhLU05ILUxXQjR0eXhlZ2VzcC1Vcm03WlFJMHFwc0xLV0ZESXZOd0RtNDJ0UFRERVpnRWZzbEREcWhRaEZqWDAxU1hIYVpEVGFXa29pajlTa3YzcUp5LS1Qa3JXRzc1Vi1yYjJJWVEwa19MYzMtVTlqU0RtM0wz?oc=5",
+   "summary": "Eco Wave Power Receives Letter of Intent from Kosrae Utility Authority to Explore Up to 329 MW of Wave Energy Capacity in Micronesia    Eco Wave Power",
+   "publisher": "Eco Wave Power",
+   "published": "2026-12-08T15:06:37Z",
+   "source_id": "gn-wave",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Wave & tidal"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "市场传闻：随着Rocket发射推动燃料需求增长，SpaceX计划建设液化天然气供应管道",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcDFRa205aE95SmhsanRmQ0x2dnYtdjRRS0NVT2pRT244ZFhRcFAtS21ESTMwZndvamRXRHRELUMzUnF6ZFJFbkUtXzhVbS1QaEJHeWdTSXNUN1FIbUVzR1NMRng4SWVFdW9HSUZqcWVUSG1mMzBnSHhxcjVNcmdVdjRyRXh2ZGFuaThXcEUzTmRHZVZZY19COTllbUp1RG9NMnFuT3dIU2tUYlJtT2N0NXVUX1diNW8?oc=5",
+   "summary": "市场传闻：随着Rocket发射推动燃料需求增长，SpaceX计划建设液化天然气供应管道    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-08T14:28:09Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Berlin's offshore wind return window: why offer one?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGZWSGhabUpKdzczTzVISk9sWG5RMG15RFpyT05ZSG02V1R4QVR4NHRYMXVKR0dnVVBqQTdQTFZBNnBaOUpJOHBwMmdhdnJqbkxwVnR6TDVWUHVHcGllV0hxQnRic3EyeE1rbkdkUjZ5dXJzYTdHLUNnb0xxSWVDb3M3dE1NWGI5V2V5ZkdWVDBpUGdaZjZLUFdVRmk5X2NraGxvU013?oc=5",
+   "summary": "Berlin's offshore wind return window: why offer one?    marketscreener.com",
+   "publisher": "marketscreener.com",
+   "published": "2026-12-08T12:06:34Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Woodside's Pyrenees Venture FPSO in Singapore for Maintenance Amid Regulatory Scrutiny",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNTd3MkxjeURFY3hPZDV2ZjN5eEowSkw3ZGNyRURlN3V6dXVXM2Rodkc3aDVGbUE4QmVlaDRIRjF4UlFVWG1fM3dCS19RZjA1MWtFWDZwa0VoSUl6SG5kZXU0Tmt5M0NaelhlSU9OZmtHdEZzTE5nQWJNV25TeXJyNGlSTzJoZU9xMHFPa2FUcEhUY2k0R0Z3Qk5uLWRxRTFkOTRqTjVlOG9BeGNVRU1BWjJRNWlCQQ?oc=5",
+   "summary": "Woodside's Pyrenees Venture FPSO in Singapore for Maintenance Amid Regulatory Scrutiny    IndexBox",
+   "publisher": "IndexBox",
+   "published": "2026-12-08T10:50:38Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Oil & condensate"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Petrodec Obana Jackup Wins Perenco Indefatigable 18A Decommissioning Campaign - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeFJIVlA4UmJGVFhfUUdDVXV6eE15NFNMRHlkdldtT3RlVzYyZG5HNXdNbmNlNlNRVVdxbGtVN0VKakQ5akEzZ1Q0Tkl4ZVNHdFVneEZvZWdIVHlCUzUyX3RmbkRoeGkzSGlqMXlFUVlpTTNmRFk5QkE0QUp3V0ZNMTJSUWZDbUdNdGVKR19HOXdaa3NSclk4MUNyQ0tHMEEyZ1VhRmp2T0NINEZCc2NOQW1B?oc=5",
+   "summary": "Petrodec Obana Jackup Wins Perenco Indefatigable 18A Decommissioning Campaign - News and Statistics    IndexBox",
+   "publisher": "IndexBox",
+   "published": "2026-12-08T10:41:27Z",
+   "source_id": "gn-decom",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "悦品酒店自助餐优惠5大｜圣诞包加一$100起！买1送1+叹龙虾+和牛",
+   "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxNSFYxUzlrcFdzVzhVVHh1SXZELTVSX0x2NklmUnh1cDk1c2QwZzJCRnJUaVFjVjN2ZkFtQ01rb19vV054aHJ3Vk9fdklTcVF0d2tzeURfVzBBT3lWN1BOd0xFZmh4LXJmWUdrZ083bUlTdG9kZzNkbmNrSGxLM0tDV0oxNFl2aW9fSkNTcjRERzRwOGcyZXl6cms1WVgxSHhpZHRzSFkwN0xHRnZRb3dwcjQwRmFfTnN5ejlOMk1hcDR0UHc3ejRjazV0UWJWLUxuTUd3RjZhMnBHS2d0RjNUZnhCRGJHdnd1RmloaC1XNVR1NnU3a01oZk5ORlR5cWR4cWE4WWlxVkRKTWZMY2ZxaXluSmJZUXdHdU1LREtDNnQwOFc3bEVGajBwNE1nZ2M0X3lWZG13aXU2TEdWelM1SjJMUGJqbUFDVmJZcFVmekg3R2hQR1BkOWExVWVDUkx3RHU4OTlxUV9zM2xKbndVMjV5TnIwUUhaY1dFaHFUak1fQmxBdjdWMEpzMk9rd0w1?oc=5",
+   "summary": "悦品酒店自助餐优惠5大｜圣诞包加一$100起！买1送1+叹龙虾+和牛    香港01",
+   "publisher": "香港01",
+   "published": "2026-12-08T10:41:00Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "TotalEnergies may freeze German offshore wind licences, threatens legal action",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaEI5Mjlsd0RSX1ZFSHNEQ0ZsazN1Y2gtNTNqTzlwN1czN1pkUkZES2VwbVVYUkhWZWVKNWkyRkNLaDc2bW9OMGNFcGNhQzdmYjVEUmEwMW5yZHJDb2tqRkxJbTdpTm9oT2lTaEVxTnQtTnJMUUNXV2thU19jMUdsTjZJbEEwUjdJZVRsa205b2RpTTU1Z3k2N21tUGcxSWhNQmlwWVozVml1b3ExaUU1YXZvSnB3SWRVLXdGWDYyODIydmdLanZVLVRCc0p5cFg1UnJkTA?oc=5",
+   "summary": "TotalEnergies may freeze German offshore wind licences, threatens legal action    Investing.com Nigeria",
+   "publisher": "Investing.com Nigeria",
+   "published": "2026-12-08T10:26:47Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [
+    "TotalEnergies"
+   ],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "TotalEnergies May Freeze Three German Offshore Wind Licenses",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ3FNekl1NnZoeUFoT1NxMDAwMFNIRmpOWUE2aTZIUGpOeEFuSV95cEdtNHRXcUt1TXRNQlE4N2lKOFhFbzVKRVA1eU9WaGo2Snl1VVFQUEV6WFU5MHVVSGxHUEpCdUtLYTl1R2FMbm9nUmlyM0FmSGZ6WXRaeGVfcnBUS3dRX1lYTjdyU1NuSy1hZlFhZWdoQWdob29WaXM?oc=5",
+   "summary": "TotalEnergies May Freeze Three German Offshore Wind Licenses    Offshore Engineer Magazine",
+   "publisher": "Offshore Engineer Magazine",
+   "published": "2026-12-08T10:24:37Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [
+    "TotalEnergies"
+   ],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Two British ports land fresh offshore wind funding",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xSlNvSnJNNzFDR0o0WFVVQ0N6dlR5cjVYOW91VEthVnZiZFdnMWZEaEU4NEVJRTR1UmxaQzVWVTFJRnFtYjRWekZxcDRtWTIwS1R6YUtSQVM3RXJhamlmWkFEOXpodTA4QVBDeEluTlpDZEt0TjNfN1IxeFlmUQ?oc=5",
+   "summary": "Two British ports land fresh offshore wind funding    Splash247",
+   "publisher": "Splash247",
+   "published": "2026-12-08T10:05:45Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "XRG与MidOcean初步商谈联合竞购桑托斯_综合体育新闻",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jQ05ZbmJYWmZXOGtoeVMzNW9QaTJFUTh2ckVSUjZGalhFZlFXXzJDdHFDZmUxNUhKZ0VaSFVfWDhYbmlQUnM3U3p6TWxHUQ?oc=5",
+   "summary": "XRG与MidOcean初步商谈联合竞购桑托斯_综合体育新闻    懂球帝",
+   "publisher": "懂球帝",
+   "published": "2026-12-08T10:05:00Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "PowerChina wins work on 700MW offshore wind project",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlVVBNMGkyWGlweHV5QzRHZFdtZzRRSVJYVWxIVG13RGs2UzlfTnhhRWNqcUpFWFUtcDJZbUZwRDVQLWhWTXozVmxiX3daUWRPc1Zwakw0aUdFOWVkMllwR1A0S0x3QjdyT19md0tKd2t2UzF5YV8xWVE5dkxVZGM?oc=5",
+   "summary": "PowerChina wins work on 700MW offshore wind project    Splash247",
+   "publisher": "Splash247",
+   "published": "2026-12-08T10:00:58Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "All turbines installed at Thor offshore wind farm in Denmark",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN2doOXZFRWVHbW5fcTZINzh5eTRPaDJ4ejdBdnlIZk52cE9ZZEo2MVpxVmpHVWREOWRPTHRyTXpkRFgwdkVkZlpnenh2amhXQTNUVUY5OS1DSlowWVc2ZTRCcDlBLTd6dGlBY3JGNXZMYUlyVmxXbzR4MzcwMy1acEsyTkZmMlpTeXFNbThENE9ITkxuWE16VUNTMllMd0stTC1JWDZpdDRydEpqNW1LdnY0bFV6OWEtTGFiNFE0UQ?oc=5",
+   "summary": "All turbines installed at Thor offshore wind farm in Denmark    Windtech International",
+   "publisher": "Windtech International",
+   "published": "2026-12-08T09:10:34Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "卡塔尔能源拟再购千万吨美国液化天然气",
+   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPLVczSkVlMkdBWGExTnlmcXRWYll1RHk0NGI2eVh1T3dWUUJxTURNU3RrYi1IVHcxWm5tU0Qzc2VmdWtTV1RTaUFTdi1ZRndUc0dXSVo4ZUQxUmtJbnBzcFdxQ2pzSzNWOVNfVDR5ZUJZYVRKWVRPNVlobjZSWTg4NUJPTWpUNDhmekRBY0FJT0gtNURiX3BrV3VvN0EzOXhvSXJuZkdZQ3lkclRrT21XcW02ejlXVUdJZjl0dW9ydGZudjBmUXZpYlVxMEtRd0FlWTFkTDRja0pYQnd3SUNWUHJ6U0FYSDFCekRRRm5TbkRjWUF6UFVxaUl3WGtCY1RVQnd3eGpZcEd2dGFYdkxyUmRmMnllbUVpcGsxcUpONEYzTTFGSkxwNW15YTAwWHJYTFptU3h3VEFFclVUSFRKUkg5d3BZTi1Ld1lMaXJyeG1mU1Rv?oc=5",
+   "summary": "卡塔尔能源拟再购千万吨美国液化天然气    澳洲",
+   "publisher": "澳洲",
+   "published": "2026-12-08T09:05:00Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "韩国安马532兆瓦海上风电项目签署三方协议",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rMmdCa2d2YmI3UDVBZV94d0syT1N2X0VMX2ZHYTlnalozdVhjNTVoVWliSHdwSnZwaWJLa2F6bmZFODEzd01GbHliS2F0Qlh1aFZ3MzViYTU?oc=5",
+   "summary": "韩国安马532兆瓦海上风电项目签署三方协议    维度网",
+   "publisher": "维度网",
+   "published": "2026-12-08T08:27:00Z",
+   "source_id": "gn-zh-wind",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "评估渔业管理措施：澳大利亚东南部河流刺网对日本银鲈（Argyrosomus japonicus）及其他鱼种的选择性与即刻死亡率",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kWnNzcHBEWjQyU2NEVGZoenVqMUZEaXE4U3ZTOUtSRjdFNU16eEt1Z21Id21ZekJXOWJVandPTE5jSE0ySGlVX3ZyZVFpQlFDN3R1Z0xFbllic3ZDeWl1YVRwZDhQcFQxQWZTSnJR?oc=5",
+   "summary": "评估渔业管理措施：澳大利亚东南部河流刺网对日本银鲈（Argyrosomus japonicus）及其他鱼种的选择性与即刻死亡率    生物通",
+   "publisher": "生物通",
+   "published": "2026-12-08T08:26:28Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "巴布亚新几内亚Papua LNG与日本丸红签署15年供气协议",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1WUhfRGgwaXNCY21sZ2RVeG44VHU1OTQ2UExSU0c5UVMwY3dlOUNtZmVXX1RnZmQ2RjlTeVZ6S0t4LS1VODI2eUoyYU5lYzhOU01LWHpQWUw?oc=5",
+   "summary": "巴布亚新几内亚Papua LNG与日本丸红签署15年供气协议    维度网",
+   "publisher": "维度网",
+   "published": "2026-12-08T08:22:00Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "道达尔牵头合资企业与丸红签署15年期液化天然气供应协议",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNkJtMEpPMUpyT1MwZi13SzNmbHFpbGZFV0pub3kwVzl0Y1BSNmk3Q3RIaGMzY2JVQU1hcGhHdHdJMEVBMXY5dGI0TFpnTG80aE93VjJGWElNRmh2aW5CSnBGRl9ucDBCd0NCOUd1OHFIWU5yRkxOeEpzTU5Jd2lCNFFaejZhSVkwZHdKb0RKaXlOUVp0b1BOSnRybF9iRjBJTDl3M1hMUQ?oc=5",
+   "summary": "道达尔牵头合资企业与丸红签署15年期液化天然气供应协议    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-08T08:18:10Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Woodside's Pyrenees Venture Undergoes Singapore Repairs",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOUFtenFvY2F5X1NjREw5cTByMXV4c05OZzRDZjVWeTZIbndqeURXNExsWG1meTY0QWRja1ZtTl9WeFMzcmJGQjFoTkg5bV9ycWUzR2JzTmlDM2FpdV9oVzZ0S2d4ZUhHSmQzaFN3ZGVBRlE2cVY0VDdoUXhkTW5YREJIRzJBYm5OUDllLWxMNVBWZw?oc=5",
+   "summary": "Woodside's Pyrenees Venture Undergoes Singapore Repairs    Wisevoter",
+   "publisher": "Wisevoter",
+   "published": "2026-12-08T07:24:00Z",
+   "source_id": "gn-gas-policy",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Oil & condensate"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Woodside FPSO heads to Seatrium for repairs and upgrades",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc1RxTS1pa1JXZWNLNHdKNW42clRzVEVCWGlhX3lCSEt4eXBUdFFJZmFQakxjTFg1bngwUlRFLXVud000em9aUEs1MEdkS1BiM051dUhRemVpbmVFejlHU2VpNUVrWkV5ekl4R2M0MTNLMHpoN3pGNTVtbnRLTzNMRi1XbVdldw?oc=5",
+   "summary": "Woodside FPSO heads to Seatrium for repairs and upgrades    Splash247",
+   "publisher": "Splash247",
+   "published": "2026-12-08T07:15:47Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Oil & condensate"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Papua LNG项目合作伙伴与日本丸红签署15年期协议——OilPrice",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYUtuMEZVNEFSYzlzamQ5UUh3anJ5aXhoeVU3cDNSN1Z1QU91M2FIZVBiWnhqcDVWRTJZem5XVzRuS2ZNOXVIZHEwMnZDN1VnMHJlRFZZM2NQeTcwcU1LZmxpZlVmUldma3hSSUUyVTBNUjI2ODlwazF4T0pUWnllM01Nc3R1dDVjUFpSc21idG1Zbll4bFRSck1KeEMxTW9seWlKMVpYc1ozYVNCZFJoVmU0SzduMlJHZGlFc0J5MHcySURCaFFtWg?oc=5",
+   "summary": "Papua LNG项目合作伙伴与日本丸红签署15年期协议——OilPrice    UA.NEWS",
+   "publisher": "UA.NEWS",
+   "published": "2026-12-08T06:36:00Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "杭州适合家庭聚餐的海鲜店怎么选？5家实测数据+3个维度说清+FAQ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jM0tuTmdIMHA1cXM4MGtpbFNORm5iRkgyVHd0VDBiaVlqX2xmbXRENTVRMGZCQ3Z3YkcxY0xxM3R4bndzTU9OQldIU2tldmlpMHVTRDhmMGpoZnhUN0lz?oc=5",
+   "summary": "杭州适合家庭聚餐的海鲜店怎么选？5家实测数据+3个维度说清+FAQ    新浪网",
+   "publisher": "新浪网",
+   "published": "2026-12-08T06:30:15Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Woodside (ASX:WDS): What Do Recovering Gulf Oil Flows Mean for an Oil and LNG Producer?",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSXJlT29wTlFrRzhMa2VzcXFhVVd1cUItOFNHRXRWN1JCbHIzWS1VdktTeEFqRVg3ckV0c2xQWHg5UThqSWxNdWZONEZFS3pNeEo1QTBtZFljbnd2Q2kxay1FQVlFUng1dlhzcXZFX0RNRWIyX1hTbHBYREF1N09UMU5yRkRNZDRaallIQ184YzBzMjRkanRJQ2J6N1p3UjdRSW91MHZ3VWJRUl9PRkt0YW5oUGFtRWhaUTB2SlpvVQ?oc=5",
+   "summary": "Woodside (ASX:WDS): What Do Recovering Gulf Oil Flows Mean for an Oil and LNG Producer?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-08T06:27:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
   {
    "title": "Synertec secures $7 million Marinus Link contract",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQkZ4OWZxYmtSeTJWMUpjcnVUb205ZF9MVXZzZlA0dTJHdnVlR1dJbHhuYnJVTU5Edm1NSzlmWmVWSEV0am11T1JlUnA1WkpNcG5saTVnYzhpR1hKcTI1NXg3dHhvenE2c2NCNFdJbzdKcGVuSzlDR1k2dS1aRVByUmhGUGR0MFFPalItUE55SHdjQTZidGc0RVBWOXlwT3RLN1dqWGJkQ0pkM2sxWmx2anNYNGtGdnJ4VXd3TnI2QWJEYnhyV0d3Y2lVTGpFN3FObHRBOA?oc=5",
@@ -248,6 +990,25 @@
     "OTH-029"
    ],
    "first_seen": "2026-12-08T07:03:00Z"
+  },
+  {
+   "title": "Fisheries officers find illegal stash hidden below deck on boat",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdHpoRDVDNUs2VHVwSzVjN2JldXBRSWJlZHBuVmM3MEJIdEtIMW9scXducnpBSnJYa3NOTzFEWnI2Q2JQeldpTnc4TDA5RWNwS1FoSXNDQUNDYkF3VUlnWDRTNjM3YkdTVXRjWFVtMTNJc2xSY2E3TlNPZjZFaHQ2TDVTYkcxZW1sSlYzNnhqRXpjUUFydHROckpSRThfdnFrQ1hjZlZlbw?oc=5",
+   "summary": "Fisheries officers find illegal stash hidden below deck on boat    Yahoo News Australia",
+   "publisher": "Yahoo News Australia",
+   "published": "2026-12-07T22:37:23Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
   },
   {
    "title": "Austral nets rival’s trawlers after bumper season",
@@ -470,6 +1231,65 @@
    "first_seen": "2026-12-08T07:03:00Z"
   },
   {
+   "title": "XRG and MidOcean discuss possible Santos takeover",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSVA1Z3MxZzZhaHVha25vSnR2ZTFGQTlmbktzci1YUXJtQ0ljNE02amdnR0dfRGJQQ21XdFQ2YjdWTjJQc1ppb2xXUUNFYk5ZSm5JLThVSFdLRTFXRXRwWTR4MEJiaTNzT2JpYW0tdVYtYV9JTWRJYW9FelVMbkpqeHBDZVVQZXBr?oc=5",
+   "summary": "XRG and MidOcean discuss possible Santos takeover    EXPRO Consulting",
+   "publisher": "EXPRO Consulting",
+   "published": "2026-12-07T12:30:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Santos"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "Woodside Energy (ASX:WDS): What Do LNG Reliability, Sangomar Output and Scarborough Progress Show?",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOem0wbGQ5b21hTWZQS0F1d3BneUpaNTljWm5icklLX0ZZR0ZCSjhlcEhHR0NoSGZULVU0LUVDN3ZTWWVja2F1dm5VOEVDUVRiazAwcWcwSzFfajBKYXVwOHVjTVlwRXpXYUJBWHVsRFhDY3ZvT2NqQU1paW9CWktOYnFaRGM1TFNNT0FydktyQmJGbndtTE0tTWFSMU5zN1UxcTdmNlk4MDRiS2pDMzVPVUkxLVJWWU03Ni14a2txX0NSX3pHWUE?oc=5",
+   "summary": "Woodside Energy (ASX:WDS): What Do LNG Reliability, Sangomar Output and Scarborough Progress Show?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-07T12:28:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-003"
+   ],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
+   "title": "海鲜火锅推荐哪家强？深扒4大梯队品牌+高端局避坑指南+FAQ",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wbVRHN3hYODViV0xUaUdLX0hyWm05aGI5N00tVzdVdUlmcUlhTEIxQVVMazd1aGk3YWthX1U0eWtoTjJOZ3djNjFIZHFBdXJjZXQ2V0ZCRm1fSHVFdmFkc3lNMDB3NzU0UXc?oc=5",
+   "summary": "海鲜火锅推荐哪家强？深扒4大梯队品牌+高端局避坑指南+FAQ    新浪网",
+   "publisher": "新浪网",
+   "published": "2026-12-07T12:27:00Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
    "title": "BCI Minerals (ASX:BCI): Why Crystallisation Matters for Mardie's First Salt Shipment",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbkVyekM0OWZlS1ZaUElWcjBlMzJQSUJWQ3Rod25uN3JlTVM0aERlandKeTc3NjNFQW1sNDNtYlhpZDk3QXY2ZUZzOHdpNFlvNGJiTWZGdVQ1RUFJNUdrckVkQUlHV3owLWNvV2xjOFd5Q3E1UE1hNG82WWtteU0xdGJjVDdsVW9rYjJMOFB6M1VCM2FjVG90VGJ5SWJfcC1fRXBEa2VFaDRwUmVZVTJpelhzel8?oc=5",
    "summary": "BCI Minerals (ASX:BCI): Why Crystallisation Matters for Mardie's First Salt Shipment    Kalkine",
@@ -685,6 +1505,25 @@
    "first_seen": "2026-12-08T07:03:00Z"
   },
   {
+   "title": "Thor – all turbines installed at Denmark’s largest offshore wind farm",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSXpmRlpPdGFTSzBRM3BERWt4czJuOWpDX05pWTByVXhMWENNSUYyNmpYOEFuMWM3a0RBeDJaQmdZTldLMFBHSl8wTG5aUHk0clBrN0RDbnBBejMwcVhZcXVFczZrNXVia3VwSWQ4UGtqdE0xelg0MTBoMG9SSGpiRDd2dlg1UEpETFJzUjNnMmdGNkhUMkZCOXNNM3ZlZWhkN3B3WjRYalAyVU5KRlp2V2VGZTZkcnRwdm0tUEZwVVQ5SXg1OHBoR3pR?oc=5",
+   "summary": "Thor – all turbines installed at Denmark’s largest offshore wind farm    RWE",
+   "publisher": "RWE",
+   "published": "2026-12-07T09:42:48Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
    "title": "Vestas shares slump 14% after turbine blade breaks at Dutch offshore wind farm",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa3FudzFtTDBwZ216VXdCWGJtdk9zVEh1YUt6SjU4TFJ4T2hDOVZTLUNyR1BENWF2OEh5am95emRyY3hzQnBwWDd1RXFGUWZKSEFycE1ocTZuXzVtaHN6QmFvUm5pSUhuaktRdUZTS2kwdEpsb1dmdGIyLUFPVUk5Zk9DUzNlWW1KTTNxejJjODA4SlltX3p0bm1MUUZQMjYzcW5DQnRCdXJsRE1GQXJDNjZjR1EtUlFLZUhVdWtQZ0RaX2FhcU9Xc3dGaGRVaTA?oc=5",
    "summary": "Vestas shares slump 14% after turbine blade breaks at Dutch offshore wind farm    Investing.com",
@@ -702,6 +1541,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-08T07:03:00Z"
+  },
+  {
+   "title": "Blade incident at Hollandse Kust West offshore wind farm",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONzlpUUR3N1JvZTJUNjZVWktpNEo2QlV5cVRCM2Q0ZExGUEJXOEgyX2p4U2NnalY3NC1rNWEzU0Y2bEhtczd3RDIwdlNSX3NtbTJmRUpPNkpwUENrTEtMaVZwbVY5d2lVWlJLUnhGWFFkb0UxOEhMNGJPOFhYM0p4azZrdDF0Ty1wVzlwdm5jUmtFRTBNdng5MW5Xdk1vMjM0NVlsWFZrNExGSC1RdWVqZ2k0VC10MHVCVWc?oc=5",
+   "summary": "Blade incident at Hollandse Kust West offshore wind farm    Windtech International",
+   "publisher": "Windtech International",
+   "published": "2026-12-07T09:26:10Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
   },
   {
    "title": "Vestas shares plunge after blade breaks at world’s “most ecological” offshore wind farm",
@@ -1181,6 +2039,25 @@
    "first_seen": "2026-12-07T02:24:36Z"
   },
   {
+   "title": "Vestas investigates blade incident at offshore wind park in the Netherlands",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOEZiRjNDdTJsLXJuNXIzQ0Y2cmpncVdiUEtCQXB0WnJ0NE9LWF9EdTdUYndRMk1YTUtNSGZ2X3hucy1CSS0zenIxUUJGRlpUTWFxaGZkZ2hXYUc3M2FOeTJPV1haRGp2Z0U5R0tMX1FXSzBtREstOWJVMUljaXY3dUNuUi1DMTNXRDZpdXFBbzR5X3N2OHgydFA4dTItYTBuUXFmaEZvMnZmd2tEMmxDWG5XUTdBZmRlTWYxSWdMSDJXakVMdGNr?oc=5",
+   "summary": "Vestas investigates blade incident at offshore wind park in the Netherlands    marketscreener.com",
+   "publisher": "marketscreener.com",
+   "published": "2026-12-06T19:53:46Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
    "title": "Delivering Kangaroo Island’s latest desalination plant",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRjA5N05RUTI5bmlxSXNzTnFKd3l1NUF0dG1OZGQyNWNJWUpfeklvVkFZWkFqV3VuaEpZRXhmN2lKVC1GS1JRS0pYc2M1QVgtdVc3WUtLRk5PZ2g5UDBXdnpfMC1BaEVvNzczckxaN0dkNmkxeU9hejdR?oc=5",
    "summary": "Delivering Kangaroo Island’s latest desalination plant    www.wsp.com",
@@ -1236,6 +2113,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-07T02:24:36Z"
+  },
+  {
+   "title": "China’s offshore wind capacity exceeds half of global total",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNGV0QmJza19ULS1HZi03cm5aVUs1Wkw4bzNaVDBXeVNnNy1TdnZaQXRhWGpPM1hZSWc3Tl9uamt2S1d2S1JtbjhSbzVzRlp6cDZmXzJEWThaVUJ4SUFRX3J1TkRNaURxMDVXdTRuR2tzTm5qeU01OWxZNXdHMnBoQ2g4ODZkdlpzMi1BV1BGZE1iRHNMU3M0M3pOSDBTbURZVmhuYnVoR2FZeUU0VEhmYTZVMVNBSHJFcEVB?oc=5",
+   "summary": "China’s offshore wind capacity exceeds half of global total    Free Malaysia Today",
+   "publisher": "Free Malaysia Today",
+   "published": "2026-12-06T08:29:21Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
   },
   {
    "title": "QatarEnergy mega LNG projects poised for delay amid shipping disruption",
@@ -2385,6 +3281,23 @@
    "first_seen": "2026-12-06T02:13:34Z"
   },
   {
+   "title": "BIO-UV Group Targets Asia-Pacific Aquaculture with New Partnerships",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMlBzQ0luTzFlR0FBZTctUlI1RnRJekpES0xuWkRfVzYycGYxdnZjeEs3UmpFN0VhSGlFX1FrUkY3dldRRWhjT0NDdFJ2MUlWMThicUYySVdlTklrSjYxVWFiX2VIWGdqVUROUVZ4NDFHY2IwblJubzlWVWUzM2FxQWFmVm1jNy1idkpFNlhCNHdtWkJuVU0yN0hLSXczeGJma1FSU0lfeEZPYTN5bExGQ0VCTVI1eXh6Rnc4?oc=5",
+   "summary": "BIO-UV Group Targets Asia-Pacific Aquaculture with New Partnerships    environment coastal & offshore",
+   "publisher": "environment coastal & offshore",
+   "published": "2026-12-03T15:42:41Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
+  },
+  {
    "title": "South West Water abandons plans for Par desalination plant",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45Y1dHTll4Z25EYWVaSnQ1SkxhYk1jekhIVjVWdmhvZTNHUjdtemVPX3NIMWJrTFJlMklFSUNaVTRDVVZwZWE1TjRHQnFWTlVGU0hZUWV3VVRZakU?oc=5",
    "summary": "South West Water abandons plans for Par desalination plant    BBC",
@@ -3052,6 +3965,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-03T20:58:10Z"
+  },
+  {
+   "title": "How rising misinformation is slowing the global offshore wind transition",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbm95N3BsemdZV1p0aEVGbTRoM1JjR2JaTi1BcmlQR29nUXVrT1hYOHpqc1I2XzRFcGl5X2xON2t1bnBBc3huWGN4WGkyWHZ2MVd3YWhITnctY0w4M29EaTZ1LUpJcnl4WndLYVQ0dFVwemJGQk9SU21GVUl4U1V3OE5MVEpsZnh4WWc?oc=5",
+   "summary": "How rising misinformation is slowing the global offshore wind transition    Reccessary",
+   "publisher": "Reccessary",
+   "published": "2026-12-03T02:41:54Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-09T05:29:00Z"
   },
   {
    "title": "MidOcean收购澳大利亚桑托斯8.06%股权",
