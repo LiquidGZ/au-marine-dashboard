@@ -1,74 +1,29 @@
 {
- "fetched_at": "2026-12-11T10:51:07Z",
- "added_this_run": 41,
+ "fetched_at": "2026-12-12T10:57:12Z",
+ "added_this_run": 0,
  "total_items": 1923,
  "earliest": "2026-09-30",
  "errors": [
-  "gn-gas-policy: HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-lng: HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-gas-policy: HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-decom: HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wind: HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wave: HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ccs: HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-aqua: HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fish: HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-desal: HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-cable: HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ports: HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-minerals: HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-zh-energy: HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-zh-wind: HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-zh-fish: HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-zh-other: HTTPError: HTTP Error 503: Service Unavailable",
   "offshore-energy: HTTPError: HTTP Error 429: Too Many Requests",
   "offshorewind-biz: HTTPError: HTTP Error 429: Too Many Requests"
  ],
  "per_source": {
-  "gn-lng": {
-   "in_feed": 44,
-   "new": 12
-  },
-  "gn-decom": {
-   "in_feed": 7,
-   "new": 1
-  },
-  "gn-wind": {
-   "in_feed": 60,
-   "new": 12
-  },
-  "gn-wave": {
-   "in_feed": 6,
-   "new": 0
-  },
-  "gn-ccs": {
-   "in_feed": 16,
-   "new": 4
-  },
-  "gn-aqua": {
-   "in_feed": 33,
-   "new": 1
-  },
-  "gn-fish": {
-   "in_feed": 61,
-   "new": 3
-  },
-  "gn-desal": {
-   "in_feed": 19,
-   "new": 1
-  },
-  "gn-cable": {
-   "in_feed": 17,
-   "new": 2
-  },
-  "gn-ports": {
-   "in_feed": 14,
-   "new": 1
-  },
-  "gn-minerals": {
-   "in_feed": 3,
-   "new": 0
-  },
-  "gn-zh-energy": {
-   "in_feed": 24,
-   "new": 0
-  },
-  "gn-zh-wind": {
-   "in_feed": 4,
-   "new": 1
-  },
-  "gn-zh-fish": {
-   "in_feed": 34,
-   "new": 3
-  },
-  "gn-zh-other": {
-   "in_feed": 0,
-   "new": 0
-  },
   "reneweconomy": {
    "in_feed": 10,
    "new": 0
