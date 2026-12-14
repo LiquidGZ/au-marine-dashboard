@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-13T09:02:00Z",
- "added_this_run": 48,
- "total_items": 1971,
+ "fetched_at": "2026-12-14T09:27:08Z",
+ "added_this_run": 28,
+ "total_items": 1999,
  "earliest": "2026-09-30",
  "errors": [
   "offshore-energy: HTTPError: HTTP Error 429: Too Many Requests",
@@ -9,67 +9,67 @@
  ],
  "per_source": {
   "gn-lng": {
-   "in_feed": 48,
-   "new": 12
+   "in_feed": 58,
+   "new": 9
   },
   "gn-gas-policy": {
-   "in_feed": 17,
+   "in_feed": 15,
    "new": 2
   },
   "gn-decom": {
-   "in_feed": 6,
+   "in_feed": 7,
    "new": 0
   },
   "gn-wind": {
-   "in_feed": 64,
-   "new": 17
+   "in_feed": 63,
+   "new": 3
   },
   "gn-wave": {
-   "in_feed": 6,
+   "in_feed": 5,
    "new": 0
   },
   "gn-ccs": {
-   "in_feed": 10,
-   "new": 2
+   "in_feed": 14,
+   "new": 0
   },
   "gn-aqua": {
-   "in_feed": 25,
-   "new": 3
+   "in_feed": 23,
+   "new": 1
   },
   "gn-fish": {
-   "in_feed": 61,
+   "in_feed": 56,
    "new": 3
   },
   "gn-desal": {
    "in_feed": 12,
-   "new": 1
+   "new": 0
   },
   "gn-cable": {
-   "in_feed": 15,
-   "new": 1
+   "in_feed": 14,
+   "new": 0
   },
   "gn-ports": {
-   "in_feed": 15,
-   "new": 0
+   "in_feed": 17,
+   "new": 1
   },
   "gn-minerals": {
    "in_feed": 3,
    "new": 0
   },
   "gn-zh-energy": {
-   "in_feed": 17,
-   "new": 3
+   "in_feed": 22,
+   "new": 5
   },
   "gn-zh-wind": {
    "in_feed": 1,
    "new": 0
   },
   "gn-zh-fish": {
-   "in_feed": 34,
+   "in_feed": 29,
    "new": 4
   },
   "gn-zh-other": {
-   "in_feed": 0,
+   "in_feed": 1,
    "new": 0
   },
   "reneweconomy": {
@@ -78,13 +78,328 @@
   }
  },
  "by_month": {
-  "2026-12": 456,
+  "2026-12": 484,
   "2026-11": 917,
   "2026-10": 597,
   "2026-09": 1
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "悉尼唐人街老字号皇庭海鲜舫圣诞前突然关门！70多名员工何去何从？两家公司清盘，餐厅每8家就关1家｜新闻分析",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOdmJ0eTZ1YWJJYUJIVzZicmQ5UzFuMmZkM0RzSlRmWFFNdXJQdmZDeUJ3NmoycExaOFFMZlo2cmNIWkFjSXAzS2dsRnFZRDVfZm1UeHFEeFJwc2xTWDY5Mkd4Vmc2MnM1a1FGa2U3MFE3Zkt4UV9vNEt4LWNUVldqSjVNMm1WZV9LZFRRYzhaMHFDQXFDOWJpOUJZN0dlU1R1ZlZaNmZnbjZmSlZhQWNrNmZVSHdjbkViSTY3NWd3dmtEcXZnQ3ZWbGtuUHhReXdNSEhHWXYzekllalFKNnlMZU9qWHpJMFg3NHNZNTB3dkVxU29SazRjZDJzekd1OERWVFlWNFNtb18yT2s0RXNxZzRsN1VIa1BTTWF5X3hweXIzQmVlREZ0bHIwOVh5WDhv?oc=5",
+   "summary": "悉尼唐人街老字号皇庭海鲜舫圣诞前突然关门！70多名员工何去何从？两家公司清盘，餐厅每8家就关1家｜新闻分析    澳洲",
+   "publisher": "澳洲",
+   "published": "2026-12-14T07:15:14Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [
+    "NSW"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "Exxon Set to Approve $45 Billion LNG Projects in Mozambique, PNG",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYmF0T2pxUW5qTjVHT25Bbm40YjkxTFI0Uy1UTnhmYldYTUNYcHI4Q0l0SWNwNHJmUHFxVnRlSGJDakNrT3dKY214dXotcGUtMDhoTnFOS0xqbGRvMXNLSTFxaDk2d2FmRzljOGhwRjkxMl9iZUxFRHBLZ3pfYU4tbk4tVjEzV2tWMlFzTVhqcVFRczBxdHBUMTg1eEM5bGJQNXZlOHA0V2lPOTlhTUpjTHFTUzFMZGZY?oc=5",
+   "summary": "Exxon Set to Approve $45 Billion LNG Projects in Mozambique, PNG    ChemAnalyst",
+   "publisher": "ChemAnalyst",
+   "published": "2026-12-14T07:01:56Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "Orange roughy becomes first fish targeted by ‘certified sustainable’ fisheries to be overfished onto global Endangered list",
+   "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxQYTdHRUI1a1dHV2NQX3pxLUk1MHpoRDZIVGFNTUJtaWhCQUNRQm9VSGRISC15RjZjTy1ET2o5SnVkZ0xoOVJLMnhmNWxJdXR5anpOanZON09LQ3pCZ2VUVUZsMVFwQVBmT2wyODFhU09OcVQtLXBiZ2RuR0Q4VmUwSVBzVXhoS1lKSnNxOFROWU82X25qcWl6Y0FINTJLVlpfOUtVcGYxTVdCSnhnU2tIS3FjdUdKWGt1UjBrTi1VMWlYa1E2ajktektYWGRIR2U3TlBCcTBEVjZQLUVOQVFmXzFKSWdjaFBTVjRRTEV0a0hNOGpMWlk0VkVJdGZkUFhkYi1tYUpuOWU0V1NVdkw1VTRLd3NoOWl3NkF5SWw5VHJHT2RZNG92NWVmY2lLQmlFcEt5bC1GWW9LT1dCdWpPZ3BHcjl1MlF2ZjZqSVA1RWI2eWM1dmVOdHBLTzZ5V2RMWEFzaGRORFV1Z0RUUnZFVFhYc2dPTjJha25yTkw0d2x1djBXOUlna3RHLW11R1gtSFNydVhpQ1RBSlVKTHNSWUlaRmtORWZrejFlcWMwR3plNHhBMUNFQjRFckI?oc=5",
+   "summary": "Orange roughy becomes first fish targeted by ‘certified sustainable’ fisheries to be overfished onto global Endangered list    The National Tribune",
+   "publisher": "The National Tribune",
+   "published": "2026-12-14T04:57:58Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "Woodside Wins Court Ruling on North West Shelf Extension to 2070 - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWHE3aTBPWkh6bDBVN3N0NHpjSkdEMTQwUmNGUTdfSnF4aDZJaTFyQzFOcEhXMTA3SkwwblBaQXllMGdjLUJPaGZIWmVadDB6TjF0Z2g4V0ItYzhuX1hvb1dOYnZ0VzBiZ2puZGxTSlNMcW9aV1pMT3FtYk92YnN1VmJkMFIwaHlVZzY5Vy1ocWxOLTBHZ0RfQlFhTXhxdGpkRGJtYUtNalpmd3VFYUhqNG9tYWdNd0U?oc=5",
+   "summary": "Woodside Wins Court Ruling on North West Shelf Extension to 2070 - News and Statistics    IndexBox",
+   "publisher": "IndexBox",
+   "published": "2026-12-14T04:30:42Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-001"
+   ],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "Woodside赢得法院裁决，西北大陆架项目延期至2070年 - 新闻和统计",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX0tIY3hvNHlBM3FNZWNIODlWWloxQUxkSFVieUYxR3RpMVJwb1Vsa0I3ZHBVR3JxcC16dHVZempnbUxxSWRFZVdmNVZjd2VsWTRiaUMwUF9DN1dSUTd2Z1Q4c2VQRE85ZjYtVTllanNiTzVYZmM5VDduWThUWS1vcXE5VHdtVXl6TXRVZ0pDVEF0VEdhM2FzeTFtZ3NNOEllaDA1UlY4MW1vM0RJREl0WlhKTFAyaUp1SmpDY1lwNFpnZw?oc=5",
+   "summary": "Woodside赢得法院裁决，西北大陆架项目延期至2070年 - 新闻和统计    IndexBox",
+   "publisher": "IndexBox",
+   "published": "2026-12-14T04:30:42Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "Woodside clears legal hurdle for North West Shelf extension",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMkI4eXVvZzI5Vjg1MXVnMWNFLWd6UWJndG5ZWnN3RDhtYVozSG1Qc08zZGprckU2U0pXcy1GaURJZ05RMHJSQ2xUY2JScEp1UTdVQmJtMUxBb1llNUw3T1hUNThvWWMtZmpyR0dlVFdoczctS2Rab3FSVTNweXo5aC1uMWV0QlZvM0E?oc=5",
+   "summary": "Woodside clears legal hurdle for North West Shelf extension    Splash247",
+   "publisher": "Splash247",
+   "published": "2026-12-14T04:02:44Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-001"
+   ],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "沙田万怡酒店自助餐优惠｜买1送1！任食生蚝+龙虾+金牌澳牛$245起",
+   "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPN190MXZhVVgzYnRsRHI2RHBBYjViTGpJVUNvVkg2NF91WnFpaWRsbjJycjhkS245czdVZXJtSms1OFIyVVI5VE5Yb0JHZV9HVHNrWUFHQ1dNemxHcFQxVTQ3UmxtbmVuV1pwWHRBZW5yUjRCMXZsQ0dZX20tcGlDYXFtUDI1WG1aXzJNckJqaUpsOTVhdFdxcm55T3ZPTVFvbFdZcHltNFctaWluajRKX3RrUGpRX0VfenlGQXNEWHhNbmVLMmpxaTFVU1I1TS0yc0ZSRVAtcUpubExxdUNIMmljNWhZSktzcGs0TW1paEEyVXJHc01vSGlvSEp4emZNMWtNTlpaMDJsNmUtZDdPWXlPVmRTb0c2aDdVcmM4Y2R1NmpBRm9oaVBjOHBqb2hjUTV5QXB2dVVZMUotMlc3MkFlM1EtM2hNWEVTOXB3MVduUG9fcHlzaFRQY3V5eTZpQm1tYXo4RTdsRWtiWlRGRE5GbVhUajZhRWJ2aTBDV1dNR1pBOTF5alhPZzJaQXJkTDcyYXJwVGlWYU0?oc=5",
+   "summary": "沙田万怡酒店自助餐优惠｜买1送1！任食生蚝+龙虾+金牌澳牛$245起    香港01",
+   "publisher": "香港01",
+   "published": "2026-12-14T03:50:00Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Shellfish & pearl aquaculture",
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "NOPSEMA to study psychosocial health of offshore workforce",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSU5GcGdLbXRZdXlVNGY5YkgySWgwaFExQWREckhuN1ZWUEFDWXppNFZMd3QwSlJ6VWg5YlBwNnUtNkhLcEdkQzNsaExPaFVIQmt2YVJWNGc2anlON1FCZ19iUXRTbzhoMG11V2J5aGMzN2kySFZCbjhtbEdCaW9NSVFsZEh4MjdmUjRVdnp3ZEZDVXk4TGFyelp2bWdOOFBZOTEtRk5qTjhROVhJUHJadHk1YVV4eHcyT2prcg?oc=5",
+   "summary": "NOPSEMA to study psychosocial health of offshore workforce    Energy News Bulletin",
+   "publisher": "Energy News Bulletin",
+   "published": "2026-12-14T03:19:26Z",
+   "source_id": "gn-gas-policy",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "再见了，澳洲三文鱼！整个对中国的海鲜出口产业，可能都要停了...",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NQTJhVTI4NnhpckFubUxLenRKekIzYXFPOTZtSnpsR3Fia1hhSkJjNUZRTHhhdkFrUjZJekxKNlplTWlLZ2E2SGdoak02WXdZeHRIcERn?oc=5",
+   "summary": "再见了，澳洲三文鱼！整个对中国的海鲜出口产业，可能都要停了...    yeeyi",
+   "publisher": "yeeyi",
+   "published": "2026-12-14T02:40:46Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "Woodside Energy Group (ASX:WDS): How LNG Projects Work",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU3pRUjVyRUZPUFFreUpQd1V2R3pmeFRmOG9lMlE5SlJDU0pEVEI0QU12XzNQOE9uX25uMEV4TUk0TDBLMFpObVRlMXlvN05VLXdwWWhYNGNpV0JzR1NKRTVLazZhRG53WC1VQ2lrTzE4bW9iQkVXVm8tTlhaZ0pCUDNXc2h4NkxuSU1rZjhlcG45M0RQMmhoZA?oc=5",
+   "summary": "Woodside Energy Group (ASX:WDS): How LNG Projects Work    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-14T01:02:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "海胆体型与性腺指数随距海带林距离及水深增加而下降",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53eTRwVlBQUlhVOU11NWxvRnNWbTFLd1hlbnQwNE1yU2VDdEdzMlh3QWxWYTlfVmZTbVdnQ0ZrMlEtSm11U0ZfcjQ3V0xFbElmT3JIeFZtSG9jb3JBSW5vY2c0ck82cDRqVHF1NVlR?oc=5",
+   "summary": "海胆体型与性腺指数随距海带林距离及水深增加而下降    生物通",
+   "publisher": "生物通",
+   "published": "2026-12-13T23:59:55Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Seaweed aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "Santos (ASX:STO) Draws a Strategic Investor as MidOcean Builds a Stake",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcTc2ZGMzcFlmT3NoZEhyXzlVX0sxSmFGUGNJMzlOYlk0MnJpbW5iUGR0YUpNS1ZOUWhMbnFpOFVzcUZHNS1URkNTLVRmTlJuSzZFazlNQTZoSlhnSmdoMk5EWFR5QmI3ZzEyVHlYcnJ3VTNOcVF3Y3RfWEp6TkF2NkREbV9IVDh0a3d5WDFLVkFqVzdrN0ptcWhwYm1YYm1pSjNHVi1DSnZNZmZUZWc?oc=5",
+   "summary": "Santos (ASX:STO) Draws a Strategic Investor as MidOcean Builds a Stake    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-13T22:44:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Santos"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "Prawn trawlers, sea breezes and historic homes: Every day is like a holiday in my suburb",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xZlNGcFEtWTBMa2VTdHR1YkFvMkhEZk04MkxBN192eXktSEJtZlJ6eEdpME1XcDNvZ19EMHIwTkp5cmVyMnhURExJMUgzb3QwSC1r?oc=5",
+   "summary": "Prawn trawlers, sea breezes and historic homes: Every day is like a holiday in my suburb    شبكة تواصل الإخبارية",
+   "publisher": "شبكة تواصل الإخبارية",
+   "published": "2026-12-13T19:02:50Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "Life in Shorncliffe: Prawn trawlers, sea breezes and historic homes, every day is like a holiday in my suburb",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYldjcDc4NWxBVmxjNVlIVFg1bjdPamxRVUxJbnBIb1NROXg2NmNjbHVDX3VHT2tJa194SmpPRTNYZHhUS3RHUXdDMmdkcUtKejJMLVMtdFFEeGJOMFE0SGdaeXFMcEcxcGV5b05wbDFjUnJONE9qUGJtdVUxMnFXSWVDV01NRkR1eTVaREQzS3piOTBkcWpUNC1HOHI5Yk1icjRDNGRJZHR3TFRIc0tLVW5YakQxVFhwWmdqTzI1ZlJBVnVkakZOUkxla1AzY09nak0wTEVXYmo5N2Z5STlmSkJXRTA?oc=5",
+   "summary": "Life in Shorncliffe: Prawn trawlers, sea breezes and historic homes, every day is like a holiday in my suburb    SMH.com.au",
+   "publisher": "SMH.com.au",
+   "published": "2026-12-13T19:00:00Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "MidOcean Energy Acquires 13.05% Economic Interest In Santos To Expand Australian LNG Portfolio",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS2tMcExpckpyekhqcjJhODNJVEhjQWRyM2hhREhHLXlJUk9JR3RZVlNzZl94bDFUelVpTFZaTXJvR2cyTVUzdmVIdm9ESVRtUjJnNHhiTHlldWw3YXlqLWZuNnNocnlrYmtXUzFvTGNSZDBvcEc0R0kzbmQwdVg5TGpYTEo2eXZSZUp4R0FseGduS3ZremIxMU9TTjNxY0FjaklQN0Zxek9ja09RYXFwTFZ4Zw?oc=5",
+   "summary": "MidOcean Energy Acquires 13.05% Economic Interest In Santos To Expand Australian LNG Portfolio    Pulse 2.0",
+   "publisher": "Pulse 2.0",
+   "published": "2026-12-13T15:19:45Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Santos"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "Why Exxon is accelerating its LNG projects in Africa and the Pacific",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd0pHR3l5QVBHdmVPVzZ6UXphdzhSY2R4ZzRnUGhENFpBWk9EWm5KZkhhV19DUUFNRS10aU8wWDJFck1DNlo2Z3pCOWRpNUdKdEtjREtWZXlQN3hNZUZLYnIxTjBGRmk5WXVSbXA1aks4X2J6bXo1QmR3MjFMZ2RFcHJ4Wm1qZDNuNUZTT1JyWFFwNHc?oc=5",
+   "summary": "Why Exxon is accelerating its LNG projects in Africa and the Pacific    Latest news from Azerbaijan",
+   "publisher": "Latest news from Azerbaijan",
+   "published": "2026-12-13T13:16:08Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
   {
    "title": "Coated-Pelleted Feeds Market Forecast to 2035, Driven by Precision Livestock Nutrition and Aquaculture Expansion",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON3hoT2lUb1J0SmVKUFppWWxNRjBvQXFpdkl0a1oyQTFEZkp3VzkzLWdHb3AyQmRDNjdlNDY2V3lqNWxfNERqVkRrVFlYcWVYbU4xUWtUU09BTm14bU5NWDI2Zm1Md1I3cVZMeVpRWUY1T0hHY09PQjNfeHEtYWhqWUlEX0syRnZaTTJvQ2dGc0tQQzJRZjJfQnNTM09QYmlocEJzei1KZ1Bmd0pCTlNkTFNZV0FuVkpSM3VOYWQ5cHFNa01XT0JFdVRnX0dON1NNaWljOXBfOXg?oc=5",
@@ -101,6 +416,26 @@
    "subcategories": [],
    "projects": [],
    "first_seen": "2026-12-13T09:02:00Z"
+  },
+  {
+   "title": "Billionaire Stokes open to Santos asset deals through Beach Energy",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZm9PQmFudEtEVjA0U0JPeTQ1WGNYV1JtblBVUEd1NGVwRlpvblNlTERTYUZEdmFuYlI4cGhzUTQtcm52ZjRSRFVxd0hWaENNTUZYempkdXYzMFlHWnZ1TWh0V1VWVzhBU3NoNnNGRDMzbS1jVHBzejNEVGhtRTEySlktY3VGNl9RSkNibngwOVJnRnVNb0ZvMm1zdHpGSmZZcW9VUGphSTg2eF96cmRqZzFSWENCTmZYRlVz?oc=5",
+   "summary": "Billionaire Stokes open to Santos asset deals through Beach Energy    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-13T05:00:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Beach Energy",
+    "Santos"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
   },
   {
    "title": "Major milestones celebrated for Blue Mackerel offshore wind project - Sentinel-Times",
@@ -143,6 +478,25 @@
    "first_seen": "2026-12-13T09:02:00Z"
   },
   {
+   "title": "麦格理：Woodside Energy似乎是埃克森美孚极具吸引力的并购候选对象",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iU0Z2T1ZqOXVvRG9ZUXFRMzNQZjk4a1dJMU5wTDhlVmNHSTlYRXhhdGppWWZmSmlfZm9ReFJPamJYYlZFZ01Zci01WUN6cXBQNUpqUnZwdEt1MVcxQzhvREQ2VXlyTGZ5SGc?oc=5",
+   "summary": "麦格理：Woodside Energy似乎是埃克森美孚极具吸引力的并购候选对象    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-12-12T21:04:04Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
    "title": "China's offshore wind triumph sets the bar for G20",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzh2SXlSZmkxMHFiQWtJRkhtWHJfbnlwWmVUdFZVZE9mLXBheGNwZWYtT2NFVzBLQUsyRkRxM25RSEloNDJOZGp6WUdVVXBvelRsVGdzNHA1UUVKYVlWaU9oTDIzWHJpSGY4dEhUX0xJMXNHMXdGOU1VbE5IMHNjb0J0VXppM05UZHFVYnVEdTQtTkdfNERKUEItSFZnX1gyX1V4SGt3NTBiTUU?oc=5",
    "summary": "China's offshore wind triumph sets the bar for G20    CGTN",
@@ -181,6 +535,27 @@
    "first_seen": "2026-12-13T09:02:00Z"
   },
   {
+   "title": "Port Hedland’s iron ore exports fall by 11.5% in November",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODFpT3doZGU4d1JhcmNhTGtZWVk5MEkxUDAzYnRZaU1LUmh4dW1IbWxOTGV1YVZlYjdpY2gwSWwwZVlyaEQ0OEExQWRRUkdoTWltdVgxMjRNVW80dnJYS0g1Y3FhRW44MXI5cXcyajNXT1JnMHlacHNjb0tuN2lFcEpnVGx5cU9JUzlUQU5VUEJOb1p2NkE?oc=5",
+   "summary": "Port Hedland’s iron ore exports fall by 11.5% in November    SteelRadar",
+   "publisher": "SteelRadar",
+   "published": "2026-12-12T12:32:04Z",
+   "source_id": "gn-ports",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "WA"
+   ],
+   "categories": [
+    "other"
+   ],
+   "subcategories": [
+    "Ports & LNG terminals"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
    "title": "“Pyrenees Venture” FPSO Arrives at Seatrium’s Tuas Boulevard Shipyard for Upgrades",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kN3MyTmtzUzRLbTd5OFV5ekFDb2RyUUEySUhkQk42UDVkVm9pbWUyWUkxdzAwcFJJWjlaWVhydFMyNDdKTWY1bUE1c0xwN1U?oc=5",
    "summary": "“Pyrenees Venture” FPSO Arrives at Seatrium’s Tuas Boulevard Shipyard for Upgrades    iMarine",
@@ -198,6 +573,44 @@
    ],
    "projects": [],
    "first_seen": "2026-12-13T09:02:00Z"
+  },
+  {
+   "title": "Global LNG production could rise by 66 million tons in 2027",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeElVUXV0d0t5N25FbjNWcENvR1BGQVU4azNtb2lyUFVVOUpJYVNwTF9waklYQTFmN2JSUEhOV2ctd21aV3N5akhPSEdKXy0tVnJVc25DUTZRLWwzSGRFM0RjN0tYQV9IeWQ3OGFuc2x6cTZtUE4yNGQ2cjJLZ3lBNDJtN3JnMk95MXRybGdlbFVvTVp1UUE?oc=5",
+   "summary": "Global LNG production could rise by 66 million tons in 2027    EXPRO Consulting",
+   "publisher": "EXPRO Consulting",
+   "published": "2026-12-12T10:40:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
+   "title": "埃克森美孚将斥资450亿美元批准建设两座液化天然气工厂",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JdUxObUlUVHFTb2lNX2dMenR4eG1LZnZmb1JIcEE5Vy03cmt1SDZyb3d3UC1LVm04a1lmLWtHczB0WWc4dUVDSzVBWGp3OWwzMlVVWWxfY01WbGE4?oc=5",
+   "summary": "埃克森美孚将斥资450亿美元批准建设两座液化天然气工厂    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-12T09:44:00Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
   },
   {
    "title": "澳洲3名钓友多捕三只龙虾，未剪尾被重罚超$2000！",
@@ -293,6 +706,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-13T09:02:00Z"
+  },
+  {
+   "title": "寒潮来了LNG价格反跌 今冬天然气旺季不旺",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mUjBGUVRISWRyYlY3U2dTZjZfNUVvQU5ReFd3c2RwVUVfbjdfNlZGN3N3QlF6cGk3V2lLX2VWdC1PdVoteUR1cHlmeW80d2hwSnVWZ3g5b3hCcjlIdTFGeg?oc=5",
+   "summary": "寒潮来了LNG价格反跌 今冬天然气旺季不旺    同花顺",
+   "publisher": "同花顺",
+   "published": "2026-12-11T22:12:06Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
   },
   {
    "title": "Woodside Wins Controversial Legal Battle for North West Shelf LNG Project Extension",
@@ -598,6 +1030,27 @@
    "first_seen": "2026-12-13T09:02:00Z"
   },
   {
+   "title": "Controversial antibiotic given green light for Tasmanian salmon farming",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lOWVvQ0ZfSkEwUzNoeEhpQkhOLTFHQ3JMQlV6UlBYWFFDWllpRXN4WUhkcjRuTnBob2VBZ0gtWG1XVDhQZUppR3Y4bUlpVGl2LWZMaXE3VHRURTVpaU5pUDNvbkQ3NzBkbzRYOXhkeTBCRG52R0hNSWdyeWNIV2M?oc=5",
+   "summary": "Controversial antibiotic given green light for Tasmanian salmon farming    The New Daily",
+   "publisher": "The New Daily",
+   "published": "2026-12-11T11:28:45Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "TAS"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
    "title": "Apple agrees first offshore wind PPA, supports He Dreiht in Germany",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbkhfUDNnbEpkVTRSOUVFRW4zSWFxeUdZenlXVkNvMXRQYzViNE95WFhTeE5JZFQtMUZSV1pQMWhqc1BmQ1o1b2tleF9OQzh1aFdrS1lqdG5QNXZsMTVXOGhxX2JUUzlkRFpINmFQWXM2X19jdHpaMVkxOHNkRnlDdS1QdE56cGZZZUpFaVluelRwaWM5UGNBemNTWmVicXpOM1FBSFNFd2duZw?oc=5",
    "summary": "Apple agrees first offshore wind PPA, supports He Dreiht in Germany    Renewables Now",
@@ -674,6 +1127,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-11T10:51:07Z"
+  },
+  {
+   "title": "Delay to German offshore wind law postpones 2027 tender",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcjAwZVhtd2diNnZGUW9XRlp5a1dxRnFFNk51TGR6NFRPM3pyWG9mQTdDOEtPbGdkUDYxbWg2RlBFRFNqSmRHYXpOckZmbkxIRU53R1VwQlZjcEYxR1lab19kdjI3VktFVnJ5YVctejFYTHIzWHRFSGtKU1hJZ2dpaENsdFlZUkhldjNJR19SV1Z3UFM1TWZ3TTZZNUowYlQtRW5seXhMczlsZlYz?oc=5",
+   "summary": "Delay to German offshore wind law postpones 2027 tender    Windtech International",
+   "publisher": "Windtech International",
+   "published": "2026-12-11T09:42:43Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
   },
   {
    "title": "Tasmania’s Salmon Farms Get New Seven-Month Antibiotic Permit Despite Fishers’ Fears",
@@ -758,6 +1230,25 @@
    "first_seen": "2026-12-13T09:02:00Z"
   },
   {
+   "title": "Santos' Narrabri gas project clears native title appeal, paving way for production leases",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLUNLX0hqTV9GSVpKenUyMnRoclRKejRjckJLdTZIeXlnWkVVV0hhdTFGVFZHQ0hxSDZmRG5UTGU1aDJ2MkNxN1RnQ0xBZi1qYmlRSGdhNHp6NnBlMHpmbk9lU1FBMUlYWThWLTRjREloTEFGcFFMYU93ZHh2ekc1cjBDNlFwRFpKYVdDeEh5M084YTdMbDVGcXJUMHBTQ3B0QzJROFVvbE9vMm1DeEZQZ2hOWDRWeXRkRXdwNFpOVjJzR1kzM1RNeA?oc=5",
+   "summary": "Santos' Narrabri gas project clears native title appeal, paving way for production leases    World Oil",
+   "publisher": "World Oil",
+   "published": "2026-12-11T08:00:00Z",
+   "source_id": "gn-gas-policy",
+   "language": "en",
+   "operators": [
+    "Santos"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
    "title": "Why carbon capture is always a COP out",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTlhLelVaOGJFTUo1NUgtajZTaTQ0YVZlQXpsRVdWMTEtLThaRHkwak1neHJlQXppOFBtcU9RUVRpNERYOFVMVVRMcC1LRGUzSFUyT2F1cl9DZjI3NFowQ2ZrRUpoZHl6T3FTSXZMekxtZkc4aW10NGpXODFSdDY0bWNibWV2WHB4YkFGNkxkUE5zQkd6SHY3SVp4Z2l1NndHRFJlNllkSjdfd3lLZXJiS3FPY1dRNnd2?oc=5",
    "summary": "Why carbon capture is always a COP out    Prospect Magazine",
@@ -775,6 +1266,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-11T10:51:07Z"
+  },
+  {
+   "title": "TGS Wins Offshore Wind Site Characterization Contract in Europe",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNHFVTkt2M3lwbHd3blBJcTZBMWh4c1N1bjQwYlVvZS1VaTFReUJvM1A4Tl84Q2U1bVJCMUZBTGtBRWhmdjFzaVNQZ05wdF93a0FJYUlyUUFhZGdPNXFqZmxsdEFYdndWTDNZazVMMnlXcFV3STRzdmpSRU5fLW5SNDNqOWFId1RqR25lUElUeVI5dDNQa2RzVUV2bWs2Q1JyUUFqTkpJVXRNY2trdXNtNm1ndkF6OFk?oc=5",
+   "summary": "TGS Wins Offshore Wind Site Characterization Contract in Europe    www.marketscreener.com",
+   "publisher": "www.marketscreener.com",
+   "published": "2026-12-11T07:20:35Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
   },
   {
    "title": "Australian court dismisses North West Shelf approval challenges",
@@ -2281,6 +2791,25 @@
    "first_seen": "2026-12-10T09:22:17Z"
   },
   {
+   "title": "Titan Wind Energy secures foundation order for 506.4 MW offshore wind farm in China",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNFo3c2hFc29lQVZrXzFSdkR4OFdQVWJmVGdUc3VGcFNOMnN3OGJrOHA1X3h1MVh3TERmV2Iwb3JvSFl5d2o3VnRLYXVXWjgxZ0EyUEdid1RIZjJLYTJDd3JGdzVzdWVTNEZOMFZERFRWOUpZZUdBNjdGTVVGYmpCR1JlM3poTEE1MlpDMVhnbHdLeGNSTWRrcHYxbWx1LUNtUUNrdkctWGtpS19iSjlfUjlGSVJfUENtblZSVmw4cWE0eHEwUGZNUVlOREpUZW5mejFJaThfX3BVbFY0OXc?oc=5",
+   "summary": "Titan Wind Energy secures foundation order for 506.4 MW offshore wind farm in China    Windtech International",
+   "publisher": "Windtech International",
+   "published": "2026-12-09T08:39:11Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
+  },
+  {
    "title": "VESSEL REVIEW | Equinox – Long-range boat for Western Australia fisheries patrols",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYlc0cWctNE1jc1k4bFBuMVByaDFkOFQ4cTMtZHVOc2kxSVZEanJheGRyeGMtMHNYc2ZqM1ZlUjA0UjBrcFF0RlY1OHlkdE5ncVhxeEt6VkE1akhRc1R3cGx4cXJ3Q242VGhwNFZWcWIxZEd0ZDFIXzVsWG1WZXhiUHhmZS0yRVl6UlRIRXVhb3c0WEE4ci1GcWZmaWY5QdIBqwFBVV95cUxOaVRhV0NBNVRoYWswdEFKX3JySlNLTDZ2Uk5YcjkxYmsyVjhmUGZabUh3NGtqU0NjZjE3M1pkRXBBeXgzQzViOEkzbXUtbHgtVXJMeFN3OVF6WFFROVZNWDZyR1BROVM2ODRkMlo3MUhRd0U2TG5pSUtoVUNJcUpjX2FEd1Q5d3Ffb1dKa1d6ZWs0SUtLdExUMG0tNEx1SFNpckF0YWo0eXJROTg?oc=5",
    "summary": "VESSEL REVIEW | Equinox – Long-range boat for Western Australia fisheries patrols    Baird Maritime",
@@ -2540,6 +3069,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-10T09:22:17Z"
+  },
+  {
+   "title": "韩华海洋获得美国航运公司10艘LNG运输船订单，金额达3.22万亿韩元",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUklfYW53ZFI0cEJBS2xCaUFoUjRjb180UF9abVZXVnVXeVNGZ3BQcFdXOF9SYW1nclZUTjA0QWtKUEZoV2poZVNTWk1Pc0xIbVd6LXVRYlpOQ2Nmb2lDWW5UbzkyVFQ3bkFOQkFWendNSnVJUE9KczNkTXFrVHFNd29CTUxjV3J1Y3lKcTd0U2RwdjFNU3ExZmNvRFU1RDJER3c?oc=5",
+   "summary": "韩华海洋获得美国航运公司10艘LNG运输船订单，金额达3.22万亿韩元    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-09T02:34:10Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-14T09:27:08Z"
   },
   {
    "title": "MidOcean Energy acquires 13.05 percent stake in Santos Ltd, pushing shares to 12-year high",
