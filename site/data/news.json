@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-26T01:01:24Z",
- "added_this_run": 24,
- "total_items": 2441,
+ "fetched_at": "2026-12-27T00:31:25Z",
+ "added_this_run": 13,
+ "total_items": 2454,
  "earliest": "2026-09-30",
  "errors": [
   "offshore-energy: HTTPError: HTTP Error 429: Too Many Requests",
@@ -9,43 +9,43 @@
  ],
  "per_source": {
   "gn-lng": {
-   "in_feed": 69,
-   "new": 2
-  },
-  "gn-gas-policy": {
-   "in_feed": 8,
+   "in_feed": 67,
    "new": 1
   },
+  "gn-gas-policy": {
+   "in_feed": 7,
+   "new": 0
+  },
   "gn-decom": {
-   "in_feed": 4,
+   "in_feed": 3,
    "new": 0
   },
   "gn-wind": {
-   "in_feed": 58,
-   "new": 9
+   "in_feed": 59,
+   "new": 3
   },
   "gn-wave": {
-   "in_feed": 11,
-   "new": 2
+   "in_feed": 7,
+   "new": 0
   },
   "gn-ccs": {
    "in_feed": 4,
-   "new": 1
+   "new": 0
   },
   "gn-aqua": {
-   "in_feed": 21,
-   "new": 2
+   "in_feed": 18,
+   "new": 0
   },
   "gn-fish": {
    "in_feed": 54,
-   "new": 5
+   "new": 2
   },
   "gn-desal": {
-   "in_feed": 11,
-   "new": 1
+   "in_feed": 12,
+   "new": 0
   },
   "gn-cable": {
-   "in_feed": 13,
+   "in_feed": 12,
    "new": 0
   },
   "gn-ports": {
@@ -53,23 +53,23 @@
    "new": 0
   },
   "gn-minerals": {
-   "in_feed": 6,
+   "in_feed": 7,
    "new": 0
   },
   "gn-zh-energy": {
-   "in_feed": 28,
-   "new": 1
+   "in_feed": 31,
+   "new": 4
   },
   "gn-zh-wind": {
-   "in_feed": 3,
+   "in_feed": 2,
    "new": 0
   },
   "gn-zh-fish": {
-   "in_feed": 37,
-   "new": 0
+   "in_feed": 39,
+   "new": 3
   },
   "gn-zh-other": {
-   "in_feed": 4,
+   "in_feed": 3,
    "new": 0
   },
   "reneweconomy": {
@@ -78,13 +78,127 @@
   }
  },
  "by_month": {
-  "2026-12": 926,
+  "2026-12": 939,
   "2026-11": 917,
   "2026-10": 597,
   "2026-09": 1
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "长期捕捞压力下南方岩龙虾（Jasus edwardsii）表型与全基因组平行响应：海洋保护区的复制性对比",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53T2JVUlRJR3BRN1dkRDlaMlRnZkYxWGt0SEFuNWNHeG93T2s3T2dtUEplYU9xaFZmT2xmaDA5RXZWc0FmaXFyUm1HX0Y5S1dDeDZobFBtNmtwcVFTTmw0dXZ1Q0d5Y08xWjZTVHFR?oc=5",
+   "summary": "长期捕捞压力下南方岩龙虾（Jasus edwardsii）表型与全基因组平行响应：海洋保护区的复制性对比    生物通",
+   "publisher": "生物通",
+   "published": "2026-12-26T23:57:07Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-27T00:31:25Z"
+  },
+  {
+   "title": "新加坡 6 大罐头鲍鱼购买推荐 (2027): 新年优惠每罐 $4.95 起",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zdUpBdkRuWUhPY1NlMGhITUJ5elJDcGhHSW5rMmtCY2ctMHhMN3owbENpOHo0cHh4amVMTm92cUItbWQ4NFpNWEdWMlBJWEVSaXFxdHE1WEtvdkdmdzdqV3JIRkJidHRWV29zNzRUUEFyYTVDVEE?oc=5",
+   "summary": "新加坡 6 大罐头鲍鱼购买推荐 (2027): 新年优惠每罐 $4.95 起    www.misslobang.com",
+   "publisher": "www.misslobang.com",
+   "published": "2026-12-26T14:37:03Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Shellfish & pearl aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-27T00:31:25Z"
+  },
+  {
+   "title": "中国总投资32亿元的惠州液化天然气接收站二期主体工程开工",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByYWNxdC1ESkxPcjQzc1A1UU5ON1k0VXVSQ0s2RWRNV2djTGxvNHA0aDNjQmVRRkl1MGlrQjd1VjlESlNraFZORnlfVHQ4MklsRjh3MGVIdko?oc=5",
+   "summary": "中国总投资32亿元的惠州液化天然气接收站二期主体工程开工    维度网",
+   "publisher": "维度网",
+   "published": "2026-12-26T07:46:00Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil",
+    "other"
+   ],
+   "subcategories": [
+    "LNG",
+    "Ports & LNG terminals"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-27T00:31:25Z"
+  },
+  {
+   "title": "澳洲消费者将海鲜列为圣诞首选",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZOEZPd0pzNnp6VGVieU5HSlVCSTFEcWx2a05zMTBQX1RiYUlFOHJlTmstYlVPMDBra3VqQS1ha0lmb2hudWczUEVfbmljMEV1ckZUazlzMVpmTERNNkVQR1ZR?oc=5",
+   "summary": "澳洲消费者将海鲜列为圣诞首选    1688澳洲新闻网",
+   "publisher": "1688澳洲新闻网",
+   "published": "2026-12-26T01:48:23Z",
+   "source_id": "gn-zh-fish",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-27T00:31:25Z"
+  },
+  {
+   "title": "3 European Offshore Wind Stocks Worth Watching After Ørst...",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc21CaVVpY3FOaGtRa0VWR1VhM281WWZobWI5RkpEM1dFMkpSOThOWkc5ZU80eUh2VndLRG5LQjNjdG9EbWhCdlllTzJZLVdEdERDQjBWMTVMejk3RzlqQV9LOTRMdmwtbVJ1VTA0ZUNJU3czUTIwVHc4bzM4OEk1cVNSa3l4M256UlVjVHM4UU1lUWNpdXVzNEhzd3JhZER0eWxycmIyNFVvdFhhVlBGbg?oc=5",
+   "summary": "3 European Offshore Wind Stocks Worth Watching After Ørst...    London School of Business and Research (LSBR)",
+   "publisher": "London School of Business and Research (LSBR)",
+   "published": "2026-12-26T00:13:00Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-27T00:31:25Z"
+  },
+  {
+   "title": "World's Largest Wind Farm Begins Operations in North Sea",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnRKSHlXTmdsM1A2NzNQRU5yYkQwN2d1RGE4cVNSRWxhSWh1cDBfMjdqUUV2YXZvclR5c2I0Rnp6VEhNQnkwZHVfSXBzaWtqaWtNZFZFM0xONHlHdVhjenlqdWhEbnhDempiWDNLaTdXOHBhcDJ3NVV4VkZFWWI1QUNOek8zVEZWUnBBOGo3UDhBWjZNbjJUU0xoc2ItSXFId29fVkF1TC1nVXRJY25Ob9IBtgFBVV95cUxOR3lHeEpCa2thWHVTS1k2MXl3ZW8zSUtLQ1ZqLTRBbHNScHU3VWFYb3ZGNnpvQUxTbFFKenFUZ2NtaWNTaW0tb2QwSnQ2UWRnam9jcnc2RGQ2anp6VDZmMXFuRXh3YnJkaVZMRkF3NFBkM0swdkkzcnljYTNJQjNhamtDVXpINjM1X19RZ1J6cUtHQVJDOGV2OFJueFh3TlNQZnc4cGxSbF9Sa3ZZUW1vLTltd0lwZw?oc=5",
+   "summary": "World's Largest Wind Farm Begins Operations in North Sea    Crude Oil Prices Today | OilPrice.com",
+   "publisher": "Crude Oil Prices Today | OilPrice.com",
+   "published": "2026-12-25T22:00:00Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Oil & condensate"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-27T00:31:25Z"
+  },
   {
    "title": "PetroEnergy unit signs MoU with Japan’s Taisei Corporation for Northern Luzon offshore wind project",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWlB2MVhSZDJSZFNGbk1TZWRCSGRPN2ZaT0JDcmFWbGJmbFdYbGtrVG9RbFhJX2ZHWGswMlM0cnVKZ2lwdVNUbHN5LTJLMnY1aEdCVkhhbXVsaC1Xb1dYeThjNlNCVlk2UjZhc2w0bTl5ODhZRXdOdXFXbFRtWVNGaU41MHBsdTk2OEdXblA5dnU3TjFHV2dfTlNMV3VpUE44UTItcHJKQjY0YzQyRFFQVkppOXVGWXlZMm1aQmFLalZoYzFQWDRyZGcyWENLbXdVT1lNVkF4NWpzeEJoOUdrbVNlam5RZw?oc=5",
@@ -246,6 +360,25 @@
    "first_seen": "2026-12-26T01:01:24Z"
   },
   {
+   "title": "约3200亿美元新增LNG产能获批，2032年全球出口能力或增五成",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41eGF1N0NxVG93UTBQdzRaVkF4N1RFeFFvSW5fcE9RQ2VVeFIwN2hqTk9vMGxQUW12aXBUZUpnT2pISExRUy16Xy0zaW1YNk9MMmpGdjNpcmR3RWNMYVo2Yg?oc=5",
+   "summary": "约3200亿美元新增LNG产能获批，2032年全球出口能力或增五成    ChemNet News",
+   "publisher": "ChemNet News",
+   "published": "2026-12-25T06:10:36Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-27T00:31:25Z"
+  },
+  {
    "title": "Abaxx交易所现已上线美元和离岸人民币现金结算的液化天然气及黄金期货",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDNvSDhRTGhldVREUEphN0MxVUZJR1ptclEwRUk1ZjRJQzJyX0xQTWRweGVIWnBndm0wU09NOERGWDMyRTBUcGFZT1JDODRFdV9KeWJpa3JyQVBYd0ZVZ1NvMHpqemFfUlNER0txOXViSElGYWsxbGdnMkxUQXZ2VllqbkVKV2xrVWV1S2wzaGZWM3FNZkYyYzNXUm92SDg?oc=5",
    "summary": "Abaxx交易所现已上线美元和离岸人民币现金结算的液化天然气及黄金期货    Moomoo",
@@ -404,6 +537,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-25T01:12:12Z"
+  },
+  {
+   "title": "Fisheries Sector and Its Role in Global Market",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTVRLMkN4UUJtVE1jZ1ZVempadERsMWxOS29fU1dGNDBEVG5pV2JSRkJoV3NsMVFOeEFsbThWZGF2R1VzM2sxRVJVYmd0UmhIYndxdFpWbkRucmR4NHFJZGhmODZLWVlpTVUwYVRJYjFVOGJWVXZlWUNmMnI0THlCV1JJM1pXUHhxaDJQMkhXNlRzdEo1a0E3bEdqY2NPdEhFTE05U0NVaWp4eE41SlpPV2toSEhXZDJFZGRqRnVtZWlrU2NhRDA3MUdBemlzdkxqQXc?oc=5",
+   "summary": "Fisheries Sector and Its Role in Global Market    Business News This Week",
+   "publisher": "Business News This Week",
+   "published": "2026-12-24T11:22:03Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-27T00:31:25Z"
   },
   {
    "title": "Australia raises key toothfish quota by 33%, reverses 5 years of cuts",
@@ -625,6 +777,25 @@
    "first_seen": "2026-12-25T01:12:12Z"
   },
   {
+   "title": "Santos Limited (STO.AX) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYZkxwT1FEbm5OUGdOT3VMV1RtTFQyMjluREVFREMxWUlRUllMZnN1X0lQUGpkU2hEd21ZSTdZUXIwRUN0UlNIcTl0emtCV2RhSHp6UA?oc=5",
+   "summary": "Santos Limited (STO.AX) stock price, news, quote and history    Yahoo Finance Australia",
+   "publisher": "Yahoo Finance Australia",
+   "published": "2026-12-24T08:00:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Santos"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-27T00:31:25Z"
+  },
+  {
    "title": "Abu Dhabi's XRG expands Australian gas portfolio with stake in Browse project",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRXhxX2p5Qk9ZNmFMaE9ELXA1SzR5dUhId3lZY21NdV9RdDgwbG9PVlFURnlrUkZIUzNraktVRkUtcmppZnZ1c2Rad0x5VjF4V2RyQTZLSERwcXlFbzEwWjR3azV6VVpRZVJLclAyem1UcDhKeDNoVkRMOFVEa1JtMkNzeHJ1d1NGdUVKQVZkaGxMRHg2b18tLVQyTTRvSjFJQlRVbnEzLTVnTUhLOXVYRXR3SlYxc2hZQk0zaG96bWjSAdMBQVVfeXFMTkVWX2x5Q0RPUHc1SjY1X3RUN0daMFJFZl9MdGItbzZoc1R1V2pkSUh0anJwM3d4Z000SGduWTNESEpudnQ0R3cwOTJ3Sjg3ck9OcExnTjVJSzBsRUVJWjV4NFR5bE1hUEFGSHRWMl95LXVnT0J2YUFpMmdld25CemNid19lVV9HT05rQThBV0N1bDNFN0ppc2hGcHFTWWlfeWZfVGpCWDVqUTVxaUwtdUtoVjBiMDA4VHhZNGNZaEpfZkFRVXBSU0NTRHR2TWdjLUJQYw?oc=5",
    "summary": "Abu Dhabi's XRG expands Australian gas portfolio with stake in Browse project    Gulf News",
@@ -703,6 +874,42 @@
    ],
    "projects": [],
    "first_seen": "2026-12-25T01:12:12Z"
+  },
+  {
+   "title": "桑托斯公司向南澳大利亚州油井调动压裂设备",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSi1hTThpVk9TYXRfM1JhdEtaZXJTRnR3Unp4bF8tYy1PN0NHd3VaLW9IRGh2YjFSRm5TRWlfOERHczRBbTdRbGZaMEthakF2ekU5U3BWazkzc2drX2Zsc1pKMEZQSmJXVUd0ZTVUcF90VFJmVFFWUHFCcUcydGVWOFozTHZkRnNwR0RqQWF2MkVzM28wX2gzdG9XVE4xNENISENLOFdIME1jU1hBY1UwV1Jn?oc=5",
+   "summary": "桑托斯公司向南澳大利亚州油井调动压裂设备    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-24T04:53:12Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [
+    "SA"
+   ],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-27T00:31:25Z"
+  },
+  {
+   "title": "XRG公司与伍德赛德能源公司签署协议| 阿联酋通讯社",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNamxZeF9RNDRhZUs5a1B4cElHcHMwbjhNVUZ6MTJ3bFhyU3lUZ1pUUmRubDdtMjF1dkh0UGxoci04SlRWRlNDNm5adTVKVU4ySGVfWi1TZ1o4OFRMQUtaSEowQ3lTY2RFQ09RR1Z2S2V4eG1DNFhWSFhpRGxRMlFvODlnWFo1OGZ1ME0zYTRPb0VGUmpGWEI4aEx2ak1fZ3FnTTY4UDdLQ0hXYmp5eHFIVlEyLWpmY2tMN05KNFJSTmxhQWJLUGxOX0pvVkpkeGI1cFlsSEE2Zmt2UkFwYy1ReG02YVBGZE9aUnRXeC1hUVdUUkNUWjBzZWtCcnVmZXZyRnA1WFpXRQ?oc=5",
+   "summary": "XRG公司与伍德赛德能源公司签署协议| 阿联酋通讯社    www.wam.ae",
+   "publisher": "www.wam.ae",
+   "published": "2026-12-24T04:51:45Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-27T00:31:25Z"
   },
   {
    "title": "Sydney Fish Market Launches Christmas Seafood Marathon",
@@ -1261,6 +1468,23 @@
    "first_seen": "2026-12-24T01:18:29Z"
   },
   {
+   "title": "Big change that could impact your Christmas seafood lunch",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQekFSUFlXSDQ2NmtyS3pQVGtSM1VCdThkbEZmbTZuMHFBUmd3ZW10QnhsdGpMN2ZZQU1zTjYtWlpIaVg4YzZmWGQ3dVJST05XbWNKVUtCRVlvaGNzQXVtay01ajNVYl93MHVfSjZsUVR0T1BDUDZqY0o5dHE0V1lyekpPaEUtZ2NpcXk5c2NreV9XaWJQTTc5YUdmWUQwajlOZzVIbkJ3ZzNsRXNFcTRNWlpBSksxTWUwTUp5VEdVQlRfblRmQlVQR0lGeEp1MjlTMU9nT0dKU3hUVVpteVJjcXB3Qk42a3ZkRkJHM19IeHo1MnpQTXd1ZzU5cFV3NkN1clFn?oc=5",
+   "summary": "Big change that could impact your Christmas seafood lunch    The Courier Mail",
+   "publisher": "The Courier Mail",
+   "published": "2026-12-23T12:01:03Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-27T00:31:25Z"
+  },
+  {
    "title": "Woodside ships first LNG cargo from NW Shelf Scarborough expansion",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLXFNRHF3cjBmc291X3lpNm1WdFo0TVdXNGROOWRWOFJ0OFI2V3R1a3F3SDlRcE53cDF1dkg4emNHazdNcXJlMmJRVk5mTlQ1R1Ztdk1YSHpkaXhWYzVCWUdNdUpzUjlWNHgwb0dZN3A4SzlvSGxJU2RQLURzX1pUZWRFYmVmckU4VWw4MnhYcWhsb0x0NGlpckUwT0JMODhkY1BPZEdFdmhXZlI1dmc?oc=5",
    "summary": "Woodside ships first LNG cargo from NW Shelf Scarborough expansion    Quantum Commodity Intelligence",
@@ -1609,6 +1833,25 @@
    "subcategories": [],
    "projects": [],
    "first_seen": "2026-12-24T01:18:29Z"
+  },
+  {
+   "title": "Guernsey offshore wind farm plans miss key States deadline",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92aTZ1S2s1ZHMzcm1PQkQ4S09XOUdRbkJFdl9RVmhvOVBLVHBaQ2MzS0xEQUtrUkJfMlMwMW1UM0YzMkFpY21ocEQ4YXNxLTF5Zkw3WHQ3NklKME0?oc=5",
+   "summary": "Guernsey offshore wind farm plans miss key States deadline    BBC",
+   "publisher": "BBC",
+   "published": "2026-12-23T06:19:12Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-27T00:31:25Z"
   },
   {
    "title": "Belgium Relaunches Tender For First Princess Elisabeth Zone Offshore Wind Farm",
