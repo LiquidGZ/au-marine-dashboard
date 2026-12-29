@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-28T00:51:53Z",
- "added_this_run": 16,
- "total_items": 2470,
+ "fetched_at": "2026-12-29T03:34:01Z",
+ "added_this_run": 31,
+ "total_items": 2501,
  "earliest": "2026-09-30",
  "errors": [
   "offshore-energy: HTTPError: HTTP Error 429: Too Many Requests",
@@ -9,7 +9,7 @@
  ],
  "per_source": {
   "gn-lng": {
-   "in_feed": 58,
+   "in_feed": 60,
    "new": 5
   },
   "gn-gas-policy": {
@@ -17,59 +17,59 @@
    "new": 0
   },
   "gn-decom": {
-   "in_feed": 3,
+   "in_feed": 2,
    "new": 0
   },
   "gn-wind": {
    "in_feed": 54,
-   "new": 0
+   "new": 11
   },
   "gn-wave": {
-   "in_feed": 9,
-   "new": 0
+   "in_feed": 11,
+   "new": 2
   },
   "gn-ccs": {
-   "in_feed": 4,
-   "new": 0
-  },
-  "gn-aqua": {
-   "in_feed": 29,
-   "new": 5
-  },
-  "gn-fish": {
-   "in_feed": 57,
-   "new": 0
-  },
-  "gn-desal": {
-   "in_feed": 9,
-   "new": 0
-  },
-  "gn-cable": {
-   "in_feed": 14,
-   "new": 1
-  },
-  "gn-ports": {
-   "in_feed": 9,
-   "new": 1
-  },
-  "gn-minerals": {
-   "in_feed": 5,
-   "new": 1
-  },
-  "gn-zh-energy": {
-   "in_feed": 33,
-   "new": 3
-  },
-  "gn-zh-wind": {
    "in_feed": 2,
    "new": 0
   },
+  "gn-aqua": {
+   "in_feed": 33,
+   "new": 5
+  },
+  "gn-fish": {
+   "in_feed": 60,
+   "new": 3
+  },
+  "gn-desal": {
+   "in_feed": 2,
+   "new": 0
+  },
+  "gn-cable": {
+   "in_feed": 13,
+   "new": 0
+  },
+  "gn-ports": {
+   "in_feed": 11,
+   "new": 2
+  },
+  "gn-minerals": {
+   "in_feed": 5,
+   "new": 0
+  },
+  "gn-zh-energy": {
+   "in_feed": 32,
+   "new": 3
+  },
+  "gn-zh-wind": {
+   "in_feed": 1,
+   "new": 0
+  },
   "gn-zh-fish": {
-   "in_feed": 35,
+   "in_feed": 33,
    "new": 0
   },
   "gn-zh-other": {
-   "in_feed": 4,
+   "in_feed": 2,
    "new": 0
   },
   "reneweconomy": {
@@ -78,13 +78,607 @@
   }
  },
  "by_month": {
-  "2026-12": 955,
+  "2026-12": 986,
   "2026-11": 917,
   "2026-10": 597,
   "2026-09": 1
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "3 African Export Stocks Backed By Rising Demand For Seafood, Tea And Avocados",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV3Z2R0k0dVNVdnRrMUxvbjltWHBud0tXN1NwcDk5WnNqMXliNVAzdGtZZFh5Mnl2LVVPeVFmRllsY2k0OWJLOWFUekVYY1VBUnhmWEk2ck9FcVhxR1NQZmVNdkI5UkNETlVNQ0lfTHVuYTFNczJlMU1BWnNLekxaM0h4VnlPaTJ2amhnTF9KYmptSDFITFVDdDlNaDlZVFkzWHRzWFZjeGo2NDVLaGxjT1ZtN3JJSTR5Z1J0YlZRT3dGbFBqcVpPNEhlTVZsTG42NGQxQTZ3NDA5QW4xWEp5SGV3TEc0UdIB6wFBVV95cUxOa0FxTEo3aS1yTmM5THVQMjVOTFVyNllvOUVIenhLRGpOQk9SWHJMRHk3YWpzWURoX2JJSW1jSkJoN2NTLTdCT1JzelpnOGx5dXdwS0ROWWFpdTNka2Qxd3EzU0xhckNKX0FsZkxrWmVEQ05jQTNxOGd5dG94dUFfZGE0a0M2eWJzLTZRMzViWXVicmd0VEZnWkhnX0FlVjRHWEJTTmI4TVV6Yi12a0JKTnR3emZ6Y25sVi1JVWkxSzFidkZ3UTJaMzJrTll0VHVkNVNRUThNX3dtLXF3cHhJdW9MRmhnbHR6THRR?oc=5",
+   "summary": "3 African Export Stocks Backed By Rising Demand For Seafood, Tea And Avocados    Simply Wall St",
+   "publisher": "Simply Wall St",
+   "published": "2026-12-29T03:09:10Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Stronger Dust Management Regulations For Port Hedland",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcjg3Q09HUW41VzFwRWwzLVFDS085cWtNNzNaRmZpVVAtcGllcEUtUEUtZ1NBNGpaWnJMMkRHUFRaYWFCbjd0R0pLZGRMYTVUR1RMRk1mM05FQWdWdkFhYi03V0k1TXozSElqSUFKZVhRWE15ZzJia01rM1ZOLU5qWXotclZ4enZZ?oc=5",
+   "summary": "Stronger Dust Management Regulations For Port Hedland    Mirage News",
+   "publisher": "Mirage News",
+   "published": "2026-12-29T02:11:00Z",
+   "source_id": "gn-ports",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "WA"
+   ],
+   "categories": [
+    "other"
+   ],
+   "subcategories": [
+    "Ports & LNG terminals"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Why has Carnegie (ASX:CCE) put its CETO wave energy unit to sea?",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ1dVZVVrSzNEbklyTlliakxVZnZMMVFCN1JHZTFkWUhBVldfaDIwNW5CUU1wenRZTTJPR2RhNmRSU0lyUmg3Y0RCbVFyRHFSWG45djRSbEUtZlptNTdfN1RnVklzSmhkNmF1am1FS0VMZGVkTUxnTF9JaFQ2Qjhra2JlVlVGRnZkeWwxX25qNjNnUngySVVUeG04Zw?oc=5",
+   "summary": "Why has Carnegie (ASX:CCE) put its CETO wave energy unit to sea?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-29T01:30:00Z",
+   "source_id": "gn-wave",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Wave & tidal"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Sprintex Signs Binding 3-Year Ecuador Aquaculture Distribution Deal with US$800k Exclusivity Pathway",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOGdNYnd2b0xDdXFsZWdGWUtSQmR5d0JaaVpHdGxUcW1rQW8zRTR5NG5zZDVCZ3l4djc5ZEVJaVBGQmNNbl9TRkF1S0xic1ZaS1NkS21aSDJ5cE5CYW5QMlgzd2RXUWRKVGkyOTkteDZtSTNoVzhLcWNYRHN5UkNZTE1oSlZidXU5M3N4Tl9XZk45RVExQzBCeFJ6czZaRnVzaGFpczBnY2ttSnNzQWdSYzFLWV8wdTV5NDBLTF9SUXBDdFlOaXB3TmNJTkJBellGNjhKMGJCeWI?oc=5",
+   "summary": "Sprintex Signs Binding 3-Year Ecuador Aquaculture Distribution Deal with US$800k Exclusivity Pathway    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-28T23:15:02Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Welsh Grand National result: Fishery Lane shocks Chepstow as Skelton lands first win",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZMTlDREdzWC1wcUhBdTJHR0R6M1YzRkUxSExGeWY0ZUw3andiQnY1Y0EzNWhjRkNybFU2eVJlaVcwSjJX?oc=5",
+   "summary": "Welsh Grand National result: Fishery Lane shocks Chepstow as Skelton lands first win    www.mltzm.com",
+   "publisher": "www.mltzm.com",
+   "published": "2026-12-28T22:05:00Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Hobart protest targets salmon farms’ florfenicol permit",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX3RZak92ZGphVXY4aTlqRUhvLUtkbHUxT0VQWUtDaHBQTGgzZWloSzY2dEZYUjlrQmdZSHExQXB5VWVlTVY5bUcxTzJHekcxRHlpOFZxTkROODhsNmp6ZVFDOWJsTkd2SU80MngzdGJkY0t0Rmx0WVB3NExOa09XUzZn?oc=5",
+   "summary": "Hobart protest targets salmon farms’ florfenicol permit    Oz Arab Media",
+   "publisher": "Oz Arab Media",
+   "published": "2026-12-28T20:02:51Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "TAS"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Cadeler Shares Rise After Signing Contract to Transport, Install Offshore Wind Foundations in Europe",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONXB6aWxIWmtVck5FQWIxa3E1WEhSREhxN2I4QU1adWpqVC0zdjFjYzRkZ1Z5SU1yYWhLblhzT2JKYVNsZTlrSWl3M3hTV1AzNlhJemJUNzdRVW81LTVSRHpBczNhZWRvaWZDRWhPeHNELWRucllwWFFEOXl1Z3VldEZoQlFDbGNad0lvbzQxR1Y0ZEcxMWdlZ29Vd0ZBalI5QThaeVV4UTkzZlV3YXRHb1Q1amNvVTVDblBXM04zS3VLRzBtdFE3dFpBYm8yZkxsZkdYd1BCczY2ZzBleHRvWVk4ZUdzNXM?oc=5",
+   "summary": "Cadeler Shares Rise After Signing Contract to Transport, Install Offshore Wind Foundations in Europe    www.marketscreener.com",
+   "publisher": "www.marketscreener.com",
+   "published": "2026-12-28T19:09:16Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "期权异动午盘速睇：LNG、MU等期权交易激增，LNG成交持仓比达72.7",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkdxUzBYQmEwbmZ4bzVMamNJakFPUkk1dF9yOGh4aFlNSWtoSnd0YXF1X2VSd3pZWi05OGxiZkFKSlRkMEZ6UjhHMTBrSUhzRG90Qng5TGFqT3oycFhnM21NYzJyRWZrOFV4VDNNUU02ZklBQ3lKQ2Fya1NZWVJ5Yl92UWQ5V2ducHRTYXM4bzZBLXNxQ25FenNIV0E4RFNpVlpscTlyb0Zad2MzY25Nag?oc=5",
+   "summary": "期权异动午盘速睇：LNG、MU等期权交易激增，LNG成交持仓比达72.7    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-28T18:30:00Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Cadeler wins offshore wind contract worth EUR 200 million to 300 million",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGt5MWtmVzMya1JHVjBVal9CeU5ycmpmNGNta2RSek5uQWkyd0d2eVRUSG9TNWNEWVpQTGhscExUbVpjSU9qenpFRE05Wm43Mnl5bW8wZXNIbmhxcW9HMTdHakttZ1FMNmFKZjRjeWN2dEkyRHI4RmRGN01lbFZOM2ExRk9TdE1MRHJ5RUpvU0dNZ19kdFZDa0tJMA?oc=5",
+   "summary": "Cadeler wins offshore wind contract worth EUR 200 million to 300 million    energynews.pro",
+   "publisher": "energynews.pro",
+   "published": "2026-12-28T17:34:02Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Fishery Lane stuns racing world with shock Welsh Grand National win",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55MTJTbklETUR2LXRRYkNfT3ExVmhmQ05XYVhHaUIzQS1xYlJoUTZVSEpKNzVPWFctdVpmbmhWUzdOLVFpOEQtZU5NeDZEU3JNbkJiOVNyUHcza3VkeTVxdktEOE40dUlUTUFlZmhqejBYa3VxNUlYSGJBRzQ?oc=5",
+   "summary": "Fishery Lane stuns racing world with shock Welsh Grand National win    Yahoo News Australia",
+   "publisher": "Yahoo News Australia",
+   "published": "2026-12-28T16:34:10Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Cadeler Stock Climbs After Offshore Wind Deal Worth Up to €300 Million, but Its 72% Drop Isn't What It Seems",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRzd1U2dteVNXS0hKOWxfNFduUUhRMTJXWTdYTW9Oa0syV0VCSzlXX1RiT2ljdWtiSUF6RUpYbHRMeHM1RkNMUmNvX25kMkwxN3pINk5EcDNIdnRBdUZTXzJzQjBzNDhmYm1RZkhYci1JNGRHVnJxcVV0SUlWellFalZod3l2ZnNG?oc=5",
+   "summary": "Cadeler Stock Climbs After Offshore Wind Deal Worth Up to €300 Million, but Its 72% Drop Isn't What It Seems    International Business Times Australia",
+   "publisher": "International Business Times Australia",
+   "published": "2026-12-28T15:13:14Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Australia’s Gas Reservation Challenge: Queensland LNG Producers Offered 153 PJ to Domestic Buyers but Sold Just 12.1 PJ in First Half of 2026",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVV9ZWjBYZHd5QkdLMXpfMWg1dW9UZExSbkNGTndpeUY5VVV1RjVLZkdpN2pKek82M0pWNHRBSWhGR2I3YUZfSmJOM2ZJbTBNdlRNYlJPODVZYWFfbFp0WFFacXYtRjFaTks3LVUyS0c1ckpwS09oQmxYWGhMSTk2LWVlV1lwdnNDMURFM2xTWDRNOHU2dVZ4djFRS2pFNEhYUDJFME1GN2dRYVA3NVptUU40TjRuVFdra19NclZPeEkycElaaGtXb1RFemZBVm93WlhaM25vUENzZ2dTRkpoR1V6bEJBaHV6Rm1kMmhuOHFfc0pMcXRmbldGWHJsNjZ3Tkh5ZGJyc1N0Nk9GeFZJ?oc=5",
+   "summary": "Australia’s Gas Reservation Challenge: Queensland LNG Producers Offered 153 PJ to Domestic Buyers but Sold Just 12.1 PJ in First Half of 2026    Royal Dutch Shell Plc .com",
+   "publisher": "Royal Dutch Shell Plc .com",
+   "published": "2026-12-28T13:54:57Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Shell Australia"
+   ],
+   "states": [
+    "QLD"
+   ],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG",
+    "Domestic gas"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Japan's JERA completes transfer of stakes in two Australian LNG projects",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZzRXMXRIMkxoRFFPZGZ4cVU2WGlVbHd3YlRFQjhjVHRFYU41MHhwbUVaNTk1MmIwM3Y4blNGaTJKOGdJamhwZFdCWHFGeldhN29sUWtmdGFfekcwS3JhSUpQbFVPakFLdzV3d2U4T2RLTF9FUnU4VmNSaElfMWxqZW5JWlRaWV9HeW9hTmQyN2hxRU8t?oc=5",
+   "summary": "Japan's JERA completes transfer of stakes in two Australian LNG projects    Tokyo Brief",
+   "publisher": "Tokyo Brief",
+   "published": "2026-12-28T13:25:10Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "INPEX to deploy Cognite industrial AI at Ichthys LNG in 2027",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNlBlWHMteFg4ZHFreC1CaDU5TjRtbWYwc1Y1V215UU5Sd0pSZTZ6cTN1UDdSX3VtQWRfbVBnU0ZKMUFCNjY3STEteFNndFFkRmJFelFuMFBuQ1VxMHVSSXJTRTl5SmctdllGVXBmVWRramkyQ0RWTGh4Y2t4dF9SRkxfZGtyRlN0NGxHRVdWRWg5LXc?oc=5",
+   "summary": "INPEX to deploy Cognite industrial AI at Ichthys LNG in 2027    Engineering.com®",
+   "publisher": "Engineering.com®",
+   "published": "2026-12-28T12:25:59Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "INPEX"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-008"
+   ],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Cadeler CDLR Wins €200M-€300M Offshore Wind Contract",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnU3U3NDM1ExN0VGZ1VMLWQzUXFKNG9ZcEE1V3dqY0lTWXgxamgtUm5ncjBWcU10MDRteGRyd0NDYXZwMnhGcXQyakxNTHh3S2Q4aUY0YXYzTHF3c0lCeGdSMVY0LVpEejVFUC1SLXAxcXFKaEtOMjN3VHA2Nk5wU2syV2ExQUhVRXhUUWVhdDN6QQ?oc=5",
+   "summary": "Cadeler CDLR Wins €200M-€300M Offshore Wind Contract    GuruFocus",
+   "publisher": "GuruFocus",
+   "published": "2026-12-28T12:12:12Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Cadeler wins offshore wind foundation contract worth up to EUR 300m",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVG10WFE3ZERBWHR5cXBNWG5SckF1cXB5cnFpR25IaG9HeUJHSDdzSDNMQkZkXzd0VkxmejNvTGJKci10LTZyTV90WVRxanJDRWhXMTVsQTZyYTZQTFlNMWU2dVZvM0VFMWVxMFktWngxQlBzOWNqaTNkWGF4azFmWjFpUDF0WnRCUU9xNm5waXRPX2xmb25MUE16TVVCcTJJMmpYT240TXNTV1E?oc=5",
+   "summary": "Cadeler wins offshore wind foundation contract worth up to EUR 300m    Renewables Now",
+   "publisher": "Renewables Now",
+   "published": "2026-12-28T11:33:20Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Big turn-out for Tasmanian protest against antibiotics on salmon farms",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSkEwZ2E1WS1sdHJGZ1U1ZGJ6c0xRZ1NDWUFIeUQ1QXBobEY2SEZRckJER25LMDRLMjlJV3RMUzhPRVZTQ0JYREFtSXJlbllwRTRQUkMyR3p1alpON0x2ZUlHZ2tGOFI1NnFhQUltMWdhU0dSRVdiODdaU1ZxbHhsSGRGYUI2dnRJaEF0VzZJSUVrNWtIQkdJZTR3Unk3b2JudmxWdmtSek4zSl81blh4UTl4c3ZyY1RVTUxwaUFiTjMxRnBEZG1lTU9TREs4am1ZNC02M2w5aWRkS2g2TFNBS2FOUVVTQQ?oc=5",
+   "summary": "Big turn-out for Tasmanian protest against antibiotics on salmon farms    Fishfarming expert",
+   "publisher": "Fishfarming expert",
+   "published": "2026-12-28T11:22:02Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "TAS"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Cadeler (CDLR) Wins €200M+ Offshore Wind Foundation Contract",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1h2QXlaeXZXT2xwcGJZNk8wWnFSX2RQQzU1d281Z3ZUR0RsMFNkWXE5anJvYUc5S19CZVViejhEUEFmUHFtX1dBYnZHUXd0MkVJTFB1bDVCSF9OTjBvTnRDSERHTlFKV3pOV1NLY3R0NkJ2b0lISWgzYmo5aFBpelVPNTJjWHUzOTJOQl9ySVRHSVlaeGEtNG4wYw?oc=5",
+   "summary": "Cadeler (CDLR) Wins €200M+ Offshore Wind Foundation Contract    GuruFocus",
+   "publisher": "GuruFocus",
+   "published": "2026-12-28T11:13:56Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Inch Cape Offshore Wind Farm Delivers First Power to UK Grid",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWmJ5M3hIWkVWTzZyeGtDMEpzaE5HUS1JRTlPS3R1bFBGTk8zS1dvRHFrVXpDYmtPMlNQWThNTURsTDRrdFRWWEFxOV9Jd2lMczBBQW4zcF9MUlZadGlOS2xCaVVUUDcxTTJ6c2RKQ2tScHd3NnV3YjFuclFkT1pnbUd3UFV2dFFKSkRWZWV4MFo3bWR3U0d2NWFZSk9MQWM?oc=5",
+   "summary": "Inch Cape Offshore Wind Farm Delivers First Power to UK Grid    Offshore Engineer Magazine",
+   "publisher": "Offshore Engineer Magazine",
+   "published": "2026-12-28T10:47:56Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Cadeler Lines Up Two-Vessel Offshore Wind Job Worth Up to $320M",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV2hVb2NjUGhTaFBxM194T0dCMVBVRFBUcFNDTW9OSUtobFFfYmZoRVdYRzV0Y2FGaXVtcEw2QXlWNHhCakpSRmgzbG92bk9ZWFNqd3M0ZE5ZbEszUWppU0x0R2hyajBqN3J3OFd0T09IdDhrUE9GVHJUVjItS2tZMzBtQWx3T1NMbkg5Ml9SajNRcGlPVHYyOGhDZ1g5VUE1WkE?oc=5",
+   "summary": "Cadeler Lines Up Two-Vessel Offshore Wind Job Worth Up to $320M    Offshore Engineer Magazine",
+   "publisher": "Offshore Engineer Magazine",
+   "published": "2026-12-28T10:12:18Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Inch Cape Offshore Wind Farm delivers first power to the grid",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT1VDZWxlYVUxN0NOcm5LbHBwOFpGNm1jeFM1REdVdDlUblhudlhEeXVnczhIUG5nRzJWMVA3RDRfMWJYVzZSZzhzLUJnQS04dDRlVlpqQUtjc0R6UEg1aVRRQjFoSjcyR1BxNlhoanFlLUlNUlZFTzBmRHB3N2dqS1ZKNXJHZmtaVXJaQ3o3VFAwdWd0Qjdtd1V0SVlPbURWajFFeEw4R3doenBiYXZJLVN2SVBiSG9UTzBQWEwtS1g?oc=5",
+   "summary": "Inch Cape Offshore Wind Farm delivers first power to the grid    Windtech International",
+   "publisher": "Windtech International",
+   "published": "2026-12-28T09:33:11Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Cadeler signs €200–300 million offshore wind contract",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYTFBV0xvdUxuV2N2SlBxS3FGVXpuZ2x2clZLQXF4ZVRORDA2SmdRMGwyNXBBTzUxLTE5ZDg4VEprS0ZCaWFVekZYT3M2bUpOSHZ0d0twR25YZlozY2lDa0swTzJYQkpFZDlYbFJGcHVIc005OVhocjhWbUhOZjN4NlVhdFRydVRJaU1Yc2lZa3Q?oc=5",
+   "summary": "Cadeler signs €200–300 million offshore wind contract    grafa.com",
+   "publisher": "grafa.com",
+   "published": "2026-12-28T07:43:22Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Scotland's 1.1-GW Inch Cape offshore wind farm delivers first power",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS1NnbEV1SlNPTzVVdFdRdVJqb3RBM054WFQweldFenNRbnhha25OS3RxbjRWdEZGYWFNUG52YnJWeWUyY09mVkhoY3gyY21YRDhmaHpuV3VDbS1YZUlhQ3hKQVRCS3gtZlRWek53TVZkVzJSZm90cWotVEpmaDV5UDJ1emxKRWV1U0RXUGtlYVlHYUhObHVZa2FFZk5jbzRFSG5Za2NyNXloUQ?oc=5",
+   "summary": "Scotland's 1.1-GW Inch Cape offshore wind farm delivers first power    Renewables Now",
+   "publisher": "Renewables Now",
+   "published": "2026-12-28T07:38:30Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Western Australia Earthquakes Archive: 2026",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdlpNdVFTRnA5enFoQW9QMUVJZ3RQN1BxTEkzM2lHMk5lc2JBM0NqVTRHNmRTLWd0V3lmZ1hFLWN6OE9yRTFKa0VXc0Y0TjhoSEtNRUhCUnB1bU56Xy1OMWlyTUlIbElaemhOT0g1dk5GdnJETnpkMFpqRGVqdmZaMnVfcDFHQ1dzS293T1lvNVpBNXZ4SHd2bFRYajZmUQ?oc=5",
+   "summary": "Western Australia Earthquakes Archive: 2026    Volcano Discovery",
+   "publisher": "Volcano Discovery",
+   "published": "2026-12-28T07:24:46Z",
+   "source_id": "gn-ports",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "WA"
+   ],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Exploration & appraisal"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Protesters rally against Tasmanian salmon farms using antibiotics - ABC News & Headlines – Australian Broadcasting Corporation",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeHoyeG9UYV8tZFdpcTlTZWcxaHlvMzNvT2MzTEM3VXNSeDM4cE9vRVZzQzFEV2EzdzVuVWtKTGhIc1lqd1VIbzFiZHZxeUo1LUZlUGFVbUx1ZkJicWl6VEZvbXZxWmptVWotQkducHlyMkhJWExJQmxYWUNOMFlKNHpfOFVselpydmNHRjhvRGxYOFJISkNCQndabTZFcmY1?oc=5",
+   "summary": "Protesters rally against Tasmanian salmon farms using antibiotics    ABC News & Headlines – Australian Broadcasting Corporation",
+   "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "published": "2026-12-28T06:51:55Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "TAS"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Herbert Smith Freehills Kramer advises JERA on key M&A transactions involving Gorgon, Ichthys and Wheatstone LNG projects in Australia",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNY3VlSHlJbzNwUlpBN2lCSV9va2VoRDNrSkhEUlowUzJsRFdpSkFlWnZvWjhQdWEydDlraXlEeXUwbFlWZ0dtSmZISXVCVi1wUzZWNjkwMXdDR0ktX09yYnVNSEpQVFpPOGZVV3pMZVNWejQzUVBnelpJTEJMaVZwckZIVHhDWVV1dW44LVZiaHJKd05OLXFUdlhNRTJnLU56MEdOeS1IRWpzckM4ejBsLS05a2dNdENMR3pYTVc2d29FOGRNS1Y2VC1NVG9tMXByRHQyR1RISlRVaXFybGp5NG40UGNJOTNKQnNKNTNn?oc=5",
+   "summary": "Herbert Smith Freehills Kramer advises JERA on key M&A transactions involving Gorgon, Ichthys and Wheatstone LNG projects in Australia    Legal Desire",
+   "publisher": "Legal Desire",
+   "published": "2026-12-28T06:27:41Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-004",
+    "FOS-006",
+    "FOS-008",
+    "FOS-015"
+   ],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Wild fishers rally in Hobart against antibiotic florfenicol use on salmon farms",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdGd3dXpKanI5czNSdHBSRVB5UkVSem51ODdkMG52Z3NXMkhSSmNLZUhaY1kxcVhZWmo5eTNNNDlMa2VEMWkzVXE0ZVNWRENocDhnOFdEWlJPb2xTYzQyNjRQcVZXNGVBTVFLeVJ2Tk5TaDZET3R3Z0lPYVY5WjZDMVJPS3pvSFBiQ2hXb1dWQ1VjaDYxQ0xPeG9SbWZNWXhKc2pFWXVuLTd4YXJIbzFFVWlORFM?oc=5",
+   "summary": "Wild fishers rally in Hobart against antibiotic florfenicol use on salmon farms    Pulse Tasmania",
+   "publisher": "Pulse Tasmania",
+   "published": "2026-12-28T06:05:06Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "TAS"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "杰富瑞-2027年航运展望：看好干散货与油轮，对LNG持谨慎",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TeHFmR1I3NmpaYjdveGVVVmJrOE9aRFc2Z05GaVlIUmZ2Z1lmTmtCYVllN0E1VExQeU8zM0t2ZHlKRzlCb2pWWlVMRF9iMDFlelk4aTRUeU15VDFn?oc=5",
+   "summary": "杰富瑞-2027年航运展望：看好干散货与油轮，对LNG持谨慎    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-28T05:24:12Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "E-Gas系统：12月21日-12月27日当周中国LNG进口量约94万吨- 中国金融信息网",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hVTFwNG5kNnVULWZoaDlHN04xYVI2Q3M4UHBTVFVwN0J4OWZWMXA1SThieXVtb0xxRVEzUmllaUFwVndjbWRrWUlST0d6ZGVyYjFab1RoZHM2ZEl6N3lnakRBQnN3Skg2ZGQ1QnlfVE9jUQ?oc=5",
+   "summary": "E-Gas系统：12月21日-12月27日当周中国LNG进口量约94万吨- 中国金融信息网    中国金融信息网",
+   "publisher": "中国金融信息网",
+   "published": "2026-12-28T02:57:00Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Adnoc’s XRG will buy 10.67% of Australia’s Browse gas project from Woodside for up to USD 400 mn",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTXdnaWQwczQyT21fLWxsVWJsVEVQdGZUUnRnSmFPSGZ6NDZadzA5Qmg0dkFUVDB4UThJYXNhYmtwZlBoZnY1N0xLYkFOd1RTcmhiWUx5TmF6SVRYNXREZ3dETm5vWm5WaG15dzN0R3dLU2xldkJ3bFdyQ1hUQ1k3TEdRUEFfTFB1bEFEdm44NXRVd1hRS2Z1R2JYdUQyb2pfbTFsRk9mNmtnTW5qZXNPRC0wUzVNMDNiNUVNSmVZeDZYczR0SmlOS3pMa0o2NDU4Q29BS21Ecnlmd3BxS2c?oc=5",
+   "summary": "Adnoc’s XRG will buy 10.67% of Australia’s Browse gas project from Woodside for up to USD 400 mn    EnterpriseAM",
+   "publisher": "EnterpriseAM",
+   "published": "2026-12-27T22:00:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
+  },
   {
    "title": "Greymouth subsea cable could keep the Coast online in AF8",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYWdtZ1hDd0FPTjk2TkYyV281R1VHS2ZwNFVpSmw1eFA2SHVoNXUzNWR6MDRoTjhUcnJOZVcxZVNfWm5fUjljd0V3VWo3cDdHcEJJREg1N2xINUpmVERldWwxUVNxOENzU2ZyZ0dDOEpNZmpkeUlYSUwtckNSUkpGNnJONTBZX2NWNWJvSkJ3?oc=5",
@@ -3045,6 +3639,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-24T01:18:29Z"
+  },
+  {
+   "title": "CorPower's Wave Energy Device Weathers Record Atlantic Ocean Waves",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXU2cWF1Wll3QWdxSnFXUXlOSndKZGV6X1Y1X2hSMld1NGFaUVZ2b2p6WnRTMWQ3TlRmbmRoX1VVUEl1MjRVOGl0X3VWZFZqYTNCZGpBOElaQzRSZHltUndYZHZIUmdnY1lwZFlfVFpVZEN5eUlyX2k2eDFGSnF5ckNMZDlGVXN1RGpBeDBXT1NMZHdkWkdSeU45bEZTN2Y0aWk4X3FSRQ?oc=5",
+   "summary": "CorPower's Wave Energy Device Weathers Record Atlantic Ocean Waves    Offshore Engineer Magazine",
+   "publisher": "Offshore Engineer Magazine",
+   "published": "2026-12-22T11:08:01Z",
+   "source_id": "gn-wave",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Wave & tidal"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-29T03:34:01Z"
   },
   {
    "title": "Ørsted, PGE Install All Substations at Baltica 2 Offshore Wind Farm",
