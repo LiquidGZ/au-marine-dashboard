@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-30T01:49:43Z",
- "added_this_run": 23,
- "total_items": 2524,
+ "fetched_at": "2026-12-31T01:36:24Z",
+ "added_this_run": 45,
+ "total_items": 2569,
  "earliest": "2026-09-30",
  "errors": [
   "offshore-energy: HTTPError: HTTP Error 429: Too Many Requests",
@@ -9,11 +9,11 @@
  ],
  "per_source": {
   "gn-lng": {
-   "in_feed": 56,
-   "new": 6
+   "in_feed": 59,
+   "new": 31
   },
   "gn-gas-policy": {
-   "in_feed": 9,
+   "in_feed": 7,
    "new": 0
   },
   "gn-decom": {
@@ -22,11 +22,11 @@
   },
   "gn-wind": {
    "in_feed": 53,
-   "new": 9
+   "new": 7
   },
   "gn-wave": {
-   "in_feed": 10,
-   "new": 2
+   "in_feed": 6,
+   "new": 0
   },
   "gn-ccs": {
    "in_feed": 2,
@@ -34,14 +34,14 @@
   },
   "gn-aqua": {
    "in_feed": 30,
-   "new": 1
+   "new": 2
   },
   "gn-fish": {
-   "in_feed": 53,
+   "in_feed": 39,
    "new": 1
   },
   "gn-desal": {
-   "in_feed": 3,
+   "in_feed": 4,
    "new": 0
   },
   "gn-cable": {
@@ -49,28 +49,28 @@
    "new": 0
   },
   "gn-ports": {
-   "in_feed": 11,
-   "new": 1
+   "in_feed": 14,
+   "new": 0
   },
   "gn-minerals": {
    "in_feed": 1,
-   "new": 0
+   "new": 1
   },
   "gn-zh-energy": {
-   "in_feed": 27,
-   "new": 1
+   "in_feed": 23,
+   "new": 2
   },
   "gn-zh-wind": {
    "in_feed": 1,
-   "new": 0
+   "new": 1
   },
   "gn-zh-fish": {
-   "in_feed": 32,
-   "new": 1
+   "in_feed": 27,
+   "new": 0
   },
   "gn-zh-other": {
-   "in_feed": 3,
-   "new": 1
+   "in_feed": 1,
+   "new": 0
   },
   "reneweconomy": {
    "in_feed": 10,
@@ -78,13 +78,418 @@
   }
  },
  "by_month": {
-  "2026-12": 1009,
+  "2026-12": 1054,
   "2026-11": 917,
   "2026-10": 597,
   "2026-09": 1
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "Six Tassal salmon pens set for antibiotic treatment",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMzgyZVpLd1FVenBGYThRaGNlbnVmNk92TENMbjJLZ3hxcWdJV0gtVUtxekpUZTRHdmlmcmlvQ3haa2tYTTV2R1U1WUZMV3ZmektGSW5IbTZ6OE5nTlVEOW9oMEd4UklFUmFud2ZYRGN5NXh2NURfbnJvdHNRQXNLaFZGcDg2YWVIS0dSbm5YUEk3Z1dDMXdiMGpNcE5UMVoyM2VzVkk0XzJScFFLemtxZWR1bzFFdmYwR3VqZnRpQ3E0c1lTZ19INTVRQnZER1ZIRlJpVkRIQmhmc2tQRG9XdzFIZmxocENmZk8zSk9lWUZFS3lfbm9iS3pMMTNpVkZJSGhxbg?oc=5",
+   "summary": "Six Tassal salmon pens set for antibiotic treatment    The Mercury",
+   "publisher": "The Mercury",
+   "published": "2026-12-31T00:05:46Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [
+    "Tassal (Cooke)"
+   ],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Woodside sells 40% stake in Louisiana LNG to investor Stonepeak for $5.7bn",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNalFBT2pGaXh5MUNvakRZLVN2Wnp4dmRsdzBwazBwdnNuVEEzb1lJRFJDa3QtQ1RPYlF2T080ODFodnJTWjdrTUJMNUI1blhZZ3llNjFIeE1PeTh4SkhaSVhRZkdxaVFfcWdHR0d2UU4xQXdCRXBZX1FvSFRZcTdaUG5NZENQU3VFM0F5eWpRTHdIX2E3MVNkOERSaUVmZHM4OUwxaWs5bVc4RDJQ?oc=5",
+   "summary": "Woodside sells 40% stake in Louisiana LNG to investor Stonepeak for $5.7bn    IntelliNews",
+   "publisher": "IntelliNews",
+   "published": "2026-12-30T22:37:48Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Woodside Energy Group (ASX:WDS) Could Be 7% Below Fair Value After First Scarborough LNG Cargo",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYWVRN1E0X0RlaGUyMHo2akI2eU44bDUxYWY2NW56NVZBNjVEbUVUV3Z3UUkxYVh2aC1CSFBtcEsxdFo1TkUydWdRbWktUFUxQmk2RGZnV2NjT2RvbE81a09VdFBQUnl4WkFmaDQ2SWJsN1dTMzZiZzVuSnJ1SmpvWHl0Z0UwMVZEOGJ3dWt1QnhVNmFzc0FtUE5aTjE3Y25jdnlHMU8xMG5ERlNTZ2lodFFJOVFKVVpiODJvM0NpTk5ZZjdpX01zU00yXzJaYW80czNudHBNQlLSAd4BQVVfeXFMT0RpUUgtMWxkM0NzQS12eUw5OUtGMW9DcEpRVHdfeUhNdXl6aWRMZXMxNVUyUUtQVnM2S0xSbmRmUW5aWWxDV0Vvd2dpVW1Ra1VMa0w2U3lfdWh5U1hpMUw2bDFqSW1vaEJVanN3ajVBREFRTUpsbTBMNXc0ekQ5Y0pyZTFMemlNdkNxOENZVFNVelpESEpZMk1scjVxbEdxNUZpdlhTZTQ0ZXBxcF9CSVpVZjRNTWRGZFRQX3NRZjVWaGRsSllQZUQ5OEpuQUFYU01SU3p4ZDFnVVdEQ3NR?oc=5",
+   "summary": "Woodside Energy Group (ASX:WDS) Could Be 7% Below Fair Value After First Scarborough LNG Cargo    Simply Wall St",
+   "publisher": "Simply Wall St",
+   "published": "2026-12-30T19:09:05Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-003"
+   ],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "XRG Doubles Down on Australian LNG With Browse Deal",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQWlCbkRmanZ0clprVUpGU0JfM29HdVZlNzNJNDJmT1ktUlk3MFVOVlFzOXkxSUhRdFdUUk56SEs1OXhHdnZhM0RQdEUtemZYWnIzR3lobkFQMlBaVjJZanA0T0doNHNzWFZ4UHNfb2cyZ1hQSzFJdkxTUE0zQkI0Y0pkY2VwdE5SRklIVUxn?oc=5",
+   "summary": "XRG Doubles Down on Australian LNG With Browse Deal    Natural Gas Intelligence",
+   "publisher": "Natural Gas Intelligence",
+   "published": "2026-12-30T17:06:37Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Scotland's 1.1gw Inch Cape Offshore Wind farm begins supplying Electricity to national grid",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcVlRcWQ1NktOWmE5cGxxZVd5UjAzZm44LW1YT3ZVTk9YNkZ5Y196amx3MzgxcnFFTlRJTGJGWnExckVFT1lBdFY5SXd4ankzTWdUSXVYM256Y25JallsSENoYy10eDZLSVdDbEhCRU5MeGxTUzVWTUthTnpBRWNjSzJjeklVdTlOSk5LeHNYQ3Rmb2V5ODk1LVFrNnJtaWlVbGQ3bFhQYnF1NE5jc3A0V2Nqc3NnRzJxLTZpNTZ0U1RJODNoUDRoSWg5VU9tRU0?oc=5",
+   "summary": "Scotland's 1.1gw Inch Cape Offshore Wind farm begins supplying Electricity to national grid    Mjengo Hub",
+   "publisher": "Mjengo Hub",
+   "published": "2026-12-30T16:58:59Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Disaster Bay kelp farm wins conditional approval",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaG9YMjVZOVQ5cHBiZi1obkFkMlljQ2xtRFFvN0lxTC1HQlYydkFZVlNxeXdkTWJycVBQNXZZSE5IZURPQzhnVW5YOERkZm9EeXZwOU56MlBCU05NeUNkaERreVBGWnNEWEJJSUhKTkc1cWNrdGdJSUkzbGJJTVRMektyR2xPbHFE?oc=5",
+   "summary": "Disaster Bay kelp farm wins conditional approval    Fish Farmer",
+   "publisher": "Fish Farmer",
+   "published": "2026-12-30T13:27:44Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture",
+    "Seaweed aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Vestas wins 600-MW order for offshore wind project in Asia Pacific",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb2tBUDM5d1FhS0pYR0lMOWZieFgtTnNwMFFaQjNkUmduU25UdUFXT1dZa2tJNnZ6RDlJdUxsb1FLSjUxME9yeXAyd3pzVHF2RFAwWGYxN2RualB0bFhVQ0dCR3NYcXVqWC1Oc3FfZUxQRUJ3QnBTcGFWLXRUSHFiYjFUZm1RNzZIaG5YY3NONFdzaHctSTgwcXJraVMtU0Q0bTUtT2x2a2F2dw?oc=5",
+   "summary": "Vestas wins 600-MW order for offshore wind project in Asia Pacific    Renewables Now",
+   "publisher": "Renewables Now",
+   "published": "2026-12-30T13:01:44Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Seatrium's Contract Win Opens New Market for LNG Projects -- Market Talk",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUDRKS1ktS3pFUzZMVG9FM1BQeW02bHNpVVJjNm9lVFRIdTdMSUJXdmttR1lsYUZrTmstQjg0NGo4MXZDUFpoMEZQMUZrOVlvUzNselpxYzNHZHQ0NEdrSWYxSGtTVV8tOTdfRjlQdHZfcFJqRDFIX3Z1bVZVdm1kSGxDRDJWTU90bDJ1dnhCYWhuWmFfa1lUbTNsdmF4Y1gwVXNZZWxOMGRKUQ?oc=5",
+   "summary": "Seatrium's Contract Win Opens New Market for LNG Projects -- Market Talk    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-30T11:24:23Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "South Korea Approves First 2.5GW of Preliminary Offshore Wind Zones",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQzVUbTFkQVNJejFxdGNiVll3ZHlsMkVURlo3QUhKb21IQVd3MU00QTVfTGxmM2VBbUp5N09LTmpOZVY2azAtWmlpSm9QeUZHdVRGV0dWNFhENkZ2cENWV2NidFpHT3B5ZDNWRHdsVEhZUmdQTDJBYjZsRDR3aUR2aGJ2T3VmVXNSSzVXREdtSy1wSVNkZ2xaWW1tcXdDeVo1dG1rd3F4Nno?oc=5",
+   "summary": "South Korea Approves First 2.5GW of Preliminary Offshore Wind Zones    Offshore Engineer Magazine",
+   "publisher": "Offshore Engineer Magazine",
+   "published": "2026-12-30T10:35:05Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Vestas Bags 600MW Offshore Wind Turbine Order in Asia Pacific",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOXzY4Y1lNWmRENnZzVHhIU0dRSXZrd041Q2w2aHRaSVFUdnZrQlRGSFVCc2FWaDFxY2hueTBWanZKLWZLb2tHbmtfcWUyUzJYVmVtMVh6cmtERHdVWGdwT2JMMndRUTBOT25nelpWWXlFdXlKWEtMTi1MS3cyaGZDQURvS2t5V2Z6RVpOZHRmR3FWWFFxQVNmVjFXQkpaUzVr?oc=5",
+   "summary": "Vestas Bags 600MW Offshore Wind Turbine Order in Asia Pacific    Offshore Engineer Magazine",
+   "publisher": "Offshore Engineer Magazine",
+   "published": "2026-12-30T10:05:46Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Woodside Energy (ASX:WDS) Ships Initial Scarborough LNG Cargo to Japan",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTTlMZFl1bTJ3RHdyaGV6aG05Z1VxdEppMENwcFJDN0NaejN1bHpvTGJwc0pSeU5Wd2NibUxVOWR5MlhnX21ndDFJWS1yTlVCUmxtVWZKa0VCU0xSdVVSSnR3OGl4MG9UUUhtajR3eG1fd0NOQ0w0aHFyLTREU0c5T3k4bUxkUG5icHRhWW9WdDd5emVjVm9CaFNhclY4dEl2YUZhaXhvUEJKaUplZjFmQQ?oc=5",
+   "summary": "Woodside Energy (ASX:WDS) Ships Initial Scarborough LNG Cargo to Japan    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-30T09:36:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-003"
+   ],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Cadeler signs offshore wind foundation installation contract",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnpTdVhjOHVlQ1JUNERoYWVaZkZjOVhERjVudmwxaGFDelNwazFRcTBTdTJNZ01CZk9EeE9oN0swNHI2ZVZaaFZwMUsxWHhwMGhEV3hZSnZFcWh2MVdKOUNQS3JVSWhlQzR2Q0RvbjNHeE5UczZCRHViWER6cGR6eWxtU01nMll0OUV6UHQ0WlpGc2pjSFhaZzhjZk92el9ITHk5NU5Vc0FBeXBjUjE3UzNQMHAzUjJ5LUEtZl96RQ?oc=5",
+   "summary": "Cadeler signs offshore wind foundation installation contract    Windtech International",
+   "publisher": "Windtech International",
+   "published": "2026-12-30T09:30:19Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Woodside (ASX:WDS) (NYSE:WDS): What's in Store for 2027 After Scarborough's First LNG Cargo?",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYzRQOGQ5S2dMb0FuM0R0cVZuNkwxeVh0c1pZSDdNTnFvV3VJdzBrSFhqck5OaFk2WENiSVQtMHNGTVRfRlZHTmhEX2lXRjJfQy1aNkp2VXJ4dll6bHVTaEpKRFFVak1JRW10bzZfRng1RURWVUh2OFNSV3ZhYkZXZ24xYXNzY20zRVRSYnJUSzUzenlVMjE5dHRvaHN3bjQ4VG1HazRRbkdkbUFiTnhjcklvMXVfNDlORV9oZWkwcl9OMjUwWVE?oc=5",
+   "summary": "Woodside (ASX:WDS) (NYSE:WDS): What's in Store for 2027 After Scarborough's First LNG Cargo?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-30T08:30:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-003"
+   ],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "BCI Minerals (ASX:BCI): How Is Mardie Progressing Towards Commercial Salt Production?",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV216c0NtLW9TLVNGQXVQUHpqNi1xeEx4ekFUOHdrLWFFZzdVd0otVGNKcHhGc1NiUDBrM1lmZ3lKbXlONG01RUVQOFY1N2EydXloVXo1WmhBczVNXzZTaGhDY0VyS0VYT2dTUTIxbmMzaURfVHBCdURtVjF3R3dLSnFCUncyT1dMcjIwbDdnS0hiclEtWHMzTkdseHRYckp3c20tWFRYVGRZWEM5TGpBa1pGWGF2dw?oc=5",
+   "summary": "BCI Minerals (ASX:BCI): How Is Mardie Progressing Towards Commercial Salt Production?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-30T08:25:00Z",
+   "source_id": "gn-minerals",
+   "language": "en",
+   "operators": [
+    "BCI Minerals"
+   ],
+   "states": [],
+   "categories": [
+    "mineral"
+   ],
+   "subcategories": [
+    "Sea salt & potash"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Vestas announces a 600 MW order for an undisclosed offshore wind project in Asia Pacific",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdTNTVDdMLV93N2dpbm5VSGRhRGstX3lmR09vRmVvaTYwZk51eVBOOVh4MVFuaWRfdDJHRlJCWElSVG1UdUxjV1hMMUdTeGMxTmYzaGpBWWRqOUg4bzVVYUFDSm80N3k2bE1BSXB3ZkxCZ3hoYmVQOERURlVJRVN4VTFqX01sVlFYQkRaTm9ITkNRZENwRmZhZ1FfbFdvSGpjUVdvT2IxUXB5Ulo5ZmhqZEZoYWI0dHZaSTR2RTRWbktVNFBfc21idnZ0Ul8takNGa2hXdnptdTQ?oc=5",
+   "summary": "Vestas announces a 600 MW order for an undisclosed offshore wind project in Asia Pacific    marketscreener.com",
+   "publisher": "marketscreener.com",
+   "published": "2026-12-30T08:16:03Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Woodside (ASX:WDS): ASX 20 Energy Major Ships Its Initial Scarborough LNG",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaFdoenRTeFhrelNHX200cWYyZjZoZnk5SUt4eWhfQV9WRnNIUm1KNHNhLUtDeklWM2VNYThTUzMyamJYNzA3VzBSNDFnRXBnbm1BY01QOHVCdTFOTnRCTXF3X0UtOU1hbTFpRzM5REJoTy1ISVNWREhNQXNwTUZXTEhBQTAzNEFJRU1CVVJsOERfOExCZkFiakpFY2Fvd3U5NUQ4ZmlBVzJkSnJmY2NrUWln?oc=5",
+   "summary": "Woodside (ASX:WDS): ASX 20 Energy Major Ships Its Initial Scarborough LNG    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-30T04:06:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-003"
+   ],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Monadelphous (ASX:MND): ASX 200 Engineering Group Lengthens Its Ichthys Role",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNblZWMUhMdUNsMTdCMy1sbjFidEJfSzZXc3E0SnphclJMNlhnbG9HOXdVbGZ1MjFmbG53UV81VnI0ck9XRDdEc280a0dVQWtJdDNKNkpIX2lLYlltaFJNdG80SEcyTmNUSE14eWdNTEJSeUp6Qmx1Wk5FaUhfdEdqYnpFVTBZa016Mm5HM1V6WHpFYkh5bVp3TDgyODRvM0pKVU1iSHFUeURnUnJqSG1QSWZEZW91aTFva1E?oc=5",
+   "summary": "Monadelphous (ASX:MND): ASX 200 Engineering Group Lengthens Its Ichthys Role    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-30T00:43:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-008"
+   ],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEhIVTdwR3prWkV0SklFQzA0UHl6NVdaN0lUVXN6OTdvZWZUNnF1Q25pUW9Zbm5uOEN5VDdGa0h2TkExRWw5cFRHejBobVNJb044YnZZVTU1LWk1bXQ0RnhtVl9kUXRyNmdEaE5jSjZCVXU1ajZMaFNsZGtrY2VTeHFUNTliZHZCUzlfd2VRUUpYRXFIVWJST3poMA?oc=5",
+   "summary": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project    gCaptain",
+   "publisher": "gCaptain",
+   "published": "2026-12-29T20:28:29Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Giant 1.1 GW offshore wind farm with 72 turbines to power 1.4 million Scottish homes",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN3FUMy03VFpoUXVtVmoyclkyOTlaUUYtMUVCZFo2X0U4RXlIR2RGZjZ2Vkx2cFZNbDd2d3FUak8tZnZMazdxRHA1UndyV2hoYkxjamZKbnQ5SE1yTm51UDZRZVJTNlE0aldJdGx6SFMxWFpXWjlTT2hHWkdRVUFyRF8ta3ltelE?oc=5",
+   "summary": "Giant 1.1 GW offshore wind farm with 72 turbines to power 1.4 million Scottish homes    Yahoo",
+   "publisher": "Yahoo",
+   "published": "2026-12-29T19:02:47Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Seatrium赢得墨西哥Amigo LNG项目价值超过30亿新加坡元的EPCIC合同",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONEQxUkJuUlNLWnRSek5kbTZaRXpKTFc4YUk0OUpnYVhBdXg2TmZ0eFBHQUlyblN1Y2N2emNINFgtUnlKaE04S09CNUVtY2xRcDg0Z09UYmFUNVJPZkRvTkMteEtQdkRvRU9XandvLU4waWpvR3pzRjhwcVJiVjBmTXlLQjcwLWVTSFhqUmN1MGdLel9OVGRlek5EUWlnR01XZTM3Z2RzbXozdw?oc=5",
+   "summary": "Seatrium赢得墨西哥Amigo LNG项目价值超过30亿新加坡元的EPCIC合同    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-29T17:04:18Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
   {
    "title": "South Korea approves 2.5GW Jeonbuk and South Chungcheong offshore wind zones projects",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVlNQWlVMLTE1NlhlSlZtQ2d0OThGQXFxejBjcWNrTlBnWlY1bjZEV2x4TmhfSnFCbm5HQmlhdFlTVUkzRmFMcEI2YVoyeGcwV0J2VV9OZ1RpODJGRC1IYkh5azhycUlfNGRhMm5DNm1qdFZlMVFQTVdINTRCbmN3RlZHUjdzeHY4aWh1Y0JfcTN2UDVEbmZjYUcxczFUVk4tN0luVTUyUUV6MnBJVXZSRzdRNjR5YnkyVlp1dVJzSEM?oc=5",
@@ -183,6 +588,27 @@
    "first_seen": "2026-12-30T01:49:43Z"
   },
   {
+   "title": "Santos (ASX:STO) Reaches Final Investment Decision on Papua LNG",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVdBZTRQWU1kdU1iNFZRc3VUYmNYbWw1QlFNdDBEc0hCSS1vSllqMEVZLUpTMUVwODNxOGZtcVlFcW1MYkU4TC10U2tZOGJFN3VfVmVkbGRFVFRrNXBaZm9QMHFaTzM2R1dsUHJoalhFNG1yREl3R0MtekZmRHE0dzlGM0RlMDg2Q3hNZHZEc2NDMl84YW5hUUtDZ1lzdkhHYXNJYg?oc=5",
+   "summary": "Santos (ASX:STO) Reaches Final Investment Decision on Papua LNG    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-29T09:12:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Santos"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
    "title": "Murray Cod Australia (ASX:MCA) Records Revenue Growth as Aquaculture Earnings Face Pressure",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPREEyUUF6MkIybU1lMEhIUW1ZazlGTHJZN1paRmhZYlg5MDRJUkJrNUxsclNGN3B1dTZwUHdpM3hyR1prX1dhMFVHaHEzMG9mTklUS1Bqa0w1b1B6cFlCWmc4YV92SG1weVdacUd2N210RUs3OThvZTQtLUh4Nmlmb0c5WGk5NEpkXy1KUlRWQ2FMMXpuTUl1VXpxcXMyLWhINVBOOTFFNFdFZEp0MmVrZk8ydDhnYTVaODNDVzBvN2tBWVk?oc=5",
    "summary": "Murray Cod Australia (ASX:MCA) Records Revenue Growth as Aquaculture Earnings Face Pressure    Kalkine",
@@ -240,6 +666,66 @@
    ],
    "projects": [],
    "first_seen": "2026-12-30T01:49:43Z"
+  },
+  {
+   "title": "Australia: The world's second-largest LNG exporter faces domestic gas shortages",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQzBNSmdnQWhPdGdqQ3FmWUJ1OU9ieGJNOUQzQXpkWjVEakZrSmNyWXZPRHFpejdWS3oybWU5aHlDSDVCZVV0aFE1VU5KSG1fWE9LM0RhcWdzN0FZUHdVdXdUZVExM3BWd1NyX3BTQ2ZLblpZeHFhRjlfdUZnd2FYZmVKeGdvSERtdjRXN3dPNTJHUzNFUElscXRMVXhxTzB3cFZWZTBvS0pUU2FiVl9OT1hwSUN5OW1aZ1ZPSA?oc=5",
+   "summary": "Australia: The world's second-largest LNG exporter faces domestic gas shortages    Agenzia Nova",
+   "publisher": "Agenzia Nova",
+   "published": "2026-12-29T06:08:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG",
+    "Domestic gas"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Selectivity progress in Queensland fisheries",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DRDlrUkNpeGpCUzZUeC1Rb2Z6NnpwR0c5OGNnRzRwajVYcmMtSEkxOF9OMnNyZlc5WUZLd2pnWVlvRHotYTBnemNVUXpTYlBNOGlNRVN1N1pZYVJ0MUtuckhhTXpJOUs0TEQ4Sm9tblRzOEJFYWJrNQ?oc=5",
+   "summary": "Selectivity progress in Queensland fisheries    fiskerforum.com",
+   "publisher": "fiskerforum.com",
+   "published": "2026-12-29T06:05:57Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "QLD"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Monadelphous (ASX:MND): ASX 200 Engineering Group Extends Its INPEX Work",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFV6NnVtOFpWV21FWUd2WFZJLUM4OVV5MXZGR25WT3JMQ0p3akI5bmVvQjVhclZRX3h1Nkp2a0dEd0FvUkNnZUF3T2o5SVFmTXl4eWxXc01RTzdZbEY4R0NqR1hJQm1TWEstS3Jydno4MnJzelN6andycHFkSzJTTHUtRmxvejdkbXpybzFFWXdzZ1RkdTJBRFlQQUw5QmcwcFk3WjUtZm11Q2VtTU1lMFZwMC0?oc=5",
+   "summary": "Monadelphous (ASX:MND): ASX 200 Engineering Group Extends Its INPEX Work    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-29T04:11:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "INPEX"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
   },
   {
    "title": "3 African Export Stocks Backed By Rising Demand For Seafood, Tea And Avocados",
@@ -415,6 +901,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "更新：Cadeler股价在签署欧洲海上风电基础运输与安装合同后上涨",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdEx4ZVRHYUpIbGc4VVBndDY0dEVMZ0dTX2Q2UHBGWXMtYk9WcExDVzdpQ2JESFZxNnZuOWtmNDE2dTVHMnBzMDMxOFdvOFpZaXpzbDI5amJYc0pDcm1wa1U5c1VlRm9xUkRXbDVJNGpoTFMtMFhtcEVJQjNCdUZST2NEcTFHLWR3cGdGc3VGZ1RqcFZBZVFmYjlYZHgyVFNZSWtfNy1nOVlnOTlRWFBZVzlCcTFoMVNnT1VnQkl1VHB1amFKcVBLZ0tEX3laYjRfVld1Y0F2LWN5NVdpOERWMl9xeUZDMUNISnc?oc=5",
+   "summary": "更新：Cadeler股价在签署欧洲海上风电基础运输与安装合同后上涨    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-28T19:08:29Z",
+   "source_id": "gn-zh-wind",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
   },
   {
    "title": "期权异动午盘速睇：LNG、MU等期权交易激增，LNG成交持仓比达72.7",
@@ -753,6 +1258,27 @@
    "first_seen": "2026-12-29T03:34:01Z"
   },
   {
+   "title": "Woodside to sell 10.67% Browse stake to XRG for up to $400m",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbE1uSzIzUlJobTBpdzdIS0RoQWJnS1RLVHdDZWxqbTNqQ3lINVNPNDhKZmpoVnFVQ0EtUWcwTy11SHhyMW1pYkM0cnFuZVlCd0Y2SHpuNnYyZW92WjdXQjVPWE0ydVJGX2U4b2JfNXFJOFFmaEUyNnlWU0lhRkZvUHRYWW93TVE?oc=5",
+   "summary": "Woodside to sell 10.67% Browse stake to XRG for up to $400m    Offshore Technology",
+   "publisher": "Offshore Technology",
+   "published": "2026-12-28T07:45:15Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
    "title": "Cadeler signs €200–300 million offshore wind contract",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYTFBV0xvdUxuV2N2SlBxS3FGVXpuZ2x2clZLQXF4ZVRORDA2SmdRMGwyNXBBTzUxLTE5ZDg4VEprS0ZCaWFVekZYT3M2bUpOSHZ0d0twR25YZlozY2lDa0swTzJYQkpFZDlYbFJGcHVIc005OVhocjhWbUhOZjN4NlVhdFRydVRJaU1Yc2lZa3Q?oc=5",
    "summary": "Cadeler signs €200–300 million offshore wind contract    grafa.com",
@@ -935,6 +1461,25 @@
    "first_seen": "2026-12-29T03:34:01Z"
   },
   {
+   "title": "INPEX sets 5% Indigenous workforce target in new Stretch RAP",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU1dtaWlUelhfSk12VTFnbTJSbFNBWXB1RmZadlVEMWVmUE5WaEg1S3F1bXZXUk0wYWM5Tmg3Xy00ekVwa3dZWTREX1BtbThhSG1aTTdKTGZEQ0ZRWkpSSk9EemhZcEFiSmprZDBGM21TVGpsd0xyTmpxV3g0OUV4a2ppZWMtWnlneDA3YkdTS0ZnYUNENi1uWXFnMA?oc=5",
+   "summary": "INPEX sets 5% Indigenous workforce target in new Stretch RAP    National Indigenous Times",
+   "publisher": "National Indigenous Times",
+   "published": "2026-12-27T23:30:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "INPEX"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
    "title": "Adnoc’s XRG will buy 10.67% of Australia’s Browse gas project from Woodside for up to USD 400 mn",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTXdnaWQwczQyT21fLWxsVWJsVEVQdGZUUnRnSmFPSGZ6NDZadzA5Qmg0dkFUVDB4UThJYXNhYmtwZlBoZnY1N0xLYkFOd1RTcmhiWUx5TmF6SVRYNXREZ3dETm5vWm5WaG15dzN0R3dLU2xldkJ3bFdyQ1hUQ1k3TEdRUEFfTFB1bEFEdm44NXRVd1hRS2Z1R2JYdUQyb2pfbTFsRk9mNmtnTW5qZXNPRC0wUzVNMDNiNUVNSmVZeDZYczR0SmlOS3pMa0o2NDU4Q29BS21Ecnlmd3BxS2c?oc=5",
    "summary": "Adnoc’s XRG will buy 10.67% of Australia’s Browse gas project from Woodside for up to USD 400 mn    EnterpriseAM",
@@ -973,6 +1518,48 @@
    ],
    "projects": [],
    "first_seen": "2026-12-30T01:49:43Z"
+  },
+  {
+   "title": "Adnoc’s XRG to buy 10.67% of Australia’s Browse gas project from Woodside",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNTNWdERPMEdJSm04V25vTktQOTlfRVBnNEU0MUF2TkExcUtjSUV6Z1IzaWNxbHRQU0VJTC1laGtCZG8yUHdJVHZRd2dHZ0c4bzhEMDdqV21BN2kwd2ptTEV2Ym1qMHFJU1kzcTRRSVRTMERFZkllYUgyRXFTRkFONDZLbGZsYzlqV190aFJsZWY1Y0lwTXpBaGc4Wk5NUUw4RTFlV2NNQWxMNUJHTHlmNQ?oc=5",
+   "summary": "Adnoc’s XRG to buy 10.67% of Australia’s Browse gas project from Woodside    EnterpriseAM",
+   "publisher": "EnterpriseAM",
+   "published": "2026-12-27T22:00:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Shell’s $1.45 Billion Australian Exit Takes on New Significance as Abu Dhabi Moves to Acquire a Stake in the Controversial Browse Gas Project",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQ0ExdmQ4dzIzcUlFbWZZby1iN0pXU0N0OS1XQ0xmdDRhdXlPQW9lc0RhNnJEamE1bno2VFFqSWNYWnJRdEJHV2FXNFlyaVhWSmJGdjE2TE5rbE84OVgxMDd5ZUNWanZQZ0RXLXZIbEJySVg3bVUxaUlwYkYzWVdwYXJDZWtMaGVLN2llWHlrMDFLTUhCRmVadV9oQTlUSVdGRUdiQTUzbTBFdlBYX0Y0ZWdTVld6dDNpRG5nVS1QMXNOekM3TTB3dEplUFRDRWp0MXlHZEJGdEtacy1QZ2tyam1VTGFBWF9CSEZHM29DUGJlVkIzUGNQV2hKVmZWVUFlU0VGWmdHQTZRLUlsc1BB?oc=5",
+   "summary": "Shell’s $1.45 Billion Australian Exit Takes on New Significance as Abu Dhabi Moves to Acquire a Stake in the Controversial Browse Gas Project    Royal Dutch Shell Plc .com",
+   "publisher": "Royal Dutch Shell Plc .com",
+   "published": "2026-12-27T21:53:06Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Shell Australia"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
   },
   {
    "title": "Greymouth subsea cable could keep the Coast online in AF8",
@@ -1095,6 +1682,25 @@
    "first_seen": "2026-12-28T00:51:53Z"
   },
   {
+   "title": "Qatar resells US LNG amid disruptions in Strait of Hormuz — Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkRhZUNTU3AwcFVjdURTOG9aeElPalhDdm1yQUg1N3drZVg2Ni1yM2dlcjdweDQteUlEM1JYVWNwR0kwMXhHS2lhcE52VzRvRHZySS1nS3I0c1JsOHJnN2RlMDNMcHhXZWQ5YTZ2NUEwTDJ1WTBiRU5rOTJZdmlOeDVfSVY1LW5iZGpjZl8xVmFoVEdYcDBMaUVuUjRub3pvamZCd0JNWnBPeHpkZDlBOA?oc=5",
+   "summary": "Qatar resells US LNG amid disruptions in Strait of Hormuz — Jerusalem Post    UA.NEWS",
+   "publisher": "UA.NEWS",
+   "published": "2026-12-27T12:33:55Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
    "title": "Western Australia Earthquakes Archive: Past Quakes in 2026",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdmVZOTRtUlByWFh5VUlDZVRVUEJpRmJObU1qTEhSaXk4LXhDOXlqX2pKbm1jeHI2cFdYYmJnLVlFUmJBRFYwOE5sZEZzb1dqM0NEOE9BVWg1MzRBUS1aM3ZqNnBCelVRaDNjb2ZWSFR3eE1EWlFpYS1wcGphVWUwUThfX1Vna3c3NF9VWnhDckRiYmc0ZG5lQTRJaWp6Zw?oc=5",
    "summary": "Western Australia Earthquakes Archive: Past Quakes in 2026    Volcano Discovery",
@@ -1133,6 +1739,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-28T00:51:53Z"
+  },
+  {
+   "title": "ADNOC's XRG To Acquire 10.67% Stake In Australia's Browse Gas Project",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYTJBdjJ4cXcwa1NZa2JIZWktYTFPVlRETHdzODNKN2tTblViSERRUWxncjdtX0VvTjl5QkYzRVc4Rm1xdkhZaHJMRmo4SjRXNExZaHRYTlRMR1MyMDVNRXVsc0pGdExZcU16OW1WeVJxb3dtMTc3SHowaDBaSjNBMTJ1ZmVmVWtWNS1VX2NRLUxyNVVsU21SYnJKNA?oc=5",
+   "summary": "ADNOC's XRG To Acquire 10.67% Stake In Australia's Browse Gas Project    Mena FN",
+   "publisher": "Mena FN",
+   "published": "2026-12-27T06:00:16Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
   },
   {
    "title": "长期捕捞压力下南方岩龙虾（Jasus edwardsii）表型与全基因组平行响应：海洋保护区的复制性对比",
@@ -1188,6 +1813,25 @@
    "subcategories": [],
    "projects": [],
    "first_seen": "2026-12-30T01:49:43Z"
+  },
+  {
+   "title": "Woodside Energy Group Limited American Depositary Shares, each representing one Ordinary Share Stock, WDS",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pRlpkT1FqbUQ3dzE5T0EyelBkblZyU3Y2UW9MYmd5NEQ0aHlCa0l6QjJ5aEdfQUlRbUJMUGNDbkxUMTFNZ0pONzZkN3hFanNWcG5mSlZ0MC1DZ2lENG1ORTdJOUhSX1E?oc=5",
+   "summary": "Woodside Energy Group Limited American Depositary Shares, each representing one Ordinary Share Stock, WDS    Business Insider",
+   "publisher": "Business Insider",
+   "published": "2026-12-26T10:16:10Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
   },
   {
    "title": "中国总投资32亿元的惠州液化天然气接收站二期主体工程开工",
@@ -1465,6 +2109,29 @@
    "first_seen": "2026-12-26T01:01:24Z"
   },
   {
+   "title": "Woodside Energy Group (ASX:WDS) Shipped First LNG From Scarborough",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUEhqZFo0VjBMeWtETEEtdmdoUGc1ZlR5dGtOVnpZNThrVmtqZVZLYjlLVVIySS1JQUdQeFBoWHJ0Qnk0X0c1UE1rVU9tSE1lMU82ZVg4a0pULXVXTWw1M09GaHBDNGh1MThGbXNjai1vWjJkZXpnRUY5cGJmM3NIb0hXV25OLUhXSXRRR0lqb1hDUjU4NTZsMUg2NXZTME82cUJPTnVvQlpMWXIzRnVIWWpORTdydjFpR0RvM3RwT1ZlMGhQT2lqUHpPaVJQRG93bXhFdm9Hb3TSAd4BQVVfeXFMUE1JS1I1Q1VpSFFsTEE0NU1qVm41anJ4UzZiVnpGbHFCVXV5d2hET0ptcGRFOFJGaGhfeWhCdDQ1N3VUT1k0NXlsUGtDems2OXBJZVA0SzBJTkczXzJ3LUduQ2ZlNi1UNkhzbW5NM0pMNzVLZnJ2d1d4MU9ETXdBcFRyMVNPYy00Xzg2dC02Q2stR0RTNUFHbGZCT2pqWlp5SjNHLTgwRHlKQVNpc1BtdVc3b2lZR1U5dzBpY0lYRDh2ek0yU0pZV0wyazlEa0F2YlVvX25XWHdxalBKSzJn?oc=5",
+   "summary": "Woodside Energy Group (ASX:WDS) Shipped First LNG From Scarborough    Simply Wall St",
+   "publisher": "Simply Wall St",
+   "published": "2026-12-25T09:13:06Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-003"
+   ],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
    "title": "Venture Global lines up two-decade-long LNG deal with Marubeni",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTkta084U2JleVJpc1V5ODRDOUJKaTBBQXVGOUJIS1I2eEdZQkZudF9seXBiMldyTlFQQjBqNHBaeFZ2SmhuenRUSkpWTm1TUzYwYXRtQ0txNzFqcWlCZlFzZ0lzZ0lnR0hzME4tVmFCSkNxT254NFFlWjBHcnVMZ3J5bHdGSG5Nb2tYWExtczYzQ3NPekVGcFpfRGowNWU5VlZGNWNNYUg?oc=5",
    "summary": "Venture Global lines up two-decade-long LNG deal with Marubeni    Offshore Energy",
@@ -1665,6 +2332,25 @@
    "first_seen": "2026-12-25T01:12:12Z"
   },
   {
+   "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR3g0TmFfVi11dmpKZHJWT19NSWhLc2VpOENaYzRLVWtOWktvWmlMNzRNbm1pYzYybjQ0ekxQV3lzYnZXYjduYWdmRFYxRnRobE5acV9zc3Y0VHJBX0xDUDJ5aXRJdDEwV0lTd1JpNXZJdTZiUGNTUWczdjdUVnY0SzMzQk14WGd0TDV5YUpjdEs?oc=5",
+   "summary": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says    gCaptain",
+   "publisher": "gCaptain",
+   "published": "2026-12-24T13:12:07Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
    "title": "XRG Buys $400 Million Browse Stake, Bolsters NWS LNG Alignment",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsdlJ3bUhDXzZZUEJqbmdSbnhYME1OblJiMm1VeUh2Tm80VWtkNnJuckdDLXpocGc2RDVkWlZweDBieWFpYkFxUGJVZGQyUXRQRVM3cUprN05sMWtjcDlsM3hjd1p5S2J2RHZWVzJaaV9xdw?oc=5",
    "summary": "XRG Buys $400 Million Browse Stake, Bolsters NWS LNG Alignment    Energy Intelligence",
@@ -1741,6 +2427,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-27T00:31:25Z"
+  },
+  {
+   "title": "XRG expands Australian LNG bet with $225M Browse stake",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRnR2UE1HcV93Zk9tT3ZnWjJSYm5TMGRiWC04Zk51X2docDhmRG14VHNmOU9ZZjFvSUZLbEg5Mm5RTDgtRUV6cThyQ05TekF4UUJ6V1QyVTZ3NVZsZ3I0RHAzREw4QnlLeTFRamJNbmxFSU9mb2gxUXZHeWUwSzdxZG9nbVRrMlpFTG1sTV9CTQ?oc=5",
+   "summary": "XRG expands Australian LNG bet with $225M Browse stake    The Circuit",
+   "publisher": "The Circuit",
+   "published": "2026-12-24T11:20:13Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
   },
   {
    "title": "Australia raises key toothfish quota by 33%, reverses 5 years of cuts",
@@ -1829,6 +2534,25 @@
    "first_seen": "2026-12-25T01:12:12Z"
   },
   {
+   "title": "$320bn LNG expansion wave revives global oversupply concerns",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGFqNDcxb05tUkFCcllsSGNPQ1NqSHZId2tIU0VQcjBOdUQ5cUNvbWJGbUVua1paMVYxUXkteUlXRHQ1bWFLSTUzbW5OM1pJUjBjb2NrekNuQ25GaG92cHhNTElmZEVpQ2hna1hUQTlFSXMtZXItSVc1OTJVc1g4OGJjYmxFODBKeXo3VTM3ZE5kQUd0cDMxSlZwSFBTYlhmdnRWUQ?oc=5",
+   "summary": "$320bn LNG expansion wave revives global oversupply concerns    Dosya Haber",
+   "publisher": "Dosya Haber",
+   "published": "2026-12-24T10:00:26Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
    "title": "阿布扎比国家石油公司（Adnoc）旗下XRG通过收购澳大利亚Browse天然气项目少数股权，巩固其在亚太地区的地位",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGtKSkg0OGdYYWNyRlBDLU1LYUVFbS1HdVh0LXpOV1VmN1Bpc1Nac3ZHVzhxRzZiR1VEV0VUTGlvcFJ1ZXYwWDJPRmhjUS14NkowcWlWNkN4WDBzT0tRZlJXTmhuVXRLVURYRV8yRnBKaERHclNtaC15X1RNWXFUY0dzc21iUmhlbHBrOHRrczFka3FLYzZnb3NjXzg4YkxydEZ2c2pxOVZYM2lYRTd3?oc=5",
    "summary": "阿布扎比国家石油公司（Adnoc）旗下XRG通过收购澳大利亚Browse天然气项目少数股权，巩固其在亚太地区的地位    Moomoo",
@@ -1846,6 +2570,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-28T00:51:53Z"
+  },
+  {
+   "title": "Adnoc's XRG Bolsters Asia Pacific Position via Minority Stake in Australian Gas Project Browse",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQzNsX2ZnVzktcTNQbGl4bGhjd0VsUno5MV9GVk40Z2lTQVplVjFVVy1ETFNsSlY3aHpOVjZITmJqaFYtcmNrTnlFSTdjSkRWMXV3czJCUDI3VGNYcnpoRk1DNmRvYXBUX3ExOGZZd3dEbWl1N21ZeWd0TXdTMktQb1hzNA?oc=5",
+   "summary": "Adnoc's XRG Bolsters Asia Pacific Position via Minority Stake in Australian Gas Project Browse    Yahoo Finance UK",
+   "publisher": "Yahoo Finance UK",
+   "published": "2026-12-24T09:34:28Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
   },
   {
    "title": "XRG expands Australian gas portfolio with Browse project acquisition",
@@ -1943,6 +2686,46 @@
    "first_seen": "2026-12-25T01:12:12Z"
   },
   {
+   "title": "ADNOC's XRG To Buy Stake In Australia's Browse Gas Project For Up To $400M",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcXFxNWdRSndpbUxjdmNmaVdNME9WTURhUXpnTTUyLWx5Ui10OWlhWnI4cktDMjlPSUJNZ3FsSFVselJ2ZThKVWNDaV9IdEVvWHNTcFBUbUFuMURqZ1FCU01aeElma3RWakg1Q0JmMzVQSDdpMTNHb0pqclFqMHctRVJ0SEhoQ0YzNHdKYUpZV1loWWdJcDQ1Z3BZSXkwYlVQbF9ZVUEyZDJkNVRyOHpkQzRmSWNpYm1Y?oc=5",
+   "summary": "ADNOC's XRG To Buy Stake In Australia's Browse Gas Project For Up To $400M    Forbes Middle East",
+   "publisher": "Forbes Middle East",
+   "published": "2026-12-24T08:13:11Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "What Does Shell (LSE:SHEL) Mean For Its LNG Business With Venezuela Gas?",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTVNndjlGWXg0VG9CMTRYSWc5MWRWZng0N1ZyaEJqeU9CTW42azViRnhhRjJUdnJxU2NEZjR4ZjJ0MTZta0txMDhTbGgxbjhyRHZmb1pQOTRoUmFCOG1WeVlHYnVKTURxNUdlaUhQb3JERFdtS0VIdnFwNzAxZi1TXzRWRHdERXVIZ2dwUmtrdS1DRGtnSEtDdk1PNWRzTmdjNDBZVGV0eWt5UG5ybjd6c3ZTSXBQanBrMmxRbUFlNGZoV2tE0gHKAUFVX3lxTE9lWExRSTJWN0dDcFNtT3pwM1dHQTB1dzB2eWQ1ZHdzN2puaGc5V1NTWE44RVF6N1F4TG9lQ3VDR0x6NXlHSEFyUXllcDhOUVB3dXV0aVlsQ1lxNEdNUEdDdEE2OFdNLTJFbnluYUNRLXBpSm45TGJyZ1MyN0M0a0RENTZuTDdvRFlKd1drZ0RmZDBMa3g0aFh2czZfTUFZS3lTYm9HeXppazlWTFNpUVRNTHdNdnA0X2F1UVpmbkZxY3lRZnJSMmxJckE?oc=5",
+   "summary": "What Does Shell (LSE:SHEL) Mean For Its LNG Business With Venezuela Gas?    Simply Wall St",
+   "publisher": "Simply Wall St",
+   "published": "2026-12-24T08:12:36Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Shell Australia"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
    "title": "'King of shrimp larvae' Vietnam-Australia Aquaculture (VUG) is offering 471,000 shares for sale, expecting to raise over 31 billion VND.",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUlBkVEhHRi16dWZUZkJyeXJYOV8zajdpckR0eEI0Z0hwTTd5cHo0eUZxZ2RSS2YxN1k3X2h6QXJWV1dpMFBWemwzVVhVQjkzUmttWUJuXy14TXFuQy1wQXctLUJWc1oyNjRzTjNmMVZXRURMTm0xRExaUF9sWnlCWGNUR2FJME9vQmdabkNlLWtyM1JReHFzc1lnVHRBY05Sb19hc1JmS19IR19BbUVCcndMaw?oc=5",
    "summary": "'King of shrimp larvae' Vietnam-Australia Aquaculture (VUG) is offering 471,000 shares for sale, expecting to raise over 31 billion VND.    Vietnam.vn",
@@ -1981,6 +2764,27 @@
    "first_seen": "2026-12-25T01:12:12Z"
   },
   {
+   "title": "Woodside to Sell Browse Gas Stake to Abu Dhabi's XRG for Up to $400M",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbXhRTC1oSnNvY0pvaEh1MDVxWF9CZXFUS3NnNXJucjUwUDBUbzhxU0hDZktKbnVZRG5iS2loZ1h3ckY2NEd2OTF3VlFPYm9QS3lyOXJhS05qQUdwN3E0cXJpSllkaTVwX0FpQVZMaDI0SnZQTFBIVkpIS3drVXBuX0d6REJCNEtmRGM1aWlwWDJkcnVFLTBzOE5Dc1hSRnpNODJMVEpidFI?oc=5",
+   "summary": "Woodside to Sell Browse Gas Stake to Abu Dhabi's XRG for Up to $400M    Offshore Engineer Magazine",
+   "publisher": "Offshore Engineer Magazine",
+   "published": "2026-12-24T08:01:28Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
    "title": "Santos Limited (STO.AX) stock price, news, quote and history",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYZkxwT1FEbm5OUGdOT3VMV1RtTFQyMjluREVFREMxWUlRUllMZnN1X0lQUGpkU2hEd21ZSTdZUXIwRUN0UlNIcTl0emtCV2RhSHp6UA?oc=5",
    "summary": "Santos Limited (STO.AX) stock price, news, quote and history    Yahoo Finance Australia",
@@ -1998,6 +2802,48 @@
    "subcategories": [],
    "projects": [],
    "first_seen": "2026-12-27T00:31:25Z"
+  },
+  {
+   "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWi1sZGlWcjNxelF2bGxpZWR2RklOcGpCSEFEaTBOQ24zWEZabF9nd3NSOHB1MDZBLVl0bjdRQVRQZENCUldaUXVfblY2d2hRSlg0RmNtT044bjNqa2pGMl95MEVMRndDV0pIdzRKNkx0YzBoWU1xTjBOYWttXzZYTGtOMDM4SXRnT0hwY0RudGc0WmFKMjlJekFPQjlDUTFBWmVtOE5mV0ZFTDdZdzZHNzFmYXZ1TVctS0NoeTd6Z2ZnaEFESy1pQXJ6VTFPNzFqZThlb09Ocw?oc=5",
+   "summary": "$320 Billion LNG Investment Boom Revives Oversupply Fears    The Globe and Mail",
+   "publisher": "The Globe and Mail",
+   "published": "2026-12-24T08:00:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "What Does Woodside (ASX:WDS) Gain From First Scarborough LNG and a Browse Sale?",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTmx0djRIcDduRE82OV9wbFhXRi1QUVV3dGlBMEJnLXA0M3RBZWJhZUd3VmFGQmdtal96SEkyTERQZElvTHJKWm42bEptVTVkbVFXSDZoeXE0Z0lSRVB4allxNktDUklfZEZNZWp6VmZrOW1Ba0ZBbWptc2pUbUxSQzBwWThiNGtyLThOWFg0OHhJeDJqeHZFR1c2LXFBYVExbHIxUnYza3VJS1k1d2xF?oc=5",
+   "summary": "What Does Woodside (ASX:WDS) Gain From First Scarborough LNG and a Browse Sale?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-24T06:49:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-003"
+   ],
+   "first_seen": "2026-12-31T01:36:24Z"
   },
   {
    "title": "Abu Dhabi's XRG expands Australian gas portfolio with stake in Browse project",
@@ -2116,6 +2962,27 @@
    "first_seen": "2026-12-27T00:31:25Z"
   },
   {
+   "title": "XRG signs agreement with Woodside to acquire interest in Browse | Emirates News Agency",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORklKTDdMcHVmLTBQVkhTdF93Z2pQb09hT2ktcVlDdy1HdUpZYTVDclpkeDd0U1YxdVJ1WmVMc2lBLVZ5THRTRHd1WG4tMlhJSFNxUE44VHJFR1dpdDFydzZwLXVFSkZPZ1pUM2VKSXpzODVoNVpqSUZyTlhmdHNhWWNjQUIzaktBSi1HcDNQSDRlUQ?oc=5",
+   "summary": "XRG signs agreement with Woodside to acquire interest in Browse | Emirates News Agency    www.wam.ae",
+   "publisher": "www.wam.ae",
+   "published": "2026-12-24T04:51:45Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
    "title": "Sydney Fish Market Launches Christmas Seafood Marathon",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lLWw1dDFnclpDRGl6eDVmME1KYURJWmlEYmpqZWM5eHc0YW1CaXlwcGd0eTdvTGNUcHVnbXlxTFJZWWhhV1FqSVktRDJONFR1OTlGU0FUMXhEbk1qVHYzTUxEdkxPa1hCVnRhOWp1Qmh5YmRO?oc=5",
    "summary": "Sydney Fish Market Launches Christmas Seafood Marathon    www.suaralandak.co.id",
@@ -2133,6 +3000,44 @@
    "subcategories": [],
    "projects": [],
    "first_seen": "2026-12-26T01:01:24Z"
+  },
+  {
+   "title": "Abu Dhabi's XRG to acquire stake in Browse gas project as it boosts Australia portfolio",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbmlLZE5TZm5fNjVDa2F5SUpSSG8xNXF3R3VBZlJEcEhSc0dYT0J5YmJJX3ZvV2JxMGJoUGZ2cWFRZHA0WmNjSkMweGV2VzVCRy14ZFktRnA3RE11YW5RQzljekF5S29iRDBNQTM5WVQtSHQxaFpDN01wTVlqbG1tdC12dHMwSG9PWVlpd3RxbEp3NlZDTnF5SEtqVkZYeFRkMDdGYVJ4YW9JaVJPYlpKcEdxajJZY05zdDgtNWZlaENBV2lYb19WYnpnNVUwU19kX3dETk5B?oc=5",
+   "summary": "Abu Dhabi's XRG to acquire stake in Browse gas project as it boosts Australia portfolio    The National",
+   "publisher": "The National",
+   "published": "2026-12-24T04:28:06Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "australian companies may struggle to achieve returns on lng projects 2102762015",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX0xGYVJqSWt0OE1keVg1YlpWN3Y3cExOaW1qc0djd29hS0dfRGdDQlJCcmcwN3RXbS1felA2ZDVEV2cwaXFQQWdhTFEwQU5pRHo4N3BTWU5pNHBrREc0TkU3ZE8xZWZMdW5jZmlnUEtRbUt4YzN3N2hfRFpPcXExSHB2NlRhaVNkU1AzNU04NGVTS0FLcVduaVNqekFQeUVEYV9TdHVnbTVfYklVclFvTldNLXlKSWo0SlVNTzE4amQxd1k5?oc=5",
+   "summary": "australian companies may struggle to achieve returns on lng projects 2102762015    Forex.com",
+   "publisher": "Forex.com",
+   "published": "2026-12-24T03:31:14Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2026-12-31T01:36:24Z"
   },
   {
    "title": "腾讯版“龙虾”退场，QClaw微信远程办公AI助手今日停运|OpenClaw|IT之家|电脑管家|服务|积分_手机新浪网",
