@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-31T01:36:24Z",
- "added_this_run": 45,
- "total_items": 2569,
+ "fetched_at": "2027-01-01T01:50:37Z",
+ "added_this_run": 38,
+ "total_items": 2607,
  "earliest": "2026-09-30",
  "errors": [
   "offshore-energy: HTTPError: HTTP Error 429: Too Many Requests",
@@ -9,11 +9,11 @@
  ],
  "per_source": {
   "gn-lng": {
-   "in_feed": 59,
-   "new": 31
+   "in_feed": 58,
+   "new": 19
   },
   "gn-gas-policy": {
-   "in_feed": 7,
+   "in_feed": 8,
    "new": 0
   },
   "gn-decom": {
@@ -21,56 +21,56 @@
    "new": 0
   },
   "gn-wind": {
-   "in_feed": 53,
-   "new": 7
+   "in_feed": 52,
+   "new": 11
   },
   "gn-wave": {
-   "in_feed": 6,
-   "new": 0
+   "in_feed": 7,
+   "new": 1
   },
   "gn-ccs": {
-   "in_feed": 2,
+   "in_feed": 3,
    "new": 0
   },
   "gn-aqua": {
-   "in_feed": 30,
-   "new": 2
-  },
-  "gn-fish": {
-   "in_feed": 39,
+   "in_feed": 24,
    "new": 1
   },
+  "gn-fish": {
+   "in_feed": 47,
+   "new": 4
+  },
   "gn-desal": {
-   "in_feed": 4,
+   "in_feed": 2,
    "new": 0
   },
   "gn-cable": {
-   "in_feed": 5,
+   "in_feed": 3,
    "new": 0
   },
   "gn-ports": {
-   "in_feed": 14,
+   "in_feed": 12,
    "new": 0
   },
   "gn-minerals": {
    "in_feed": 1,
-   "new": 1
+   "new": 0
   },
   "gn-zh-energy": {
-   "in_feed": 23,
-   "new": 2
+   "in_feed": 18,
+   "new": 1
   },
   "gn-zh-wind": {
    "in_feed": 1,
-   "new": 1
+   "new": 0
   },
   "gn-zh-fish": {
-   "in_feed": 27,
+   "in_feed": 25,
    "new": 0
   },
   "gn-zh-other": {
-   "in_feed": 1,
-   "new": 0
+   "in_feed": 2,
+   "new": 1
   },
   "reneweconomy": {
    "in_feed": 10,
@@ -78,13 +78,377 @@
   }
  },
  "by_month": {
-  "2026-12": 1054,
+  "2026-12": 1092,
   "2026-11": 917,
   "2026-10": 597,
   "2026-09": 1
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "NOPSEMA orders Woodside to address hydrocarbon liquids risk at Scarborough FPU",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR18xd0NwSWlrb2doUnhsa1oyd1VrQVlONTlBZi0wSU8ycEJQaHE1dW1uckY1ZkxmT0tQTFZfaHlnTzBhM3MwYTFkYXBzcExLMGhRazZFV3MtR0Q1NXZEYkZjU0RJYzNzMjl3MW9nM1Bzam9DLXF5OW9uY2NLUjNrSGtqLXpudWJIanctZmFWOGZOQk12dGtHdWRRY3pqaGJSZ09WQmo1Z3ZoZzU2WFJTU3pBT2dZNG5PWWJhTQ?oc=5",
+   "summary": "NOPSEMA orders Woodside to address hydrocarbon liquids risk at Scarborough FPU    World Oil",
+   "publisher": "World Oil",
+   "published": "2026-12-31T22:02:39Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-003"
+   ],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "Australia's Energy Paradox: A Top Coal and LNG Exporter Faces Snowy 2.0 Cost Blowouts and Gas Gaps at Home",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX2JlTENnbzZRRVdwVnJrVnRGSmJQYUNKWEQycS1MV1lEeFVoeEg0dVBYeHJNZUpRY3d0ZFZnTnA4ZzhzSzlLOFZBdDM2TjZrUkRpQUF1RXhZVlhGa09TUDV3SzlRN3lRcllPM3FXNEJXa1AwVm8yWl91QkdabnZWX2tsQ20tSjhWR2c2ejF0REYzckxsZVRtVlY2dk10REhnZU9TcVpHaE52MWI3cmI4NnpfVnU3bXZza1JnOXB1ZXNzLUM3M3ZsOW1JVkNjQ09pdXc?oc=5",
+   "summary": "Australia's Energy Paradox: A Top Coal and LNG Exporter Faces Snowy 2.0 Cost Blowouts and Gas Gaps at Home    Energy News Beat",
+   "publisher": "Energy News Beat",
+   "published": "2026-12-31T16:36:07Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "New Fortress Energy Resumes LNG Production at FLNG 1 Offshore Mexico",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVW5BZUNNSnR4cHBLa3FjcHZqTVpmTWlyeFNNX1U3NHVrcTNEZ3E1VmZDWkVpN0h4VUZySEt3MUI5bERLdWxFOTh5d3k4MEN4ejNlZjhfYXphRFFYTGYtamdjNjFTUHpyeG9tOXJHcFAzU0FUWnFoSkVPbjNpUDZ4LW9tdFpwMzBSaGNZWjZmV0hkb0N1dWhva3JQZnFMejNGaTFqUFVkTTVaV2t4MXl6cm9XZXhxQ3d2aXlvSzY5RzZ3UQ?oc=5",
+   "summary": "New Fortress Energy Resumes LNG Production at FLNG 1 Offshore Mexico    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-12-31T15:46:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "Tassal to use florfenicol in six Tasmania salmon pens",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNekVfQmxZWXpFRXFnRzRUWnI0SjA1VEl2dkxvSGhKZERLMFFnWXhLWFIzYkxWTG9vVVZ1ekpxb1poTmdiXzZqRGRVTTJnR012VmN5Z2VoTGF2TF85WkVGWk5GMTZQdWpual9paGg4UTBvRHI2S0tPazZLandGMlZJOQ?oc=5",
+   "summary": "Tassal to use florfenicol in six Tasmania salmon pens    Oz Arab Media",
+   "publisher": "Oz Arab Media",
+   "published": "2026-12-31T14:01:06Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [
+    "Tassal (Cooke)"
+   ],
+   "states": [
+    "TAS"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "Tassal to Use Antibiotic on Tasmanian Salmon: What It Means for Fishing and Seafood",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ1YydXRPVkJzRW43U2xBamhydkU5X0lYSmZncWZIQ1J5VnFpUl9wQ1pCcWlrdTN0bzBRNlJhcno4NElKazBJelVDUUUyb0xkUmZWQmtOY2NyZGszdlZIeFhlX3RQY2wxZkNtakdtM04yVFhTS19Sd1hndlluUkszZzRHVDRFYU1uUzUzN0JJdElIajgzYWRqRG9WemN5LWNudE01bmRtM3BuVWQ2VVJyV0xB?oc=5",
+   "summary": "Tassal to Use Antibiotic on Tasmanian Salmon: What It Means for Fishing and Seafood    Around Prague",
+   "publisher": "Around Prague",
+   "published": "2026-12-31T12:32:49Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [
+    "Tassal (Cooke)"
+   ],
+   "states": [
+    "TAS"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "Canada gives British Columbia's open-net salmon farms until 2034",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOURQVXR5NmN3X1dHV1hkR21LRGtlbENfRnE0dEx3OHlQQ3c0NmowUkoyVlVMM2xkSDkxdGFfRXV3ZUxHRGlIdUNCZVlPMVFLUmt3YUJ2dFhoQTA3OTJQcHcyd0hiRUNUR3RSZElHQkFvZ3R6YTZ1MVZqaEdvTWFqQjJsMmRBUWNaU1BrcnVhYVd5Qnd0N2I3ZnozOEJPM2ZUVlJiNVBn?oc=5",
+   "summary": "Canada gives British Columbia's open-net salmon farms until 2034    Oceanographic Magazine",
+   "publisher": "Oceanographic Magazine",
+   "published": "2026-12-31T12:25:39Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "BP, TotalEnergies Offshore Wind Projects in Europe Poised to Face Delays, Cancellation",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdTZEWm1OSmc2QmdwZ090X09jWFJMTWxHTnFtZk5LOVFFX1ExYTgwdG1teUNKLTIzRTVhYTJqVGlEaVplSzl3bVJzT2Y0QTZ5XzZTUHFrcldBUFM0cHh3S0RJRFVuc1hCUGptY3QtMUU0MW92aEtoN1VwZzJOWURWWGp4bzIxU2RJQmQ1ZndTTHlZS3k5QzVLTm9ENE9HVkxFelI5dnZMZldhVFYzN1Z1M2tjekdjSEhtUjNHUzRnZTBMdFFjWEF0ZWdOQ1BBWTRYTDRV?oc=5",
+   "summary": "BP, TotalEnergies Offshore Wind Projects in Europe Poised to Face Delays, Cancellation    marketscreener.com",
+   "publisher": "marketscreener.com",
+   "published": "2026-12-31T10:20:30Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [
+    "TotalEnergies"
+   ],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "China's offshore wind industry enters new growth phase with 100-GW capacity target-INP",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUXRNcmdkTjIwUWNwbDB4dldVRWVBMEQ1QVlOYmhmUlRQc1JsMHVsS0VBWExBTW5rUjlDbHJkY242M2lja3N3d21sUmFYcDQ5R0RUb3cxSlZNYVY2QXo1ampBOWlfSXFsR284cG1sZVEyUnRtZ0V1Z1Jqd0lsX2RXMkhUMzhlWGdUNWJ6R3c3bEZIdDFSelRwNEtWYlpBUFBXUXpfZENDT09uZHE1X3ZWelZzc0ZxOUF4ZnJMcGRuc000VmhQOU9oVEozemM?oc=5",
+   "summary": "China's offshore wind industry enters new growth phase with 100-GW capacity target-INP    Independent News Pakistan",
+   "publisher": "Independent News Pakistan",
+   "published": "2026-12-31T10:19:32Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "European Offshore Wind Projects Face Cancellation Risk",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNTFXa3RKZWFTa3BfZTludGd2MmhyVHVYQlJQN2o5UjhnQ3RhbXhKaC1IWHZjbU9zd0dNcmVyNDRmbmVydnBnMXo4ZlFwYm9YcVl2WXZMNDRIVUJJQUhLZ244ZDVXbXBjZDM0SlA3RWFXVU05NVNjekZiTEJLZUNqcGo1LWh1TVZBVTlZaEVnNHJMU0RnWW44?oc=5",
+   "summary": "European Offshore Wind Projects Face Cancellation Risk    Offshore Engineer Magazine",
+   "publisher": "Offshore Engineer Magazine",
+   "published": "2026-12-31T10:01:38Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "European Offshore Wind Projects Face Risk of Cancellation; BP and TotalEnergies Seek Better Terms",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORXB1elNISkFlWVNjMmhITENES0VESVpUeEFCV3MyVjJUS29hU0lOZWVOc19yR1pTc0pvd056Tm5ZZ1R2M2NTakxGUVo3Rm5UNVdlOUxCNVhMTVpuam9tS2FHYnlQUVVXR3ZvYUNYbVZNdTA5ZEtQQ2hzMGczSkF4d0NJRnJwMHl0MHpnZHdnUGg4WVRGSk15eWtuVHNOLU0?oc=5",
+   "summary": "European Offshore Wind Projects Face Risk of Cancellation; BP and TotalEnergies Seek Better Terms    UrduPoint",
+   "publisher": "UrduPoint",
+   "published": "2026-12-31T08:36:18Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [
+    "TotalEnergies"
+   ],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "Rising costs put European offshore wind projects at risk",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVmxUUWcyMHpJU3dUQk1UOVpYVnMtbEdaMmc1ZUVSNW5mU29ldEtyREJGY0hVaGhPQXF2Qi01SzhDa241MkZlM0RRcVNMTEFubEI0ZUV4VmRQTkxGbnpIbjFxSnhYMDlDUkxUN29rSW5ieF9jbkZYU1hkRXk5MTVzaDNmcFdPc0p0ckRXd29hWXUxTTlN?oc=5",
+   "summary": "Rising costs put European offshore wind projects at risk    Traders Union",
+   "publisher": "Traders Union",
+   "published": "2026-12-31T07:26:37Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "Cancellation threat hangs over offshore wind schemes in Europe - report",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcmZmeWVDcnZRX2JUYlpqMlJNdENOZWZVLS1Ja0FUclVfU0ZsZ29OMU93M2pCQzNBRUJWbEt4OFVFVVZpNmx3Z1hvUEk3S0c4ZDdZa3R2QlQta3Nud2RxQ1JRYTE4WXlrbWllclhIWHo4WDk5MTdhdjc5dUtMQmJHUEp3dEI4dk5tS2FRY04wbHRPUjBaWHFoWEpiY3gwcFJPU19lbEViSnZuWE00bzhDSzJSZU41NXZhdjJvZkI3ZFhwemV1alE?oc=5",
+   "summary": "Cancellation threat hangs over offshore wind schemes in Europe - report    Investing.com",
+   "publisher": "Investing.com",
+   "published": "2026-12-31T06:39:08Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "BP Mulls Returning 4GW German Offshore Wind Project",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEt5OW9oa3B6cU1RMlFRcDI3WUFneGRpR2lWQ3F2UWZpQ3JBUDZyVjdMWmhlNVdOb3p2NXhwSk9FSlVFYlNVV1V3NDRIRGlGeUhHal9BZmFfc0h3bkdBLXBzUHplNFIyY1FEaVBJVm5JUmZ5Z2hrOG5qMVI1VXltRzVGOU1pemR5b01KNXNoWGlaZkNi?oc=5",
+   "summary": "BP Mulls Returning 4GW German Offshore Wind Project    GuruFocus",
+   "publisher": "GuruFocus",
+   "published": "2026-12-31T05:51:52Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "Santos (ASX:STO) Closes Out the Year With Its Papua LNG Project Finally Approved",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd19IVVhOMS03RmhCVXAyRVdjOURoTm1fSnBDaVpXaWo4X3Z0RlZ6aWVPZldZN0t1d0hxRlJPT3JiY0hvaEY0Tm0wc3drUFI3QzFIcWs1X19PTTk1S25vN3A1X0tEbEl3bjFZZGgzQU4yM0FSVEN1Y0YxeUpmVU43b3Bka0xGak1lR2hDNE1EOVk1cExZbVNyYzcycWhWNGpVTjdaQkJ3eGVkLVNRb3dDbUJiOXNuYjFMV2JqZQ?oc=5",
+   "summary": "Santos (ASX:STO) Closes Out the Year With Its Papua LNG Project Finally Approved    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-31T05:37:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Santos"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "European offshore wind projects including BP, TotalEnergies risk cancellation, FT reports",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjhsaERWdWxEQ2R4UFFIb1lWVTg3ZUNJclNNWEtNVVQ0QkR5RWxfaWdXaldmYTR0a29YNVpxMFJESzNxOTBHYUs1M2lPU3ZHTTVHbk5ZTkFDRkhJR3lvNDVVMnY2Z0Y4MXdqb2hVZGlWdExyZENWbWRWUkdNR3d2WTQ4cDRWZTQxckRzN3UyVjVpeGl6SWRXODFNWEFiMWNia25wNkZ3elROanl2VVljNmVETVNJdXM3Q1psRGFpanRVclBKOE5DY0p3cw?oc=5",
+   "summary": "European offshore wind projects including BP, TotalEnergies risk cancellation, FT reports    Reuters",
+   "publisher": "Reuters",
+   "published": "2026-12-31T05:33:44Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [
+    "TotalEnergies"
+   ],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "晨星将桑托斯评级下调至持有",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR1g5U0xrdkw2dU04ZTdUaHRnNi1ua2NBTGtva2FSNHRBNXVtS0Y0MUd1YUthT3dkdnZiM3ByLWNGZzRYdVBRUjU3cnRoUVlFNUE4NUxfTEppLXdVTUUwT2tXX0tOWUl0YzB5ekYwOUgzN1U2NnktaTZ1UWZYMXNQcXpHLWdsNTlGQXdKdjg3RQ?oc=5",
+   "summary": "晨星将桑托斯评级下调至持有    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-31T05:07:44Z",
+   "source_id": "gn-zh-energy",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "Offshore wind developers threaten to cancel or delay European projects",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSDFwTFkzRGZuWVpXVzlJYjBIbVk5T0Mya2RfcVJVaXFvRDkxV1RNZzRMcEd0ZHJDeHNmSFE1NlF3dG5SRHo3UVp2UEU4ZjZocVJOd2dIc1NuejA2Mm9tRWVoTGhsT1BrNlVrLWVBMmFJcUptNlh0RHBEZFM1b1pXajEtcTI?oc=5",
+   "summary": "Offshore wind developers threaten to cancel or delay European projects    Financial Times",
+   "publisher": "Financial Times",
+   "published": "2026-12-31T05:00:19Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "Salmon company Tassal to start using antibiotic florfenicol in Tasmania - ABC News & Headlines – Australian Broadcasting Corporation",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM2JydnZHbWJ5M3JKSUUtZFVuT2prMkFTQXBJekRVaER3LWpIc0xWOUgzZWwzQzB4LTc1S1lBNGRjdlBIOWpCQkhUZFlzcnFvcURJQ0hSdENBdUZfQlBQaURmRVg4akozUG9waEgtUzF3MS1tcUJSZmdWeXBSUVNmYkIzMVNkQXgyaGFWdU9OOUJMRU5mTGxETVdLSExRNUM2STNwVA?oc=5",
+   "summary": "Salmon company Tassal to start using antibiotic florfenicol in Tasmania    ABC News & Headlines – Australian Broadcasting Corporation",
+   "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "published": "2026-12-31T04:40:27Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [
+    "Tassal (Cooke)"
+   ],
+   "states": [
+    "TAS"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
   {
    "title": "Six Tassal salmon pens set for antibiotic treatment",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMzgyZVpLd1FVenBGYThRaGNlbnVmNk92TENMbjJLZ3hxcWdJV0gtVUtxekpUZTRHdmlmcmlvQ3haa2tYTTV2R1U1WUZMV3ZmektGSW5IbTZ6OE5nTlVEOW9oMEd4UklFUmFud2ZYRGN5NXh2NURfbnJvdHNRQXNLaFZGcDg2YWVIS0dSbm5YUEk3Z1dDMXdiMGpNcE5UMVoyM2VzVkk0XzJScFFLemtxZWR1bzFFdmYwR3VqZnRpQ3E0c1lTZ19INTVRQnZER1ZIRlJpVkRIQmhmc2tQRG9XdzFIZmxocENmZk8zSk9lWUZFS3lfbm9iS3pMMTNpVkZJSGhxbg?oc=5",
@@ -105,6 +469,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Chinese company Shanghai Electric rolls out 25 MW offshore wind turbine — Electrek",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcTBuQ3EwejNLU3ZOb3ZTUGNuUEpTZVJQRG5FZTJKeFl0NzQ3cjM2VkdLd1ZyVlp6Zl9yYWFwbnQ2M2x1bXJpZzc1QVI3MFpxQXJIYklpOENDcVQzMTJRd0dOUEJuVEJVQUNfY1RNM3ZMVUJvOU5sWHlpbzdWUWN3c3F0a0cwZWhUZ090QVpNT2lrdWpETjZZQU1HcHJ2NTNCTkFtSkpFcVFJQWVaSEdIaVVJNUZQQnhveHc?oc=5",
+   "summary": "Chinese company Shanghai Electric rolls out 25 MW offshore wind turbine — Electrek    UA.NEWS",
+   "publisher": "UA.NEWS",
+   "published": "2026-12-30T23:26:55Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
   },
   {
    "title": "Woodside sells 40% stake in Louisiana LNG to investor Stonepeak for $5.7bn",
@@ -189,6 +572,25 @@
    "first_seen": "2026-12-31T01:36:24Z"
   },
   {
+   "title": "Global LNG Hunt Intensifies as Middle East War Cuts Supply",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRDQ1R3BTa1p2N3M3MmIwUGo1RDItNDRHb2htVVFQUU5SeDFaUjN6TUhHdnNxY2g5VUxkdnBLWjFrX09JeXVYdnJWTmJMSUprbFFwdkJTS19YYm51U3lfc3Btejl2Q2ZDX0hqRlBYZVNNMGhMY21tLVBSWnFiRVlzZ0pScjlsaHRYV0hyRXNBV0FqUQ?oc=5",
+   "summary": "Global LNG Hunt Intensifies as Middle East War Cuts Supply    EnergyNow",
+   "publisher": "EnergyNow",
+   "published": "2026-12-30T14:57:21Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
    "title": "Disaster Bay kelp farm wins conditional approval",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaG9YMjVZOVQ5cHBiZi1obkFkMlljQ2xtRFFvN0lxTC1HQlYydkFZVlNxeXdkTWJycVBQNXZZSE5IZURPQzhnVW5YOERkZm9EeXZwOU56MlBCU05NeUNkaERreVBGWnNEWEJJSUhKTkc1cWNrdGdJSUkzbGJJTVRMektyR2xPbHFE?oc=5",
    "summary": "Disaster Bay kelp farm wins conditional approval    Fish Farmer",
@@ -226,6 +628,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "LNG Buyers and Sellers Seek Greater Supply Diversity Amid Iran War",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRUlXZG5xNjRaaHQ4eU4wbnlMdi13VUppdXBBVVNiTENMWXZMSldUT1hnRWJna1pBWElTVGVLTWt4ZktrUk9aV1cxRkdqN2ZDdGtPTjlDTXRiVTc4R0xvb2MwNXRyMWZ3TU9YQldQWkxvNFlWRFFHN3lCU0R0bmJSZ3hJV0hPMjVaVlhhbWdLTVVlRk9SQ1BncXIzYVU?oc=5",
+   "summary": "LNG Buyers and Sellers Seek Greater Supply Diversity Amid Iran War    EnergyNow",
+   "publisher": "EnergyNow",
+   "published": "2026-12-30T12:53:41Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
   },
   {
    "title": "Seatrium's Contract Win Opens New Market for LNG Projects -- Market Talk",
@@ -390,6 +811,25 @@
    "first_seen": "2026-12-31T01:36:24Z"
   },
   {
+   "title": "QatarEnergy extends force majeure on LNG deliveries to Edison until May 2027",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSy14OG45dWtucW94M0xJcDVsbHBwdGYtVHpSdk13c213aTR2eTdvLV91ZzFpaHhRcHphX1lxalJ2VDctbjhKbHRONmNFVDRjRHBwU3FQQll4ajNMSExMNFNXQjdUUWxwQXdXcGF5U2U0dlpWclVtTVlFWHNXWW5ESG1aZ00tMTJHMWRsRFJ1NVfSAZ4BQVVfeXFMTTJFYklpTDRuUzhGTlVQd0p4b2ZRRU1UMU9WSGlqaVZGWVZvelFPT2VveTBvRFdKU1dSNHZRdVl6NTJDS2N6NGR6RW9OSXN5SFJUQ2hNbzhXSGh0emxxTWdOTTZOSHpSY2VwaWJpWVhxMFg2cFVWWnJDVzJzN282VDZyZm9uZG5QdkN6c0NWdVBBa1NDb25VNnh0QktPSmc?oc=5",
+   "summary": "QatarEnergy extends force majeure on LNG deliveries to Edison until May 2027    Baird Maritime",
+   "publisher": "Baird Maritime",
+   "published": "2026-12-30T06:58:10Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
    "title": "Woodside (ASX:WDS): ASX 20 Energy Major Ships Its Initial Scarborough LNG",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaFdoenRTeFhrelNHX200cWYyZjZoZnk5SUt4eWhfQV9WRnNIUm1KNHNhLUtDeklWM2VNYThTUzMyamJYNzA3VzBSNDFnRXBnbm1BY01QOHVCdTFOTnRCTXF3X0UtOU1hbTFpRzM5REJoTy1ISVNWREhNQXNwTUZXTEhBQTAzNEFJRU1CVVJsOERfOExCZkFiakpFY2Fvd3U5NUQ4ZmlBVzJkSnJmY2NrUWln?oc=5",
    "summary": "Woodside (ASX:WDS): ASX 20 Energy Major Ships Its Initial Scarborough LNG    Kalkine Media",
@@ -432,6 +872,44 @@
     "FOS-008"
    ],
    "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "DXN拿下超AU$100万的太平洋海缆登陆站合同；股价上涨5%",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcVlrTXp4Wjd6ZGRoT2Q2U3BINUVqeDR6SG9Zc1Q4WWYtZTV6OS13anY3TXl3RFFpSlVRU05xUldRS1lra2lERzloQnM1aGxOalVuVUtRNlBSSVRzakZsMHNXT1NsbTVXVW01VHlTR1FKUVJ2SHcxWGFpWWJfUFY4X1RwRVZRck1QelJHd0xjNEpYandvTUZTZ1JXcU1nVXRRVEFiSHRKT0k3R0RD?oc=5",
+   "summary": "DXN拿下超AU$100万的太平洋海缆登陆站合同；股价上涨5%    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-29T23:45:40Z",
+   "source_id": "gn-zh-other",
+   "language": "zh",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "other"
+   ],
+   "subcategories": [
+    "Subsea cables & interconnectors"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "Ominous two-tonne discovery at Aussie reef exposes growing national crisis",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1RWTzdvUG1Halk4VlFiUEZDTnFrZHEwZzdEcHdRLXhZXzlET3c5M0FHUG0xR3dNNzlyejJHQlJVVGZiU1huSXpCUmlxcnJhckFqbk80bFNCYWtRY2Vid2dtVml3b2VOZVlPMkUwS3J6Y05fd3BWRHpuRV9RQzhLU2p2bld4aDRrM19jR1M1cTJQVjBRYV9BVWc3V3NFMVRzUGlRczdNQVh0Q1ItbzFoNHZOTXBpdw?oc=5",
+   "summary": "Ominous two-tonne discovery at Aussie reef exposes growing national crisis    Yahoo News Australia",
+   "publisher": "Yahoo News Australia",
+   "published": "2026-12-29T22:10:09Z",
+   "source_id": "gn-fish",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Exploration & appraisal"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
   },
   {
    "title": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project",
@@ -529,6 +1007,27 @@
    "first_seen": "2026-12-30T01:49:43Z"
   },
   {
+   "title": "Woodside Agrees to Sell 10.67% Browse Interest to XRG With $225 Million Base, $175 Million Contingent Consideration",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQNW9BOFltYUlPdWhzdnIyN0cxZ3Q2Z1hFQkZBSktOYzdSN0FZSlptX0lGSkl6akZBek5rVE9fVEhvOVc1ekFHTlBFblk1ZGlCVGFhLXRJVklnVkhOTHhJWkdCSWc5bWsxRU00RC1MdjhJSEJlakFDdkxzUDVReDFFM0ZxXzExS0s4cUhkaWZVOU1QOVdsQms3YmNrRGVHY1Z1azAyTnpDX2dfX3Z2cEFudWZhNC04VHZIcEx5RGh2cXNaSDR5NGlORW1VUF8zeVJ4WDN6OGRTcFRjXzlNa2Nna1NRSzg3VXdWZ2FJZWd3Sm93OVl0WDdYOGd5THk0RUdXWFNkdG5mUlFHc0d1NzYxN2tZVUUyQnRKNGlPd21nSWNnLWs?oc=5",
+   "summary": "Woodside Agrees to Sell 10.67% Browse Interest to XRG With $225 Million Base, $175 Million Contingent Consideration    The Globe and Mail",
+   "publisher": "The Globe and Mail",
+   "published": "2026-12-29T15:05:55Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
    "title": "Cadeler Signs Offshore Wind Installation Contract With Work Expected From 2028",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMjRKa2o4c284c0JsQ0RiTE5aMlZfSVpNaUpSVFkyN1RfczdBWHJzeTJvU0dUSGotV1JtTTFMWVJlRWhBWkRuZnlWSXBzSUZGUDRWMHRfQlFIN3RHb0IxS0I4UmdUdDNoRFlkakpuQjdSOEMzRHJ2TTdPRFFyR1E4WVJxMGlJUUJMNHU3T1R5WHlZRXYyUlpNaG5QU1RBMVZEUUR2YlJDU0diQ3A3YUtyd1pxNkdzZw?oc=5",
    "summary": "Cadeler Signs Offshore Wind Installation Contract With Work Expected From 2028    kalkine.ca",
@@ -565,6 +1064,44 @@
    ],
    "projects": [],
    "first_seen": "2026-12-30T01:49:43Z"
+  },
+  {
+   "title": "Inpex Corp's Dividend Analysis",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yOFpuRm9zQ09hdzdMZEszSVYwclJXbmNqdjlmall1czlTSDU2QjB1LVFmaVhTbUM5ZHE2Y1VEVlJYeXBjdi1CUkZmWDFSeEdUd3NuNHBMclBOYVhYS2ItV2VVdGdSaTVja0U4T21pUW1USXBuM1Fv?oc=5",
+   "summary": "Inpex Corp's Dividend Analysis    GuruFocus",
+   "publisher": "GuruFocus",
+   "published": "2026-12-29T10:52:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "INPEX"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "New Fortress restores LNG output after three-month outage",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZmFRMlE1Sk55czNYaUFOZk5RbVMxalQ4cHhhVGtmMk0zbjJQUHhjZFJLQV9DSVdzS2NUTGNTdFlkdzRpNkk1MXkyZTZib0p6eXJrc2pnV2dQUkhBUTM5RWs0RGkyOEE1SmpBYnY3VDdESk5LT0FQRjVFZFEzTHhQby1XLTJ4YjlkTFNFalBSSklFZUhpYkR4R2Q2ZW1aWE9wUWpPUkEyR292dklxOGJJVmp0bnFOWGY3?oc=5",
+   "summary": "New Fortress restores LNG output after three-month outage    Upstream Online",
+   "publisher": "Upstream Online",
+   "published": "2026-12-29T09:58:02Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
   },
   {
    "title": "WA tightens Port Hedland dust rules amid wider port concerns",
@@ -668,6 +1205,25 @@
    "first_seen": "2026-12-30T01:49:43Z"
   },
   {
+   "title": "Hormuz Strikes Keep Brent Above $90 as EU Prepares LNG Ban",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQl9yM2NlU2ZxT2o4VHFRLUJ5djEwYmRtaFVWX0xsSU04QlhHc2J0ZktFamNocW5kYWFOQUJiWUFtTjR3YkpiNDVkSTM1ZEtucUtsdmdoS2R4bWpjUF9xUjdWaXQ3X1c2ZTVFb0pwOXhfZnFzUkxHTGZDM0F1OUVneEhjOFVXRmViN29jZ1gxN1kya1hNVXZ1bHluMURXVVRTdFE?oc=5",
+   "summary": "Hormuz Strikes Keep Brent Above $90 as EU Prepares LNG Ban    Dosya Haber",
+   "publisher": "Dosya Haber",
+   "published": "2026-12-29T08:00:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
    "title": "Australia: The world's second-largest LNG exporter faces domestic gas shortages",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQzBNSmdnQWhPdGdqQ3FmWUJ1OU9ieGJNOUQzQXpkWjVEakZrSmNyWXZPRHFpejdWS3oybWU5aHlDSDVCZVV0aFE1VU5KSG1fWE9LM0RhcWdzN0FZUHdVdXdUZVExM3BWd1NyX3BTQ2ZLblpZeHFhRjlfdUZnd2FYZmVKeGdvSERtdjRXN3dPNTJHUzNFUElscXRMVXhxTzB3cFZWZTBvS0pUU2FiVl9OT1hwSUN5OW1aZ1ZPSA?oc=5",
    "summary": "Australia: The world's second-largest LNG exporter faces domestic gas shortages    Agenzia Nova",
@@ -707,6 +1263,71 @@
    ],
    "projects": [],
    "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Woodside Energy Group Ltd (ASX: WDS) Share Price, WDS Stock News, WDS Share Price & Updates",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1waW9kbk9UOUNTcmtNWHRKakpuSTRheHMzTVd3Z1M5X0JOaWkxaUIwX0JkWDJheks5aUotcUtuamw2d0FqQlUxVkwwMWlONnhM?oc=5",
+   "summary": "Woodside Energy Group Ltd (ASX: WDS) Share Price, WDS Stock News, WDS Share Price & Updates    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-29T05:10:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "Woodside Energy Group (ASX:WDS) Starts Scarborough Output As Valuation Upside Stays In Focus",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXJobVhBUXpoSzU4azkwazNRbG9LMFowM2ViQkRBUW9SQzlORkJ3MWxNZzVVNHYtd3daM3NRSzlLSGd4Z2FreXdvYkg1QVpYS0hXcWE1ZFRma09vanlBdXp6aXl3R1hNaHozWUlEU25vcTNuX2pDcEptRlVmd1NDSXhfdC11d2xJcVl6cTVsRQ?oc=5",
+   "summary": "Woodside Energy Group (ASX:WDS) Starts Scarborough Output As Valuation Upside Stays In Focus    Yahoo Finance",
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-29T05:08:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-003"
+   ],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "What Does Woodside Energy Group (ASX:WDS) First Scarborough LNG Cargo Change?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcGF6WHdnUDg5QWlXQVNBTmJpajhYdC1mR0xnTG9ZTXMxTXBNaU01bS1KOU9nQU1VUllsWFF4eFdnQ0J5Ql9TdHNlazVBTWVfaW03c3duMjFnbGRLVERBUFFlYy0wT0EzTmRQai1uWUtUU1ZIWlFyVFJRSE4zSUVFd0NwcnUxVnlKNTVEQlZCd3M?oc=5",
+   "summary": "What Does Woodside Energy Group (ASX:WDS) First Scarborough LNG Cargo Change?    Yahoo Finance",
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-29T04:21:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-003"
+   ],
+   "first_seen": "2027-01-01T01:50:37Z"
   },
   {
    "title": "Monadelphous (ASX:MND): ASX 200 Engineering Group Extends Its INPEX Work",
@@ -884,6 +1505,44 @@
    "first_seen": "2026-12-29T03:34:01Z"
   },
   {
+   "title": "Australia: LNG production halted",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12S28xSkQtUXB3cUIxRkluYjI0MjE3UGI0SF9hWnlUQ096MmVLQjhITVZXSlhXUWN2c3VYV3ZUNzJORDI1SHpZZFpud25tdkhWV0docmhqaWt3dHFuZDBfSXk4Vjk?oc=5",
+   "summary": "Australia: LNG production halted    energynews.pro",
+   "publisher": "energynews.pro",
+   "published": "2026-12-28T19:34:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "Santos Extends ADNOC Exclusivity Despite Major Regulatory Hurdles",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLTBNS1k3TzRxLXhxQl80UGVVQ0ZxYzFZbkZndDY5aEkxWURGRGV0UjZkQzltY0ltRnV2OFpwVDRMMXFmdFczRUdQQ3BxYnptWHFSSDJETzBJT2c1b0V0R3RDanI0cDhzeTlyVHdGZjZQb0FMbVpQX1JWd25IYU90WDJ1LXl5UUp6Tzc4SGtOaWNQZw?oc=5",
+   "summary": "Santos Extends ADNOC Exclusivity Despite Major Regulatory Hurdles    Energynews.pro",
+   "publisher": "Energynews.pro",
+   "published": "2026-12-28T19:34:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Santos"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
    "title": "Cadeler Shares Rise After Signing Contract to Transport, Install Offshore Wind Foundations in Europe",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONXB6aWxIWmtVck5FQWIxa3E1WEhSREhxN2I4QU1adWpqVC0zdjFjYzRkZ1Z5SU1yYWhLblhzT2JKYVNsZTlrSWl3M3hTV1AzNlhJemJUNzdRVW81LTVSRHpBczNhZWRvaWZDRWhPeHNELWRucllwWFFEOXl1Z3VldEZoQlFDbGNad0lvbzQxR1Y0ZEcxMWdlZ29Vd0ZBalI5QThaeVV4UTkzZlV3YXRHb1Q1amNvVTVDblBXM04zS3VLRzBtdFE3dFpBYm8yZkxsZkdYd1BCczY2ZzBleHRvWVk4ZUdzNXM?oc=5",
    "summary": "Cadeler Shares Rise After Signing Contract to Transport, Install Offshore Wind Foundations in Europe    www.marketscreener.com",
@@ -1015,6 +1674,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "LNG CANADA: Looking at the Investment Landscape",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWTQ1ajBWUXFhZUI3X0Noby1fdlZqdkRKWXNqVXFQbVFqaXlGaVpCMnFkTXJ1ZmEwbUwtWFNOMXhUVTRYNnVWaEdZSGx2TnozRUFFVlF2bVIyUkpMcktfUWc5QUtTbk0wWlF2VzdUUnBKQ2FOSmZoaUJQWHc5OGdHOHJn?oc=5",
+   "summary": "LNG CANADA: Looking at the Investment Landscape    EnergyNow",
+   "publisher": "EnergyNow",
+   "published": "2026-12-28T14:50:03Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
   },
   {
    "title": "Why Cadeler (NYSE:CDLR) Is Climbing: A Contract Worth Up to 300 Million Euros for European Offshore Wind",
@@ -1459,6 +2137,23 @@
    ],
    "projects": [],
    "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "Asian operator starts chase to develop prized offshore gas project",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOekJHS1lJa3VoaF9hOUktS1FmMURRMUw5VmRXY0xJSTROY09ObHFTaGNJMk5laVZoTjRhS0pIaEtwTmI4Vmd0Z3YtRUFhdGxtLTNtSTZmemNZR1dQZ2tONkd1VndWUTlIaXlKOHJYOXZfRktQNEhUOU9Ndk54MzNtN2RiVXo4bVR6ajVEZWpBaTZ4OEYyXzZWTWQ0elY4ZjhadkQ3OGJwaFJSTXFyb2Z4dHVrdk5MTHpaWGVBRFU5SFRLLXlYWEE?oc=5",
+   "summary": "Asian operator starts chase to develop prized offshore gas project    Upstream Online",
+   "publisher": "Upstream Online",
+   "published": "2026-12-28T02:25:10Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
   },
   {
    "title": "INPEX sets 5% Indigenous workforce target in new Stretch RAP",
@@ -1986,6 +2681,44 @@
    "first_seen": "2026-12-30T01:49:43Z"
   },
   {
+   "title": "Aquantis to test its wave energy technology in Scotland",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWl9lVmFLOWxCTkp6VzZqTm1DcEpiZU0yQ2h4WWlaNHcxOTBRYlkyZW5HelNsZktKUndyWTVYdkhIemJIVllETXpjZWJNbjV5YnExVnh0ZU15MmhueHlzQ3p4Ri13MGRoalg0S3ZNNm1mWGJHY2huWnFrZ29TQ2J2Y01VdGM?oc=5",
+   "summary": "Aquantis to test its wave energy technology in Scotland    Energynews.pro",
+   "publisher": "Energynews.pro",
+   "published": "2026-12-25T15:35:23Z",
+   "source_id": "gn-wave",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Wave & tidal"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "Xinde Daily Brief | Two Crew Missing After Al Tarf Fire; US LNG Commitments Reach $45 Billion; Hapag-Lloyd and FIMI Protest Review of $4.2bn ZIM Bid",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwVXJ5OHRkT3pjblJHV0hJekd2RDlXSW8wWndJMC0wU2t4T1lrWXBqWk1kc2RCUldGZ0lBSmJOclJ2TXZvc1o4TDFUeC1IQ1BCaml0dy14OGtfNEV0b3NkWVdkcWJhaHM?oc=5",
+   "summary": "Xinde Daily Brief | Two Crew Missing After Al Tarf Fire; US LNG Commitments Reach $45 Billion; Hapag-Lloyd and FIMI Protest Review of $4.2bn ZIM Bid    Xinde Marine News",
+   "publisher": "Xinde Marine News",
+   "published": "2026-12-25T14:05:20Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
    "title": "EIG’s MidOcean Takes Bigger Slice of Australia's Gorgon LNG Project",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRUhIUlhEMThWR2VSR3pJMXAyV3NkVmJwSjZPNWJsUmo2OHVWQnNfMGhYSGM0cE1fTkRFdkMxYkJvUUttLThSdGV5TThySzJFdkRrVTJfeG1hSEpjSlJuMF9oRTM4S0cwd2lBZm9IbTF1WlplQ28xYjgwcFhsYURfLTFqMjdURmIwTkdhZUszWFFGX1loQm5SU3g0czZybDJTbS1qanc3VmI?oc=5",
    "summary": "EIG’s MidOcean Takes Bigger Slice of Australia's Gorgon LNG Project    Offshore Engineer Magazine",
@@ -2210,6 +2943,27 @@
    ],
    "projects": [],
    "first_seen": "2026-12-27T00:31:25Z"
+  },
+  {
+   "title": "Woodside Energy Group (ASX:WDS) Trimmed Its Browse Stake In A $400 Million Deal",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV2VlVkZGZWNTU1ZBbEhHdEZMOGtWOXdraXJHeEl0bm43S0UyMklWVFM4WFI5V19vNExWRXNYbzZNSUpLOEhRUi0ycG9oZThaRUtvOU81bW9fMGVkclltOWRicjhuSHZsWjRnRmc3U18wUjVDMDBiUWwxdWFQbldmaG5DVElIQU5rb2xoMFpRaw?oc=5",
+   "summary": "Woodside Energy Group (ASX:WDS) Trimmed Its Browse Stake In A $400 Million Deal    Yahoo Finance",
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-25T03:10:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-01T01:50:37Z"
   },
   {
    "title": "美国拟未来13年经比利时向欧洲销售450亿美元LNG",
