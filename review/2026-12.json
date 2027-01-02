@@ -1,0 +1,48 @@
+{
+ "since": "2026-12-01",
+ "until": "2027-01-01",
+ "headlines": 1099,
+ "projects": {
+  "FOS-003": 57,
+  "FOS-008": 5,
+  "FOS-004": 10,
+  "FOS-006": 1,
+  "FOS-015": 10,
+  "FOS-014": 5,
+  "FOS-021": 1,
+  "FOS-001": 13,
+  "REN-003": 1,
+  "OTH-029": 6,
+  "OTH-036": 1,
+  "FOS-022": 1
+ },
+ "operators": {
+  "Woodside Energy": 127,
+  "Tassal (Cooke)": 9,
+  "TotalEnergies": 23,
+  "Santos": 68,
+  "BCI Minerals": 8,
+  "INPEX": 14,
+  "Shell Australia": 11,
+  "Water Corporation": 17,
+  "Carnegie Clean Energy": 3,
+  "Chevron Australia": 13,
+  "AFMA (Commonwealth)": 17,
+  "Ørsted": 16,
+  "Google": 4,
+  "Yumbah Aquaculture": 1,
+  "Ocean Winds": 1,
+  "ExxonMobil Australia (Esso)": 5,
+  "Australian Government (DISR)": 9,
+  "Beach Energy": 4,
+  "Amplitude Energy": 2,
+  "Marinus Link Pty Ltd": 6,
+  "Equinor": 1
+ },
+ "stale": [
+  "OTH-053",
+  "OTH-054",
+  "OTH-055",
+  "OTH-062"
+ ]
+}
