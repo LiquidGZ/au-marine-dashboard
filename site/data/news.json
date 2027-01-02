@@ -1,7 +1,7 @@
 {
- "fetched_at": "2027-01-01T01:50:37Z",
- "added_this_run": 38,
- "total_items": 2607,
+ "fetched_at": "2027-01-02T01:53:52Z",
+ "added_this_run": 13,
+ "total_items": 2620,
  "earliest": "2026-09-30",
  "errors": [
   "offshore-energy: HTTPError: HTTP Error 429: Too Many Requests",
@@ -9,11 +9,11 @@
  ],
  "per_source": {
   "gn-lng": {
-   "in_feed": 58,
-   "new": 19
+   "in_feed": 55,
+   "new": 5
   },
   "gn-gas-policy": {
-   "in_feed": 8,
+   "in_feed": 9,
    "new": 0
   },
   "gn-decom": {
@@ -21,56 +21,56 @@
    "new": 0
   },
   "gn-wind": {
-   "in_feed": 52,
-   "new": 11
+   "in_feed": 55,
+   "new": 3
   },
   "gn-wave": {
-   "in_feed": 7,
-   "new": 1
+   "in_feed": 3,
+   "new": 0
   },
   "gn-ccs": {
    "in_feed": 3,
    "new": 0
   },
   "gn-aqua": {
-   "in_feed": 24,
-   "new": 1
-  },
-  "gn-fish": {
-   "in_feed": 47,
+   "in_feed": 31,
    "new": 4
   },
+  "gn-fish": {
+   "in_feed": 37,
+   "new": 0
+  },
   "gn-desal": {
-   "in_feed": 2,
+   "in_feed": 1,
    "new": 0
   },
   "gn-cable": {
-   "in_feed": 3,
+   "in_feed": 4,
    "new": 0
   },
   "gn-ports": {
-   "in_feed": 12,
-   "new": 0
+   "in_feed": 15,
+   "new": 1
   },
   "gn-minerals": {
    "in_feed": 1,
    "new": 0
   },
   "gn-zh-energy": {
-   "in_feed": 18,
-   "new": 1
+   "in_feed": 14,
+   "new": 0
   },
   "gn-zh-wind": {
    "in_feed": 1,
    "new": 0
   },
   "gn-zh-fish": {
-   "in_feed": 25,
+   "in_feed": 31,
    "new": 0
   },
   "gn-zh-other": {
    "in_feed": 2,
-   "new": 1
+   "new": 0
   },
   "reneweconomy": {
    "in_feed": 10,
@@ -78,13 +78,135 @@
   }
  },
  "by_month": {
-  "2026-12": 1092,
+  "2027-01": 6,
+  "2026-12": 1099,
   "2026-11": 917,
   "2026-10": 597,
   "2026-09": 1
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "EU Ban on Russian LNG Takes Full Effect as Greece Expands Alternative Gas Supplies",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMVVnNGV5Z3N1bW5ZaW4zby1mN1pZU1c2bUpVeFJTN0l3Z2VreGNrVWNoX1BuR1pYalBiVUI3Y2o2WEQ1MmpDTjBmYXpsdldmRjBGSmdod1VyODVyeFdvZXBtMWl1MHpTcUs3d0YyYTBhTEJHczNuXzJYNGxMR3Vhc0F3?oc=5",
+   "summary": "EU Ban on Russian LNG Takes Full Effect as Greece Expands Alternative Gas Supplies    GreekReporter.com",
+   "publisher": "GreekReporter.com",
+   "published": "2027-01-01T20:04:23Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-02T01:53:52Z"
+  },
+  {
+   "title": "Yacht flotilla to protest Tassal antibiotic dosing off Bruny Island",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZVIwMURNbXg0R0xGc1VVYXpoY3RORGVQSGt5NTV5MXBmbU4tcTg2cEdFNVc5d1BFSUF6V1A5eXpacGR6QklXWi1Kam1uUkU2YU00azhXZTRwWmJ0TDZBOXROYTdxeXVmLU1FcDFhOHN1WnltRU51OHRvdnlCVndPRkZwaEt3VHJDUURSTVQyd3ZrOUg0XzZ5cUNMTW02WXUtVXROXw?oc=5",
+   "summary": "Yacht flotilla to protest Tassal antibiotic dosing off Bruny Island    Pulse Tasmania",
+   "publisher": "Pulse Tasmania",
+   "published": "2027-01-01T18:00:00Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [
+    "Tassal (Cooke)"
+   ],
+   "states": [
+    "TAS"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-02T01:53:52Z"
+  },
+  {
+   "title": "Philippines seeks to advance offshore wind development",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGNlYS1la282NjhDejdNOXFqbXJuRUhjRTdUUnloTW5oODBKd1l4SllBQTZFUzVGRTZmYVd5d1NrM1V6eVFoMnFiYzRMR3V2Wmw4RWhGZnlReU42WWdPbjk2M1c4dXd6eTVJbnZpdHpKdkFWSDUxTHZucHV4OE9fWTRHUWRUNjF2em5jMG1KdDgzT1VoeVJBdWpRNUwtOXp3Rkk2SnhzR1RNNjQ?oc=5",
+   "summary": "Philippines seeks to advance offshore wind development    Windtech International",
+   "publisher": "Windtech International",
+   "published": "2027-01-01T12:39:56Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-02T01:53:52Z"
+  },
+  {
+   "title": "Near-miss for worker camp as bushfires menace Port Hedland",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNTN5NlJ2ZkJPeEdMLXNDWmtMMHdPMTRSNGlYS0xJOTh5SHF4VDhJUUhvQ2xKSFk1VndhQ2VWNkk4VWlmZi1lbndnLWhCT29TN3hiNGNGaHNFeWNUZ0JiNE50alo2LUd4YXctM0ZVZk12Y2lNOF9vc0FHem5JTS03elV6VWpqMW4taG96TC05dTA4SV9YTldVM2ZNV3NKXzVkY0tSc2xRNGxTMjY4R1pmMWh1RW96cE9FeUZVbVlyelREY21hVGkxTDlOSWJZQQ?oc=5",
+   "summary": "Near-miss for worker camp as bushfires menace Port Hedland    The West Australian",
+   "publisher": "The West Australian",
+   "published": "2027-01-01T08:03:00Z",
+   "source_id": "gn-ports",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "WA"
+   ],
+   "categories": [
+    "other"
+   ],
+   "subcategories": [
+    "Ports & LNG terminals"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-02T01:53:52Z"
+  },
+  {
+   "title": "Maintaining the Growth Momentum of the Aquaculture Industry - Part 1: Opportunities and Challenges",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNHc0S0dFbVNZZndaQkxOSk1mUDNWa09vem1Qd0k3cDVuM255RU01OFFWMDYySzRkbDBFZ0lvSmctQWJxNEtRTTgyVm9PeGptRVNrek1Ca0xkVE9MNjI1eV9QQ2NMbHEtQ3RtT0RmQmdRLS13S1ZuSndOY3JnRHdha1FlZ1FQN0s3eUd5ZWxB?oc=5",
+   "summary": "Maintaining the Growth Momentum of the Aquaculture Industry - Part 1: Opportunities and Challenges    Vietnam.vn",
+   "publisher": "Vietnam.vn",
+   "published": "2027-01-01T07:14:44Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [],
+   "projects": [],
+   "first_seen": "2027-01-02T01:53:52Z"
+  },
+  {
+   "title": "Why a Fresh Antibiotic Treatment at a Tasmanian Salmon Farm Is Shaking Up the State's Wild Fisheries",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQUpvSWhnTzJuQlU4YnhsWVBLM3RBTFhfQTgzTzhXbWQzV0FaUlJZcjZXaEFacXdOQmlzb2QwZk92M1ZrQUhrN0hqSGVrZVJyYTFGUWkyVmI4X2t0TlZRVUdtTHJEUnliUlZUV1JvYmFNc1FwVUdhQU80Z19oU3Vtd1lfVEk2aW44Rk9ZamVVS2lUSjdyMWdxejFyN1ZhT0ZzV0NEa01WcThDSWRNd1pkQ3BmdTJMNmJmeEVEZWR5cFNtamdsU0xtamJjR0ttOHN3QzFJdzRpMTFUWlJL?oc=5",
+   "summary": "Why a Fresh Antibiotic Treatment at a Tasmanian Salmon Farm Is Shaking Up the State's Wild Fisheries    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2027-01-01T03:49:00Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "TAS"
+   ],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Finfish aquaculture",
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-02T01:53:52Z"
+  },
   {
    "title": "NOPSEMA orders Woodside to address hydrocarbon liquids risk at Scarborough FPU",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR18xd0NwSWlrb2doUnhsa1oyd1VrQVlONTlBZi0wSU8ycEJQaHE1dW1uckY1ZkxmT0tQTFZfaHlnTzBhM3MwYTFkYXBzcExLMGhRazZFV3MtR0Q1NXZEYkZjU0RJYzNzMjl3MW9nM1Bzam9DLXF5OW9uY2NLUjNrSGtqLXpudWJIanctZmFWOGZOQk12dGtHdWRRY3pqaGJSZ09WQmo1Z3ZoZzU2WFJTU3pBT2dZNG5PWWJhTQ?oc=5",
@@ -572,6 +694,25 @@
    "first_seen": "2026-12-31T01:36:24Z"
   },
   {
+   "title": "New York’s Massive Offshore Wind Farm Comes Online, With Plans to Power 600,000 Homes",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMVVqYnZhNHBHaXhHblR0REtIMFlsN2UxZFRkZjd0Nl8yRHRodEJ2MWFoZE1SamppeWNwS0F6UHl0WnlzV0Y5TGx0ekgwZjBlaktfUzhzQlhpazNiQ1NqUHJ6TEdpLXV5b2k1MlRGYlBtaG1obzZPSXpXSGI1NEtVQ3VkXzJxTU1sYzhMVlR3Z3Q1aWdL?oc=5",
+   "summary": "New York’s Massive Offshore Wind Farm Comes Online, With Plans to Power 600,000 Homes    Yahoo",
+   "publisher": "Yahoo",
+   "published": "2026-12-30T15:03:00Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-02T01:53:52Z"
+  },
+  {
    "title": "Global LNG Hunt Intensifies as Middle East War Cuts Supply",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRDQ1R3BTa1p2N3M3MmIwUGo1RDItNDRHb2htVVFQUU5SeDFaUjN6TUhHdnNxY2g5VUxkdnBLWjFrX09JeXVYdnJWTmJMSUprbFFwdkJTS19YYm51U3lfc3Btejl2Q2ZDX0hqRlBYZVNNMGhMY21tLVBSWnFiRVlzZ0pScjlsaHRYV0hyRXNBV0FqUQ?oc=5",
    "summary": "Global LNG Hunt Intensifies as Middle East War Cuts Supply    EnergyNow",
@@ -704,6 +845,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "BRAC Fisheries Enterprise, DITECH partner on smart aquaculture",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTURJcXBYTnRSakhBTy15NXlxdFFVT1RjSE5vSExkSC1aMlpNcGEyb0ctN2hHOFpFdEplSERudjRMaDRRUXUyQzhzRE0weHBWNEZiNWtMRV8yVVhxVENOa1pVVDNhVWFUXy1vNF92TTlGaUd0VWR2Q0ZZV1RoSDdaVXFYVS0tLXExY2xrREhpWjVoRWZldjJtNzNqMTViWk5fVktUZ1Z6UmIxaDBUd1E?oc=5",
+   "summary": "BRAC Fisheries Enterprise, DITECH partner on smart aquaculture    The Business Standard",
+   "publisher": "The Business Standard",
+   "published": "2026-12-30T09:53:43Z",
+   "source_id": "gn-aqua",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "agri"
+   ],
+   "subcategories": [
+    "Wild-catch fishery"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-02T01:53:52Z"
   },
   {
    "title": "Woodside Energy (ASX:WDS) Ships Initial Scarborough LNG Cargo to Japan",
@@ -988,6 +1148,25 @@
    "first_seen": "2026-12-30T01:49:43Z"
   },
   {
+   "title": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjA0Y1lid0Z4TVlBOHA2eVlwTWh5NGU2RERIaU5LbFZfOUx4U1Q5VjJaOGJyVTB2TUpzVXV0cGFweURBdHlHN05PdUJOZVhlS0E2R0tFQTg5cHF3ckotdlpmcUZBU0VsM0h3X2ZZb2ZYeEtCaGZSc1BzZENMS1lDRkV0aFNjRlFpY0pvdDY4UERpRWp4SDV30gGcAUFVX3lxTE1lbzZTUEFTN0hweHZaVjlqWEgxWjZ1ZTZWR0VrSFVUNTBoTWI2Z2ZZV3poMnlnS09sRkp0U2U2eGQwM1V5Y0JqR2wwXzI1WDZibF9CbmpXN0VNc3N5MEY4eU03a0o2UmJfOGcyVkEwcTdUbXdIT2dxQ0xVakxfaDBZaU9wc1A0blpZdHp0OHpNSkhqUWlBVWZJWkV2Qg?oc=5",
+   "summary": "Hormuz Tensions Keep Brent Above $90 Into Year-End    Crude Oil Prices Today | OilPrice.com",
+   "publisher": "Crude Oil Prices Today | OilPrice.com",
+   "published": "2026-12-29T16:15:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "Oil & condensate"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-02T01:53:52Z"
+  },
+  {
    "title": "“谷歌”携手智利 铺设连接南美洲与澳大利亚的首条“海底电缆”",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1scDFFVVllbUN6LUZ6TE1NTmhuTnpHS0EwNFNPWHFwcWNUYmk0cUVONHIyR2pWTm5rU29jNC11RnZhR0o3ZURYTXZiRVpuQnZsV2VXNlRB?oc=5",
    "summary": "“谷歌”携手智利 铺设连接南美洲与澳大利亚的首条“海底电缆”    TNN Thailand",
@@ -1026,6 +1205,25 @@
    ],
    "projects": [],
    "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "The Canada–Türkiye Partnership and Canada’s Missing LNG Infrastructure – NAOC",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd25FNEg1cGdmQl9uUGRMY1dQSF9HSDRsV1p0cWd6aW9SSDZ1R2x3Ykwzc0dtVUd1aGV4S3huM2p2Q2J1ZU12MWZNNWJNZEpKZ3lJb3R5SnNRVGlNVUxDaEF5LXRSbzJzcWRfMm1RaE13UUtLOEtMZnlkZFB6MGtmZEVPTThJcGZtTmg4eDBtd2hodnJWX3pHdVEzY2RqZw?oc=5",
+   "summary": "The Canada–Türkiye Partnership and Canada’s Missing LNG Infrastructure – NAOC    NATO Association",
+   "publisher": "NATO Association",
+   "published": "2026-12-29T15:00:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-02T01:53:52Z"
   },
   {
    "title": "Cadeler Signs Offshore Wind Installation Contract With Work Expected From 2028",
@@ -1263,6 +1461,29 @@
    ],
    "projects": [],
    "first_seen": "2026-12-31T01:36:24Z"
+  },
+  {
+   "title": "Woodside (ASX:WDS) Shares Could Be 47% Below Fair Value After First Scarborough LNG Cargo",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcThHX2JGOEdvZmUxdFpiSmt5d1M5YkNxZzVWTW01TkdJelI4aFdxQ2lyM3NlSXlXWnB1RERyclJCZmk1VmpOMFZoVGdRYXBvZzhoTm1pQ0FvWkdUVVRjQ2N0UkpoMnkxNnI1U0VOeFc2WUdzMmtacnNkMElMZXhFcGFuVWZ5cUVxNmpLdFoySQ?oc=5",
+   "summary": "Woodside (ASX:WDS) Shares Could Be 47% Below Fair Value After First Scarborough LNG Cargo    Yahoo Finance",
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-29T06:04:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [
+    "Woodside Energy"
+   ],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [
+    "FOS-003"
+   ],
+   "first_seen": "2027-01-02T01:53:52Z"
   },
   {
    "title": "Woodside Energy Group Ltd (ASX: WDS) Share Price, WDS Stock News, WDS Share Price & Updates",
@@ -1541,6 +1762,25 @@
    "subcategories": [],
    "projects": [],
    "first_seen": "2027-01-01T01:50:37Z"
+  },
+  {
+   "title": "European gas prices rise as Australian LNG strike threatens",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdFJOaEQyZk9Ca0dNOGVtLUQ2RnoxZkdzb040WHFWUldlczVLRWx0QzVFTVhNblFWTmZKZmZmWG91dW81Z0J3MEpXTFl0dVltcEg3TVNLMUV6MjYzYXgzNEg4MDFkVGtmcjNtTi13OUlrbnB5cXNZcDI3OU1UZFdnX1ZDVDdCZ25wZGc?oc=5",
+   "summary": "European gas prices rise as Australian LNG strike threatens    Energynews.pro",
+   "publisher": "Energynews.pro",
+   "published": "2026-12-28T19:34:00Z",
+   "source_id": "gn-lng",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "fossil"
+   ],
+   "subcategories": [
+    "LNG"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-02T01:53:52Z"
   },
   {
    "title": "Cadeler Shares Rise After Signing Contract to Transport, Install Offshore Wind Foundations in Europe",
@@ -2014,6 +2254,25 @@
    ],
    "projects": [],
    "first_seen": "2026-12-29T03:34:01Z"
+  },
+  {
+   "title": "[Brokerage Focus] BOC International: Maintains \"Outperform\" Rating for Electrical Equipment and New Energy Sector; Focus on Anti-Involution Measures in Photovoltaics and Offshore Wind Power",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWXZmamZxZ1pVNTJFZF9XVnZZNy1Mb1lqMGc4Zlk3YkdGdlduYjZ1bDZkN1NOUTJOcmxzV2F6SWF0OEJpazd4dnpMQWdidkpHQ3VUUHkwTVRlWnM3TGRVX3FkaVBhQW5hT3NtbUdYY3JRQ180aGxDSlNLcDhhRTZtVVJZd29zQW5fcmpXajlNNHo2NDhETHFpV1pYZWdtbTM5bmpjZGFDTk5rTTRqSU1LUWpfbHRzaG54Vm1Jb1k1a3hBd0R2NG5qOVpR?oc=5",
+   "summary": "[Brokerage Focus] BOC International: Maintains \"Outperform\" Rating for Electrical Equipment and New Energy Sector; Focus on Anti-Involution Measures in Photovoltaics and Offshore Wind Power    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-28T07:10:52Z",
+   "source_id": "gn-wind",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "categories": [
+    "renewable"
+   ],
+   "subcategories": [
+    "Offshore wind"
+   ],
+   "projects": [],
+   "first_seen": "2027-01-02T01:53:52Z"
   },
   {
    "title": "Cadeler wins a contract worth an expected 200 to 300 million euros to transport and install offshore wind foundations in Europe for an undisclosed client",
